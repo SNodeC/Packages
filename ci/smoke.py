@@ -119,16 +119,20 @@ def capture_build(path):
 
 
 def excerpt(path):
-    important = deque(maxlen=16)
+    important = deque(maxlen=96)
     tail = deque(maxlen=24)
     if path.exists():
+        context = 0
         with path.open(errors="replace") as log:
             for line in log:
                 text = line.rstrip()[:800]
                 tail.append(text)
-                if re.search(r"error:|AssertionError|FileNotFoundError|tests FAILED|Subprocess aborted|\(Failed\)|"
+                if re.search(r"CMake Error|error:|AssertionError|FileNotFoundError|tests FAILED|Subprocess aborted|\(Failed\)|"
                              r"expected by ci/|No rule to make target|undefined reference|glob failed", text, re.I):
+                    context = 8
+                if context:
                     important.append(text)
+                    context -= 1
     return list(dict.fromkeys([*important, *tail]))
 
 
