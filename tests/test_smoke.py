@@ -108,8 +108,11 @@ class SmokeTests(unittest.TestCase):
     def test_excerpt_keeps_both_diagnostics_and_final_build_context(self):
         path = Path("build.log")
         diagnostic = "nlohmann_json 3.12.0 ≠ 3.11.2 expected by ci/"
-        path.write_text(diagnostic + "\n" + "configure probe not found\n" * 40 + "make: Error 2\n")
+        cmake_detail = "installed consumer build failed"
+        path.write_text(diagnostic + "\nCMake Error at test.cmake:12 (message):\n  " + cmake_detail + "\n" +
+                        "configure probe not found\n" * 40 + "make: Error 2\n")
         result = smoke.excerpt(path)
-        self.assertEqual(result[0], diagnostic)
+        self.assertIn(diagnostic, result)
+        self.assertIn("  " + cmake_detail, result)
         self.assertEqual(result[-1], "make: Error 2")
         return None
