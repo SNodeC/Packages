@@ -155,7 +155,7 @@ def push(feed, plan, workflow, workspace):
                        GIT_COMMITTER_EMAIL="41898282+github-actions[bot]@users.noreply.github.com")
     run("git", "add", "--", ".", cwd=feed, env=environment)
     tree = capture("git", "write-tree", env=environment)
-    commit = capture("git", "commit-tree", tree, "-m", "Publish " + plan["publication"])
+    commit = capture("git", "commit-tree", tree, "-m", "Publish " + plan["publication"], env=environment)
     workflow.document(Path(".claim").read_text())
     require(time.time() < plan["deadline"], "publication deadline elapsed before push")
     leases = [f"--force-with-lease={head}:{plan['expected_head']}", f"--force-with-lease={fresh}:"]

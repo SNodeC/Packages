@@ -246,6 +246,12 @@ class PublisherTests(unittest.TestCase):
 
     def test_atomic_push_legacy_apt_receipts_by_hash_and_retired_payloads(self):
         expected = self.initialize_feed([])
+        self.enterContext(patch.dict(os.environ, GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1"))
+        for key in ("GIT_AUTHOR_NAME", "GIT_AUTHOR_EMAIL", "GIT_COMMITTER_NAME", "GIT_COMMITTER_EMAIL"):
+            os.environ.pop(key, None)
+        command("git", "config", "--unset", "user.name")
+        command("git", "config", "--unset", "user.email")
+        command("git", "config", "user.useConfigOnly", "true")
         private = self.signing_key()
         paths = {}
         for revision in range(1, 6):
@@ -259,6 +265,8 @@ class PublisherTests(unittest.TestCase):
         plan = self.plan("p1", expected, [item("fixture", 1), item("runtime", 1), item("malformed", 1)],
                          delete_snapshots=["refs/snapshots/feed-staging/stale"])
         feed, expected = self.execute_plan(plan, paths, private)
+        self.assertEqual(command("git", "show", "-s", "--format=%an|%cn", expected),
+                         "github-actions[bot]|github-actions[bot]")
         refs = publisher.remote_refs("refs/snapshots/feed-staging/*")
         self.assertNotIn("refs/snapshots/feed-staging/stale", refs)
         self.assertIn("refs/snapshots/feed-staging/pre-x", refs)
