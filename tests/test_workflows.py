@@ -117,7 +117,7 @@ class WorkflowTests(unittest.TestCase):
     def test_no_project_policy_or_legacy_workflows(self):
         registry = json.loads((ROOT / "ci/registry.json").read_text())
         names = {repo.split("/")[1].lower() for repo in registry["repositories"]}
-        paths = list((ROOT / "tools").glob("*.py")) + list((ROOT / ".github").rglob("*.yml"))
+        paths = [*(ROOT / "tools").glob("*.py"), *(ROOT / "ci").glob("*.py"), *(ROOT / ".github").rglob("*.yml")]
         paths.append(ROOT / "ci/targets.json")
         for path in paths:
             text = path.read_text().lower()
