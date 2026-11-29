@@ -14,6 +14,7 @@ import zipfile
 from contextlib import chdir
 from pathlib import Path
 from unittest.mock import Mock, patch
+from urllib.error import HTTPError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -465,4 +466,41 @@ class PublisherTests(unittest.TestCase):
                 else:
                     self.assertEqual(publisher.artifact(request, target), manifest["files"])
                     self.assertEqual((target / filename).read_bytes(), package)
+        return None
+
+    def test_artifact_lookup_404_does_not_prove_expiry(self):
+        request = item("fixture", 1)
+        missing = HTTPError("https://api.github.com/artifacts/5", 404, "not found", {}, None)
+        with patch("publish.api", side_effect=missing) as api:
+            with self.assertRaises(HTTPError) as raised:
+                publisher.artifact(request, self.root)
+        self.assertEqual(raised.exception.code, 404)
+        raised.exception.close()
+        api.assert_called_once_with("artifacts/5")
+        return None
+
+    def test_unavailable_artifact_does_not_hold_healthy_item(self):
+        previous = self.initialize_feed([])
+        good, bad = item("good", 1), item("unavailable", 1)
+        package = make_deb(self.root, "good", 1)
+        workspace = self.root / "partial"
+        workspace.mkdir()
+
+        def download(request, destination):
+            if request["request"] == bad["request"]:
+                raise HTTPError("https://api.github.com/artifacts/5", 503, "unavailable", {}, None)
+            shutil.copyfile(package, destination / package.name)
+            return {package.name: digest(package)}
+
+        private = self.signing_key()
+        self.addCleanup(command, "gpgconf", "--homedir", str(workspace / "gnupg"), "--kill", "gpg-agent")
+        with patch.dict(os.environ, PACKAGES_GPG_PRIVATE_KEY=private,
+                        OPENWRT_USIGN_PRIVATE_KEY="fixture", OPENWRT_APK_PRIVATE_KEY="fixture"), \
+                patch("publish.artifact", side_effect=download) as fetch, patch("publish.time.sleep") as sleep:
+            publisher.publish(self.plan("partial", previous, [bad, good]), self.workflow, workspace)
+        receipts = {record["request"]: record for record in read_json(workspace / "feed/publications.json")["receipts"]}
+        self.assertEqual(receipts[bad["request"]]["failure"], "artifact-unavailable")
+        self.assertEqual(receipts[good["request"]]["outcome"], "published")
+        self.assertEqual(fetch.call_count, 5)
+        self.assertEqual(sleep.call_count, 3)
         return None

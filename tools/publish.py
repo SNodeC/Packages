@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, build_opener
 
-from build import unpack_sdk
-from common import (BRANCHES, COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, NoRedirect, Workflow, capture, digest, fetch,
-                    matches, namespace, positive, read_json, require, run, version, write_json)
+from build import identity, unpack_sdk
+from common import (BRANCHES, COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
+                    capture, digest, fetch, matches, namespace, positive, read_json, require, retry, run, version, write_json)
 from indices import index
 from metadata import metadata
 
@@ -51,15 +51,8 @@ def api(path):
 def artifact(item, destination):
     artifact_id = item["artifact_id"]
     zip_path = destination / "download.zip"
-    try:
-        with api(f"artifacts/{artifact_id}") as response:
-            info = json.load(response)
-    except HTTPError as error:
-        if error.code == 404:
-            with api(f'runs/{item["run_id"]}') as response:
-                require(json.load(response)["id"] == item["run_id"], "artifact run identity mismatch")
-            raise ItemError("artifact-expired", "artifact missing from its origin run") from error
-        raise
+    with api(f"artifacts/{artifact_id}") as response:
+        info = json.load(response)
     require(info["id"] == artifact_id and info["workflow_run"]["id"] == item["run_id"] and
             info["name"] == f'coreci-{item["request"]}-{item["attempt"]}', "artifact identity mismatch")
     if info["expired"]:
@@ -82,8 +75,7 @@ def artifact(item, destination):
         files = {entry.filename: entry for entry in archive.infolist()}
         require(len(files) == len(archive.infolist()) and control <= files.keys(), "invalid artifact contents")
         manifest = json.loads(archive.read("manifest.json"))
-        expected = {key: item[key] for key in ("package", "version", "revision")}
-        require(manifest["unit"] == expected and manifest["target"] == item["target"]["id"] and
+        require(manifest["unit"] == identity(item) and manifest["target"] == item["target"]["id"] and
                 all(manifest[key] == item[key] for key in ("request", "attempt")), "manifest identity mismatch")
         checksums = manifest["files"]
         require(bool(checksums) and files.keys() == control | checksums.keys(), "artifact manifest contents mismatch")
@@ -130,9 +122,9 @@ def stream_tree(feed, branch, expected):
     run("git", "fetch", "--depth=1", "origin", "refs/heads/" + branch)
     require(capture("git", "rev-parse", "FETCH_HEAD") == expected, "expected feed head changed")
     feed.mkdir()
-    with subprocess.Popen(["git", "archive", expected], stdout=subprocess.PIPE) as process:
-        with tarfile.open(fileobj=process.stdout, mode="r|") as archive:
-            archive.extractall(feed, filter="data")
+    with subprocess.Popen(["git", "archive", expected], stdout=subprocess.PIPE) as process, \
+            tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+        archive.extractall(feed, filter="data")
         require(process.wait() == 0, "cannot stream feed tree")
     return None
 
@@ -166,8 +158,7 @@ def push(feed, plan, workflow, workspace):
 
 
 def load_ledger(feed):
-    path = feed / "publications.json"
-    data = read_json(path)
+    data = read_json(feed / "publications.json")
     if isinstance(data, list):
         data = dict(entries=[], receipts=[], by_hash={},
                     legacy=[item for item in data if item["target"]["family"] != "deb"])
@@ -285,13 +276,16 @@ def publish(plan, workflow, workspace):
         source = workspace / f"artifact-{number}"
         source.mkdir()
         try:
-            checksums = artifact(item, source)
+            checksums = retry(lambda: artifact(item, source), lambda code: code in (404, 429) or code >= 500)
             inventory, added = place(feed, item, source, checksums, known, apk, home, fingerprint)
             entry = {key: item[key] for key in ("package", "version", "revision", "target", "identity",
                                                "repo", "commit", "ci_commit", "bindings", "closure")}
             if added or not any(group(existing) == group(entry) for existing in ledger["entries"]):
                 ledger["entries"].append(dict(entry, inventory=inventory, published_at=int(time.time()), openwrt_register=item.get("openwrt_register", "")))
             receipt.update(outcome="published", reason="" if added else "already published", inventory=inventory)
+        except TRANSPORT_ERRORS as error:
+            detail = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
+            receipt.update(outcome="failed", reason=f"artifact download failed ({detail})", failure="artifact-unavailable")
         except (ValueError, TypeError, KeyError, RuntimeError, zipfile.BadZipFile, tarfile.TarError, StopIteration) as error:
             receipt.update(outcome="failed", reason=str(error), failure=getattr(error, "code", "malformed-artifact"))
         results.append(receipt)
