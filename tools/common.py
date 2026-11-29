@@ -7,6 +7,7 @@ import os
 import re
 import subprocess
 import time
+from http.client import IncompleteRead
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
@@ -18,6 +19,7 @@ COMMIT = r"[0-9a-f]{40}"
 DIGEST = r"[0-9a-f]{64}"
 BRANCHES = {"feed", "feed-staging"}
 FAMILIES = {"deb", "rpm", "ipk", "apk"}
+TRANSPORT_ERRORS = (URLError, TimeoutError, ConnectionError, IncompleteRead)
 
 
 def require(condition, message):
@@ -64,6 +66,19 @@ def fetch(url, destination):
     return None
 
 
+def retry(operation, transient):
+    for delay in (1, 4, 16, None):
+        try:
+            result = operation()
+        except TRANSPORT_ERRORS as error:
+            if delay is None or (isinstance(error, HTTPError) and not transient(error.code)):
+                raise
+            time.sleep(delay)
+        else:
+            break
+    return result
+
+
 def resolved_packages(declaration, target):
     family = "openwrt" if target["family"] in ("ipk", "apk") else target["family"]
     lists = declaration["build_dependencies"]
@@ -88,13 +103,8 @@ def version(unit, target):
 def namespace(target):
     family = target["family"]
     distribution, release, arch = (target[key] for key in ("distribution", "release", "arch"))
-    if family == "deb":
-        result = Path("apt", distribution)
-    elif family == "rpm":
-        result = Path("rpm", distribution, release, arch)
-    else:
-        result = Path("openwrt", release, arch)
-    return result
+    native = {"deb": ("apt", distribution), "rpm": ("rpm", distribution, release, arch)}
+    return Path(*native.get(family, ("openwrt", release, arch)))
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -124,7 +134,6 @@ class Workflow:
         self.secret = os.environ["CORECI_CALLBACK_SECRET"]
         require(bool(self.secret), "missing callback secret")
         self.http = build_opener(NoRedirect())
-        self.headers = None
         return None
 
     def request(self, path, fields=None):
@@ -135,22 +144,19 @@ class Workflow:
             headers = {"Content-Type": "application/x-www-form-urlencoded", "X-CoreCI-Timestamp": stamp,
                        "X-CoreCI-Signature-256": signature(self.secret, stamp, body)}
         request = Request(self.endpoint + path, body, headers)
-        result = None
-        for delay in (1, 4, 16, None):
-            if result is None:
-                try:
-                    with self.http.open(request, timeout=30) as response:
-                        result = response.status, response.headers, response.read(32 * 1024 * 1024 + 1)
-                except HTTPError as error:
-                    if error.code == 409 and path == "/claim":
-                        result = 409, {}, b""
-                    elif error.code != 503 or delay is None:
-                        raise
-                except (URLError, TimeoutError):
-                    if delay is None:
-                        raise
-                if result is None:
-                    time.sleep(delay)
+
+        def exchange():
+            with self.http.open(request, timeout=30) as response:
+                reply = response.status, response.headers, response.read(32 * 1024 * 1024 + 1)
+            return reply
+
+        try:
+            result = retry(exchange, lambda code: code == 503)
+        except HTTPError as error:
+            if error.code != 409 or path != "/claim":
+                raise
+            error.close()
+            result = 409, {}, b""
         require(len(result[2]) <= 32 * 1024 * 1024, "scheduler response exceeds size limit")
         return result
 
