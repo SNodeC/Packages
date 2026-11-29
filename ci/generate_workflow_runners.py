@@ -26,14 +26,6 @@ def routes(catalog):
             f"    runs-on: ${{{{ {' || '.join(choices)} }}}}\n")
 
 
-def smoke_route(catalog):
-    runners = json.dumps({target["id"]: target["runner"] for target in catalog["targets"]}, separators=(",", ":"))
-    defaults = json.dumps(catalog["smoke_targets"], separators=(",", ":"))
-    fallback = next(target["runner"] for target in catalog["targets"] if target["id"] == catalog["smoke_targets"]["deb"])
-    return (f"    runs-on: ${{{{ fromJSON('{runners}')[inputs.target || "
-            f"fromJSON('{defaults}')[inputs.family]] || '{fallback}' }}}}\n")
-
-
 def update(workflow, route, check):
     text = workflow.read_text()
     before, marker, rest = text.partition("    # BEGIN catalog runner routes\n")
@@ -54,8 +46,7 @@ def main():
     options = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     catalog = json.loads((root / "ci/targets.json").read_text())
-    for name, route in (("build", routes(catalog)), ("smoke", smoke_route(catalog))):
-        update(root / f".github/workflows/{name}.yml", route, options.check)
+    update(root / ".github/workflows/build.yml", routes(catalog), options.check)
     return None
 
 
