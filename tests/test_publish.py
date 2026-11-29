@@ -2,6 +2,7 @@ import gzip
 import io
 import json
 import os
+import signal
 import shutil
 import subprocess
 import sys
@@ -117,6 +118,61 @@ class PublisherTests(unittest.TestCase):
         shutil.copytree(ROOT / "ci", "ci")
         Path(".claim").write_text("a" * 64)
         return commit
+
+    def test_feed_archive_is_drained_before_waiting_for_git(self):
+        command("git", "init", "--bare", "remote.git")
+        command("git", "init", "-q", "actor")
+        self.enterContext(chdir("actor"))
+        command("git", "config", "user.name", "Fixture")
+        command("git", "config", "user.email", "fixture@example.invalid")
+        command("git", "config", "commit.gpgsign", "false")
+        command("git", "remote", "add", "origin", "../remote.git")
+        # This alignment leaves a full 10 KiB record after tar's end marker.
+        Path("payload").write_bytes(b"x" * 7681)
+        command("git", "add", "payload")
+        command("git", "commit", "-qm", "Feed with trailing archive record")
+        expected = command("git", "rev-parse", "HEAD")
+        command("git", "push", "origin", "HEAD:refs/heads/feed-staging")
+        result, output = self.stream_feed_in_child(expected)
+        self.assertEqual(result, 0, output.decode())
+        self.assertEqual(Path("extracted/payload").read_bytes(), Path("payload").read_bytes())
+        return None
+
+    def test_rejected_feed_entry_closes_the_archive_pipe(self):
+        self.initialize_feed([])
+        Path("a-escape").symlink_to("/outside-the-feed")
+        Path("z-payload").write_bytes(b"x" * (256 * 1024))
+        command("git", "add", "a-escape", "z-payload")
+        command("git", "commit", "-qm", "Rejected absolute symlink")
+        expected = command("git", "rev-parse", "HEAD")
+        command("git", "push", "origin", "HEAD:refs/heads/feed-staging")
+        result, output = self.stream_feed_in_child(expected)
+        self.assertNotEqual(result, 0)
+        self.assertIn(b"AbsoluteLinkError", output)
+        self.assertFalse(Path("extracted/a-escape").exists())
+        return None
+
+    def stream_feed_in_child(self, expected):
+        script = """
+import functools
+from pathlib import Path
+import subprocess
+import sys
+sys.path.insert(0, sys.argv[1])
+import publish
+publish.subprocess.Popen = functools.partial(subprocess.Popen, pipesize=4096)
+publish.stream_tree(Path("extracted"), "feed-staging", sys.argv[2])
+"""
+        with subprocess.Popen([sys.executable, "-c", script, str(ROOT / "tools"), expected],
+                              stdout=subprocess.PIPE, stderr=subprocess.STDOUT, start_new_session=True) as process:
+            try:
+                output, _ = process.communicate(timeout=10)
+            except subprocess.TimeoutExpired:
+                os.killpg(process.pid, signal.SIGKILL)
+                output, _ = process.communicate()
+                self.fail("feed extraction deadlocked waiting for git archive: " + output.decode())
+            result = process.returncode
+        return result, output
 
     def signing_key(self):
         signing = self.root / "fixture-key"

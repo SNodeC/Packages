@@ -122,8 +122,8 @@ def stream_tree(feed, branch, expected):
     run("git", "fetch", "--depth=1", "origin", "refs/heads/" + branch)
     require(capture("git", "rev-parse", "FETCH_HEAD") == expected, "expected feed head changed")
     feed.mkdir()
-    with subprocess.Popen(["git", "archive", expected], stdout=subprocess.PIPE) as process, \
-            tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+    with subprocess.Popen(["git", "archive", expected], stdout=subprocess.PIPE) as process, process.stdout as stream, \
+            tarfile.open(fileobj=stream, mode="r|", ignore_zeros=True) as archive:
         archive.extractall(feed, filter="data")
         require(process.wait() == 0, "cannot stream feed tree")
     return None
