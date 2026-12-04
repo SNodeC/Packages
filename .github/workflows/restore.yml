@@ -35,7 +35,6 @@ jobs:
           from publish import remote_refs
 
           workflow = Workflow("restores")
-          workflow.report("started")
           head = "refs/heads/feed"
           try:
               document = read_json(".document")
@@ -49,8 +48,8 @@ jobs:
                   run("git", "fetch", "--no-tags", "--depth=1", "origin", ref)
                   require(capture("git", "rev-parse", "FETCH_HEAD") == commit, "rollback point moved")
           except Exception as error:
-              workflow.report("finished", outcome="failed", reason=str(error))
+              workflow.report(outcome="failed", reason=str(error))
               raise
           if current != commit:
               run("git", "push", "--force-with-lease=" + head + ":" + current, "origin", commit + ":" + head)
-          workflow.report("finished", outcome="restored", target=target, commit=commit)
+          workflow.report(outcome="restored", target=target, commit=commit)

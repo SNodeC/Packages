@@ -315,14 +315,13 @@ def publish(plan, workflow, workspace):
         else:
             result = prepare(plan, workspace, refs)
             commit, command = prepare_push(workspace / "feed", plan, refs, workspace)
-            workflow.document(Path(".claim").read_text())
     except Exception as error:
         if ROLLBACK + publication not in refs:
-            workflow.report("finished", outcome="failed", failure="writer-failure", reason=str(error))
+            workflow.report(outcome="failed", failure="writer-failure", reason=str(error))
         raise
     if ROLLBACK + publication not in refs:
         run(*command)
-    workflow.report("finished", outcome="published", commit=commit, result=json.dumps(result, separators=(",", ":")))
+    workflow.report(outcome="published", commit=commit, result=json.dumps(result, separators=(",", ":")))
     return None
 
 
@@ -330,6 +329,5 @@ if __name__ == "__main__":
     workflow = Workflow("publications")
     plan = read_json(".document")
     check_plan(plan, workflow)
-    workflow.report("started")
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as directory:
         publish(plan, workflow, Path(directory))

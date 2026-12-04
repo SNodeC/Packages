@@ -84,7 +84,7 @@ apk add snodec mqttsuite
 | `smoke.yml` | Family or target, optional repositories and refs |
 
 Build, publish, and restore use `vars.CORECI_ORIGIN` to claim their attempt.
-They verify the signed grant and the SHA-256 of the frozen document. A rejected
+Each job verifies the signed claim and the SHA-256 of the frozen UTF-8 document carried in the grant, then sends one final report. A rejected
 claim ends the run. Builds verify the served digest and native identity of
 each bound package. The build artifact is retained for 90 days, subject to the
 repository retention setting.

@@ -114,7 +114,6 @@ class PublisherTests(unittest.TestCase):
         command("git", "commit", "--allow-empty", "-qm", "old unrelated snapshot")
         Path("keys").mkdir()
         shutil.copytree(ROOT / "ci", "ci")
-        Path(".claim").write_text("a" * 64)
         return commit
 
     def signing_key(self):
@@ -442,7 +441,7 @@ class PublisherTests(unittest.TestCase):
             with self.assertRaises(OSError):
                 publisher.publish(plan, self.workflow, self.root)
             prepare.assert_called_once()
-        self.workflow.report.assert_called_once_with("finished", outcome="failed", failure="writer-failure", reason="cannot write index")
+        self.workflow.report.assert_called_once_with(outcome="failed", failure="writer-failure", reason="cannot write index")
         self.workflow.report.reset_mock()
         with patch("publish.remote_refs", side_effect=OSError("remote timeout")):
             with self.assertRaises(OSError):

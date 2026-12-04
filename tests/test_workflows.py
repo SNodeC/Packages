@@ -35,7 +35,7 @@ class WorkflowTests(unittest.TestCase):
         stamp = str(int(time.time()) - changes.pop("age", 0))
         key = changes.pop("key", "key")
         signed = changes.pop("signed", True)
-        grant = dict(workflow.owner, granted=True, document_sha256=hashlib.sha256(document).hexdigest())
+        grant = dict(workflow.owner, granted=True, document=document.decode(), document_sha256=hashlib.sha256(document).hexdigest())
         grant.update(changes)
         body = json.dumps(grant).encode()
         headers = {"X-CoreCI-Timestamp": stamp}
@@ -44,17 +44,17 @@ class WorkflowTests(unittest.TestCase):
         return 200, headers, body
 
     def test_claim_binds_owner_and_exact_document_for_all_workflows(self):
-        document = b'{ "attempt": 1 }\n'
+        document = '{ "name": "Käse", "escaped": "\\n" }\n'.encode()
         for kind in ("requests", "publications", "restores"):
             workflow = Workflow(kind)
             reply = self.reply(workflow, document)
-            with patch.object(workflow, "request", side_effect=[reply, (200, {}, document)] * 2) as request:
+            with patch.object(workflow, "request", return_value=reply) as request:
                 self.assertTrue(workflow.claim())
                 self.assertTrue(workflow.claim())
             self.assertEqual(Path(".document").read_bytes(), document)
-            self.assertEqual(Path(".claim").read_text(), hashlib.sha256(document).hexdigest())
+            self.assertEqual(request.call_count, 2)
             self.assertEqual(request.call_args_list[0].args, ("/claim", dict(attempt=1, run_id=42, run_attempt=1)))
-            self.assertEqual(request.call_args_list[1].args, ("/attempts/1",))
+            self.assertEqual(request.call_args_list[1], request.call_args_list[0])
         return None
 
     def test_unsigned_forged_expired_mismatched_claims_fail_closed(self):
@@ -69,10 +69,10 @@ class WorkflowTests(unittest.TestCase):
                 self.assertEqual(request.call_count, 1)
                 self.assertFalse(Path(".document").exists())
         workflow = Workflow("publications")
-        with patch.object(workflow, "request", side_effect=[self.reply(workflow, document), (200, {}, b"{ }")]), \
+        with patch.object(workflow, "request", return_value=self.reply(workflow, document, document_sha256=hashlib.sha256(b"{ }").hexdigest())), \
                 self.assertRaisesRegex(ValueError, "document digest mismatch"):
             workflow.claim()
-        self.assertFalse(Path(".claim").exists())
+        self.assertFalse(Path(".document").exists())
         return None
 
     def test_duplicate_and_manual_rerun_end_successfully_without_work(self):
@@ -83,7 +83,7 @@ class WorkflowTests(unittest.TestCase):
                     with patch.object(workflow, "request", return_value=(409, {}, b"")) as request:
                         self.assertFalse(workflow.claim())
                     self.assertEqual(request.call_count, 1)
-        self.assertFalse(Path(".claim").exists())
+        self.assertFalse(Path(".document").exists())
         return None
 
     def test_trusted_origin_is_required(self):
@@ -107,9 +107,9 @@ class WorkflowTests(unittest.TestCase):
         return None
 
     def test_hmac_wire_vector(self):
-        body = b"scope=unit&build_id=a%7Et&phase=build&status=started&run_id=42"
+        body = b"attempt=1&run_id=42&run_attempt=1&status=finished&outcome=failed"
         self.assertEqual(signature("key", "1000", body),
-                         "sha256=de6e84d9b3c954395b93ee316d046f31f59741249a9958e2a98c5f081fb4226f")
+                         "sha256=2dedb11f5de80ec42c6fd166afdbab73b773e78a3f45ae6f63ed3355db10588f")
         return None
 
     def test_ci_contains_no_hard_coded_commit_sha(self):
@@ -225,12 +225,12 @@ class WorkflowTests(unittest.TestCase):
                 for label, commit in zip(("pre-x", "pre-x", "p2"), (snapshots[0], snapshots[0], snapshots[2])):
                     Path(".document").write_text(json.dumps(dict(target=label, commit=commit)))
                     exec(script, {})
-                    recorder.report.assert_called_with("finished", outcome="restored", target=label, commit=commit)
+                    recorder.report.assert_called_with(outcome="restored", target=label, commit=commit)
                     self.assertEqual(git("ls-remote", "origin", "refs/heads/feed").split()[0], commit)
                 Path(".document").write_text(json.dumps(dict(target="pre-x", commit=snapshots[1])))
                 with self.assertRaisesRegex(ValueError, "rollback point moved"):
                     exec(script, {})
-                recorder.report.assert_called_with("finished", outcome="failed", reason="rollback point moved")
+                recorder.report.assert_called_with(outcome="failed", reason="rollback point moved")
                 Path(".document").write_text(json.dumps(dict(target="pre-x", commit=snapshots[0])))
                 from common import run
                 def race(*args, **kwargs):
@@ -240,7 +240,7 @@ class WorkflowTests(unittest.TestCase):
                 recorder.reset_mock()
                 with patch("common.run", side_effect=race), self.assertRaises(subprocess.CalledProcessError):
                     exec(script, {})
-                recorder.report.assert_called_once_with("started")
+                recorder.report.assert_not_called()
             self.assertEqual(git("ls-remote", "origin", "refs/heads/feed").split()[0], snapshots[1])
             self.assertEqual(git("ls-remote", "origin", "refs/rollback/*"), before)
         return None
