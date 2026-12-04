@@ -130,7 +130,11 @@ class PublisherTests(unittest.TestCase):
         return private
 
     def plan(self, label, expected, items, **changes):
-        result = dict(publication=label, items=items, retirements=[])
+        result = dict(publication=label, items=items, retirements=[], rotate=None)
+        if label in ("p4", "p5", "p6"):
+            name = "p" + str(int(label[1:]) - 3)
+            ref = publisher.ROLLBACK + name
+            result["rotate"] = dict(name=name, commit=publisher.remote_refs(ref)[ref])
         result.update(changes)
         return result
 
@@ -460,7 +464,7 @@ class PublisherTests(unittest.TestCase):
         refs = publisher.remote_refs("refs/*")
         advance()
         with self.assertRaises(subprocess.CalledProcessError):
-            _, push = publisher.prepare_push(feed, "p1", refs, workspace)
+            _, push = publisher.prepare_push(feed, dict(publication="p1", rotate=None), refs, workspace)
             publisher.run(*push)
         self.assertEqual(publisher.remote_refs("refs/heads/feed")["refs/heads/feed"], new_head)
         self.assertEqual(publisher.remote_refs("refs/rollback/feed/*"), before)

@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, build_opener
 
 from build import identity, unpack_sdk
-from common import (DIGEST, FAMILIES, NAME, NATIVE_NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
+from common import (COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
                     capture, digest, fetch, matches, namespace, positive, read_json, require, retry, run, version, write_json)
 from indices import index
 from metadata import metadata
@@ -123,11 +123,8 @@ def stream_tree(feed, head):
     return None
 
 
-def prepare_push(feed, publication, refs, workspace):
-    points = sorted((int(capture("git", "show", "-s", "--format=%s", commit).split()[-1]), ref)
-                    for ref, commit in refs.items() if ref.startswith(ROLLBACK)
-                    and ref[len(ROLLBACK):] not in {"pre-x", "first-y"})
-    rank = points[-1][0] + 1 if points else 1
+def prepare_push(feed, plan, refs, workspace):
+    publication = plan["publication"]
     environment = dict(os.environ, GIT_DIR=str(Path(".git").resolve()), GIT_WORK_TREE=str(feed),
                        GIT_INDEX_FILE=str(workspace / "index"), GIT_AUTHOR_NAME="github-actions[bot]",
                        GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com",
@@ -135,11 +132,16 @@ def prepare_push(feed, publication, refs, workspace):
                        GIT_COMMITTER_EMAIL="41898282+github-actions[bot]@users.noreply.github.com")
     run("git", "add", "--", ".", cwd=feed, env=environment)
     tree = capture("git", "write-tree", env=environment)
-    commit = capture("git", "commit-tree", tree, "-m", f"Publish {publication} sequence {rank}", env=environment)
+    commit = capture("git", "commit-tree", tree, "-m", f"Publish {publication}", env=environment)
     updates = {HEAD: commit, ROLLBACK + publication: commit}
     if ROLLBACK + "first-y" not in refs:
         updates[ROLLBACK + "first-y"] = commit
-    updates.update((ref, "") for _, ref in points[:-2])
+    rotate = plan["rotate"]
+    if rotate is not None:
+        name = rotate["name"]
+        require(matches(NAME, name) and name not in ("first-y", "pre-x", publication) and
+                refs.get(ROLLBACK + name) == rotate["commit"] and matches(COMMIT, rotate["commit"]), "rollback point moved")
+        updates[ROLLBACK + name] = ""
     leases = [f"--force-with-lease={ref}:{refs.get(ref, '')}" for ref in updates]
     return commit, ["git", "push", "--atomic", *leases, "origin", *[f"{value}:{ref}" for ref, value in updates.items()]]
 
@@ -310,7 +312,7 @@ def publish(plan, workflow, workspace):
                     item["outcome"] = "already published"
         else:
             result = prepare(plan, workspace, refs)
-            commit, command = prepare_push(workspace / "feed", publication, refs, workspace)
+            commit, command = prepare_push(workspace / "feed", plan, refs, workspace)
             workflow.document(Path(".claim").read_text())
     except Exception as error:
         if ROLLBACK + publication not in refs:
