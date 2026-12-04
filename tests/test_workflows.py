@@ -9,6 +9,7 @@ import tempfile
 import time
 import unittest
 from contextlib import chdir
+from textwrap import dedent
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -42,9 +43,9 @@ class WorkflowTests(unittest.TestCase):
             headers["X-CoreCI-Signature-256"] = signature(key, stamp, body)
         return 200, headers, body
 
-    def test_claim_binds_owner_and_exact_document_for_both_workflows(self):
+    def test_claim_binds_owner_and_exact_document_for_all_workflows(self):
         document = b'{ "attempt": 1 }\n'
-        for kind in ("requests", "publications"):
+        for kind in ("requests", "publications", "restores"):
             workflow = Workflow(kind)
             reply = self.reply(workflow, document)
             with patch.object(workflow, "request", side_effect=[reply, (200, {}, document)] * 2) as request:
@@ -76,7 +77,7 @@ class WorkflowTests(unittest.TestCase):
 
     def test_duplicate_and_manual_rerun_end_successfully_without_work(self):
         for attempt in ("1", "2"):
-            for kind in ("requests", "publications"):
+            for kind in ("requests", "publications", "restores"):
                 with patch.dict(os.environ, GITHUB_RUN_ATTEMPT=attempt):
                     workflow = Workflow(kind)
                     with patch.object(workflow, "request", return_value=(409, {}, b"")) as request:
@@ -91,7 +92,7 @@ class WorkflowTests(unittest.TestCase):
                 Workflow("requests")
         workflow = Workflow("requests")
         self.assertEqual(workflow.endpoint, "https://core.example:8443/api/v1/requests/req1")
-        for name in ("build", "publish"):
+        for name in ("build", "publish", "restore"):
             text = (ROOT / ".github" / "workflows" / (name + ".yml")).read_text()
             self.assertIn("vars.CORECI_ORIGIN", text)
             self.assertNotRegex(text, r"(?im)^\s+\w*url:\s*$")
@@ -201,7 +202,7 @@ class WorkflowTests(unittest.TestCase):
                     self.assertEqual(installed.read_text(), "fixture keyring\n")
         return None
 
-    def test_restore_updates_only_branch_and_requires_expected_head(self):
+    def test_claimed_restore_uses_target_and_lease_and_preserves_rollback_points(self):
         git = lambda *args: subprocess.run(["git", *args], check=True, text=True, capture_output=True).stdout.strip()
         git("init", "--bare", "remote.git")
         git("init", "actor")
@@ -215,21 +216,34 @@ class WorkflowTests(unittest.TestCase):
                 git("commit", "--allow-empty", "-m", label)
                 snapshots.append(git("rev-parse", "HEAD"))
             for label, commit in zip(("pre-x", "p1", "p2"), snapshots):
-                git("push", "origin", commit + ":refs/snapshots/feed/" + label)
-            git("push", "origin", "HEAD:refs/heads/feed-staging")
-            lines = (ROOT / ".github/workflows/restore.yml").read_text().splitlines()
-            self.assertIn("run-name: restore ${{ inputs.feed_branch }} ${{ inputs.snapshot_ref }}", lines)
-            script = "\n".join(line[10:] for line in lines[lines.index("        run: |") + 1:])
-            before = git("ls-remote", "origin", "refs/snapshots/*")
-            env = dict(os.environ, FEED_BRANCH="feed-staging", SNAPSHOT="refs/snapshots/feed/pre-x",
-                       EXPECTED_HEAD=snapshots[1])
-            result = subprocess.run(["bash", "-e", "-c", script], env=env, capture_output=True)
-            self.assertNotEqual(result.returncode, 0)
-            expected = snapshots[-1]
-            for label, commit in zip(("pre-x", "p1", "p2"), snapshots):
-                env.update(SNAPSHOT="refs/snapshots/feed/" + label, EXPECTED_HEAD=expected)
-                subprocess.run(["bash", "-e", "-c", script], env=env, check=True, capture_output=True)
-                self.assertEqual(git("ls-remote", "origin", "refs/heads/feed-staging").split()[0], commit)
-                expected = commit
-            self.assertEqual(git("ls-remote", "origin", "refs/snapshots/*"), before)
+                git("push", "origin", commit + ":refs/rollback/feed/" + label)
+            git("push", "origin", "HEAD:refs/heads/feed")
+            workflow = (ROOT / ".github/workflows/restore.yml").read_text()
+            self.assertIn("run-name: restore ${{ inputs.restore_id }}/${{ inputs.attempt }}", workflow)
+            self.assertIn("tools/common.py claim restores", workflow)
+            script = compile(dedent(workflow.split("        run: |\n")[1]), "restore.yml", "exec")
+            before = git("ls-remote", "origin", "refs/rollback/*")
+            recorder = Mock()
+            with patch("common.Workflow", return_value=recorder):
+                for label, commit in zip(("pre-x", "pre-x", "p2"), (snapshots[0], snapshots[0], snapshots[2])):
+                    Path(".document").write_text(json.dumps(dict(target=label, commit=commit)))
+                    exec(script, {})
+                    recorder.report.assert_called_with("finished", outcome="restored", target=label, commit=commit)
+                    self.assertEqual(git("ls-remote", "origin", "refs/heads/feed").split()[0], commit)
+                Path(".document").write_text(json.dumps(dict(target="pre-x", commit=snapshots[1])))
+                with self.assertRaisesRegex(ValueError, "rollback point moved"):
+                    exec(script, {})
+                recorder.report.assert_called_with("finished", outcome="failed", reason="rollback point moved")
+                Path(".document").write_text(json.dumps(dict(target="pre-x", commit=snapshots[0])))
+                from common import run
+                def race(*args, **kwargs):
+                    if args[1] == "push":
+                        git("push", "--force", "origin", snapshots[1] + ":refs/heads/feed")
+                    return run(*args, **kwargs)
+                recorder.reset_mock()
+                with patch("common.run", side_effect=race), self.assertRaises(subprocess.CalledProcessError):
+                    exec(script, {})
+                recorder.report.assert_called_once_with("started")
+            self.assertEqual(git("ls-remote", "origin", "refs/heads/feed").split()[0], snapshots[1])
+            self.assertEqual(git("ls-remote", "origin", "refs/rollback/*"), before)
         return None
