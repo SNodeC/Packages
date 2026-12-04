@@ -132,7 +132,7 @@ def prepare_push(feed, plan, refs, workspace):
                        GIT_COMMITTER_EMAIL="41898282+github-actions[bot]@users.noreply.github.com")
     run("git", "add", "--", ".", cwd=feed, env=environment)
     tree = capture("git", "write-tree", env=environment)
-    commit = capture("git", "commit-tree", tree, "-m", f"Publish {publication}", env=environment)
+    commit = capture("git", "commit-tree", tree, "-p", refs[HEAD], "-m", f"Publish {publication}", env=environment)
     updates = {HEAD: commit, ROLLBACK + publication: commit}
     if ROLLBACK + "first-y" not in refs:
         updates[ROLLBACK + "first-y"] = commit
@@ -142,8 +142,9 @@ def prepare_push(feed, plan, refs, workspace):
         require(matches(NAME, name) and name not in ("first-y", "pre-x", publication) and
                 refs.get(ROLLBACK + name) == rotate["commit"] and matches(COMMIT, rotate["commit"]), "rollback point moved")
         updates[ROLLBACK + name] = ""
-    leases = [f"--force-with-lease={ref}:{refs.get(ref, '')}" for ref in updates]
-    return commit, ["git", "push", "--atomic", *leases, "origin", *[f"{value}:{ref}" for ref, value in updates.items()]]
+    leases = [f"--force-with-lease={ref}:{refs.get(ref, '')}" for ref in updates if ref != HEAD]
+    return commit, ["git", "-c", f"core.hooksPath={Path(__file__).resolve().parent / 'hooks'}", "-c",
+                    "coreci.feedHead=" + refs[HEAD], "push", "--atomic", *leases, "origin", *[f"{value}:{ref}" for ref, value in updates.items()]]
 
 
 def load_ledger(feed):
@@ -228,6 +229,7 @@ def prepare(plan, workspace, refs):
     feed = workspace / "feed"
     stream_tree(feed, refs[HEAD])
     ledger = load_ledger(feed)
+    require(ledger.get("result", {}).get("publication") == plan["predecessor"], "ledger predecessor mismatch")
     first = refs.get(ROLLBACK + "first-y")
     cleanup = first and time.time() >= int(capture("git", "show", "-s", "--format=%ct", first)) + 30 * 86400
     files, gpg, home, fingerprint = signers(workspace)

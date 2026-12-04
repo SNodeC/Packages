@@ -130,7 +130,9 @@ class PublisherTests(unittest.TestCase):
         return private
 
     def plan(self, label, expected, items, **changes):
-        result = dict(publication=label, items=items, retirements=[], rotate=None)
+        ledger = json.loads(command("git", "show", expected + ":publications.json"))
+        predecessor = ledger.get("result", {}).get("publication") if isinstance(ledger, dict) else None
+        result = dict(publication=label, items=items, retirements=[], rotate=None, predecessor=predecessor)
         if label in ("p4", "p5", "p6"):
             name = "p" + str(int(label[1:]) - 3)
             ref = publisher.ROLLBACK + name
@@ -283,6 +285,7 @@ class PublisherTests(unittest.TestCase):
             plan = self.plan("p" + str(revision), expected, [item("fixture", revision)])
             if revision == 3:
                 plan["retirements"] = [dict(item=item("fixture", 1)["item"], revision=1, paths=[old_path])]
+            predecessor = expected
             feed, expected = self.execute_plan(plan, paths, private)
             if revision == 3:
                 ledger = read_json(feed / "publications.json")
@@ -291,7 +294,7 @@ class PublisherTests(unittest.TestCase):
                 self.assertTrue((feed / old_path).is_file())
                 current = (feed / index / "Packages").read_text()
                 self.assertNotIn(Path(old_path).name, current)
-            self.assertEqual(command("git", "rev-list", "--count", expected), "1")
+            self.assertEqual(command("git", "cat-file", "-p", expected).splitlines()[1], "parent " + predecessor)
             self.assertEqual(command("git", "rev-parse", expected + ":apt/dists"), legacy_tree)
             self.assertEqual((feed / "apt/pool/fixture").read_bytes(), b"legacy payload\x00")
         self.assertFalse((feed / old_path).exists())
@@ -463,6 +466,26 @@ class PublisherTests(unittest.TestCase):
         after = publisher.remote_refs("refs/rollback/feed/*")
         for ref in (publisher.ROLLBACK + name for name in ("pre-x", "first-y", "one", "two", "three")):
             self.assertEqual(after[ref], refs[ref])
+        return None
+
+    def test_late_writer_cannot_publish_over_a_newer_ledger(self):
+        old = self.initialize_feed([])
+        plan = self.plan("late", old, [])
+        refs = publisher.remote_refs("refs/*")
+        late = self.root / "late-work"
+        feed = late / "feed"
+        feed.mkdir(parents=True)
+        _, delayed = publisher.prepare_push(feed, plan, refs, late)
+        # Another complete publication wins while the old process holds its prepared commit.
+        _, current = self.execute_plan(self.plan("newer", old, []), {}, self.signing_key())
+        with self.assertRaises(subprocess.CalledProcessError):
+            publisher.run(*delayed)
+        retry = self.root / "late-retry"
+        retry.mkdir()
+        with self.assertRaisesRegex(ValueError, "ledger predecessor mismatch"):
+            publisher.publish(plan, self.workflow, retry)
+        self.assertEqual(publisher.remote_refs(publisher.HEAD)[publisher.HEAD], current)
+        self.assertEqual(publisher.remote_refs(publisher.ROLLBACK + "late"), {})
         return None
 
     def test_actual_lease_rejects_racing_head_without_creating_or_deleting_refs(self):
