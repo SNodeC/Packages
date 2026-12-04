@@ -447,6 +447,24 @@ class PublisherTests(unittest.TestCase):
         self.workflow.report.assert_not_called()
         return None
 
+    def test_rotation_uses_only_the_reserved_ref_and_expected_commit(self):
+        commit = self.initialize_feed([])
+        workspace = self.root / "rotation"
+        feed = workspace / "feed"
+        feed.mkdir(parents=True)
+        for name in ("first-y", "one", "two", "three"):
+            command("git", "push", "origin", commit + ":" + publisher.ROLLBACK + name)
+        refs = publisher.remote_refs("refs/*")
+        for name, expected in (("pre-x", commit), ("first-y", commit), ("two", "0" * 40)):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "rollback point moved"):
+                publisher.prepare_push(feed, dict(publication="next", rotate=dict(name=name, commit=expected)), refs, workspace)
+        _, push = publisher.prepare_push(feed, dict(publication="next", rotate=None), refs, workspace)
+        publisher.run(*push)
+        after = publisher.remote_refs("refs/rollback/feed/*")
+        for ref in (publisher.ROLLBACK + name for name in ("pre-x", "first-y", "one", "two", "three")):
+            self.assertEqual(after[ref], refs[ref])
+        return None
+
     def test_actual_lease_rejects_racing_head_without_creating_or_deleting_refs(self):
         expected = self.initialize_feed([])
         workspace = self.root / "push"
