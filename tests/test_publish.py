@@ -34,7 +34,7 @@ def command(*args):
 
 
 def item(name, revision, target=DEB):
-    result = dict(package=name, version="1.0.0", revision=revision, request=f"{name}-{revision}",
+    result = dict(item=sum(name.encode()), package=name, version="1.0.0", revision=revision, request=f"{name}-{revision}",
                   target=target, identity="a" * 64, artifact_id=5, artifact_digest="b" * 64,
                   attempt=1, run_id=42, repo="fixture/" + name, commit="a" * 40,
                   ci_commit="b" * 40, bindings=[], closure=[])
@@ -87,7 +87,7 @@ class PublisherTests(unittest.TestCase):
         self.root = Path(self.enterContext(tempfile.TemporaryDirectory(dir=root)))
         self.enterContext(chdir(self.root))
         self.enterContext(patch.dict(os.environ, GITHUB_REPOSITORY="Fixture/Packages",
-                                    FEED_BRANCH="feed-staging", FAULT="none"))
+                                    FIXTURE="publisher"))
         self.workflow = Mock()
         return None
 
@@ -109,10 +109,9 @@ class PublisherTests(unittest.TestCase):
         command("git", "add", ".")
         command("git", "commit", "-qm", "old feed")
         commit = command("git", "rev-parse", "HEAD")
-        command("git", "push", "origin", "HEAD:refs/heads/feed-staging",
-                "HEAD:refs/snapshots/feed-staging/pre-x", "HEAD:refs/snapshots/feed-staging/current")
+        command("git", "push", "origin", "HEAD:refs/heads/feed",
+                "HEAD:refs/rollback/feed/pre-x")
         command("git", "commit", "--allow-empty", "-qm", "old unrelated snapshot")
-        command("git", "push", "origin", "HEAD:refs/snapshots/feed-staging/stale")
         Path("keys").mkdir()
         shutil.copytree(ROOT / "ci", "ci")
         Path(".claim").write_text("a" * 64)
@@ -131,9 +130,7 @@ class PublisherTests(unittest.TestCase):
         return private
 
     def plan(self, label, expected, items, **changes):
-        result = dict(publication=label, attempt=1, expected_head=expected, deadline=time.time() + 60,
-                      feed_branch="feed-staging", fault="none", items=items, retirements=[],
-                      delete_snapshots=[], retire_legacy_apt=False, legacy_dates={}, acknowledged_receipts=[])
+        result = dict(publication=label, items=items, retirements=[])
         result.update(changes)
         return result
 
@@ -153,7 +150,7 @@ class PublisherTests(unittest.TestCase):
                         OPENWRT_USIGN_PRIVATE_KEY="fixture", OPENWRT_APK_PRIVATE_KEY="fixture"), \
                 patch("publish.artifact", side_effect=copy):
             publisher.publish(plan, self.workflow, workspace)
-        head = publisher.remote_refs("refs/heads/feed-staging")["refs/heads/feed-staging"]
+        head = publisher.remote_refs("refs/heads/feed")["refs/heads/feed"]
         return workspace / "feed", head
 
     def test_unknown_deb_repository_builds_and_publishes_from_its_own_ci(self):
@@ -209,9 +206,9 @@ class PublisherTests(unittest.TestCase):
         feed, committed = self.execute_plan(self.plan("p.1", head, [request]), {"b.1": artifact}, self.signing_key())
         self.assertNotEqual(committed, head)
         ledger = read_json(feed / "publications.json")
-        self.assertEqual(ledger["receipts"][0]["outcome"], "published")
+        self.assertEqual(ledger["result"]["items"][0]["outcome"], "published")
         entry, = ledger["entries"]
-        self.assertEqual((entry["repo"], entry["commit"], entry["ci_commit"]), (request["repository"], source, ci))
+        self.assertEqual(entry["identity"], request["identity"])
         package, = entry["inventory"]
         self.assertEqual(digest(feed / package["path"]), digest(artifact))
         return None
@@ -228,10 +225,10 @@ class PublisherTests(unittest.TestCase):
                 patch("publish.unpack_sdk") as unpack, self.assertRaisesRegex(ValueError, "catalog apk_signing_sdk"):
             publisher.publish(plan, self.workflow, workspace)
         unpack.assert_not_called()
-        self.assertEqual(publisher.remote_refs("refs/heads/feed-staging")["refs/heads/feed-staging"], head)
+        self.assertEqual(publisher.remote_refs("refs/heads/feed")["refs/heads/feed"], head)
         return None
 
-    def test_openwrt_publication_retains_frozen_registration_path(self):
+    def test_openwrt_publication_reports_served_bytes(self):
         head = self.initialize_feed([])
         artifact = self.root / "fixture_1.0.0-r1_x86_64.ipk"
         make_ipk(artifact)
@@ -241,12 +238,11 @@ class PublisherTests(unittest.TestCase):
             feed, _ = self.execute_plan(plan, {request["request"]: artifact}, self.signing_key())
         self.assertEqual(unpack.call_args.args[0]["id"], read_json("ci/targets.json")["apk_signing_sdk"])
         ledger = read_json(feed / "publications.json")
-        self.assertEqual(ledger["receipts"][0]["outcome"], "published")
-        self.assertEqual(ledger["entries"][0]["openwrt_register"], "ci/hooks/recipe.sh")
-        self.assertEqual(ledger["entries"][0]["ci_commit"], request["ci_commit"])
+        self.assertEqual(ledger["result"]["items"][0]["outcome"], "published")
+        self.assertEqual(ledger["entries"][0]["inventory"][0]["served_sha256"], digest(artifact))
         return None
 
-    def test_atomic_push_legacy_apt_receipts_by_hash_and_retired_payloads(self):
+    def test_atomic_push_legacy_apt_final_report_by_hash_and_retired_payloads(self):
         expected = self.initialize_feed([])
         self.enterContext(patch.dict(os.environ, GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1"))
         for key in ("GIT_AUTHOR_NAME", "GIT_AUTHOR_EMAIL", "GIT_COMMITTER_NAME", "GIT_COMMITTER_EMAIL"):
@@ -264,31 +260,29 @@ class PublisherTests(unittest.TestCase):
         directory.mkdir()
         paths["runtime-1"] = make_deb(directory, "runtime", 1)
         paths["malformed-1"] = None
-        plan = self.plan("p1", expected, [item("fixture", 1), item("runtime", 1), item("malformed", 1)],
-                         delete_snapshots=["refs/snapshots/feed-staging/stale"])
+        plan = self.plan("p1", expected, [item("fixture", 1), item("runtime", 1), item("malformed", 1)])
         feed, expected = self.execute_plan(plan, paths, private)
         self.assertEqual(command("git", "show", "-s", "--format=%an|%cn", expected),
                          "github-actions[bot]|github-actions[bot]")
-        refs = publisher.remote_refs("refs/snapshots/feed-staging/*")
-        self.assertNotIn("refs/snapshots/feed-staging/stale", refs)
-        self.assertIn("refs/snapshots/feed-staging/pre-x", refs)
-        self.assertEqual(refs["refs/snapshots/feed-staging/p1"], expected)
+        refs = publisher.remote_refs("refs/rollback/feed/*")
+        self.assertEqual(refs["refs/rollback/feed/first-y"], expected)
+        self.assertIn("refs/rollback/feed/pre-x", refs)
+        self.assertEqual(refs["refs/rollback/feed/p1"], expected)
         ledger = read_json(feed / "publications.json")
-        self.assertEqual(ledger["publication"], plan["publication"])
-        self.assertEqual([r["outcome"] for r in ledger["receipts"]], ["published", "published", "failed"])
+        self.assertEqual(ledger["result"]["publication"], plan["publication"])
+        self.assertEqual([r["outcome"] for r in ledger["result"]["items"]], ["published", "published", "failed"])
         index = "apt/debian/dists/trixie/main/binary-amd64"
         first_hash = digest(feed / index / "Packages")
         old_path = ledger["entries"][0]["inventory"][0]["path"]
-        legacy_tree = command("git", "rev-parse", refs["refs/snapshots/feed-staging/pre-x"] + ":apt/dists")
+        legacy_tree = command("git", "rev-parse", refs["refs/rollback/feed/pre-x"] + ":apt/dists")
         for revision in range(2, 6):
             plan = self.plan("p" + str(revision), expected, [item("fixture", revision)])
             if revision == 3:
-                plan["retirements"] = [["fixture", "1.0.0", 1, DEB["id"]]]
-                plan["acknowledged_receipts"] = [["p1", 1, "fixture-1"]]
+                plan["retirements"] = [dict(item=item("fixture", 1)["item"], revision=1, paths=[old_path])]
             feed, expected = self.execute_plan(plan, paths, private)
             if revision == 3:
                 ledger = read_json(feed / "publications.json")
-                self.assertNotIn("fixture-1", [r["request"] for r in ledger["receipts"]])
+                self.assertNotIn("fixture-1", [r["request"] for r in ledger["result"]["items"]])
                 self.assertTrue((feed / index / "by-hash/SHA256" / first_hash).is_file())
                 self.assertTrue((feed / old_path).is_file())
                 current = (feed / index / "Packages").read_text()
@@ -307,12 +301,45 @@ class PublisherTests(unittest.TestCase):
         command("gpgv", "--keyring", str(self.root / "pub.gpg"), str(release / "Release.gpg"), str(release / "Release"))
         command("gpgv", "--keyring", str(self.root / "pub.gpg"), str(release / "InRelease"))
         self.assertEqual(len(list((feed / index / "by-hash/SHA256").iterdir())), 6)
-        retired, _ = self.execute_plan(self.plan("p6", expected, [], retire_legacy_apt=True), {}, private)
-        self.assertEqual(read_json(retired / "publications.json")["publication"], "p6")
+        with patch("publish.time.time", return_value=time.time() + 31 * 86400):
+            retired, _ = self.execute_plan(self.plan("p6", expected, [], retirements=[dict(item=item("runtime", 1)["item"], revision=1, paths=[ledger["entries"][0]["inventory"][0]["path"]])]), {}, private)
+        self.assertEqual(set(publisher.remote_refs("refs/rollback/feed/*")), {
+            "refs/rollback/feed/" + label for label in ("pre-x", "first-y", "p4", "p5", "p6")})
+        self.assertEqual(read_json(retired / "publications.json")["result"]["publication"], "p6")
         self.assertFalse((retired / "apt/dists").exists())
         self.assertFalse((retired / "apt/pool").exists())
         self.assertFalse((retired / "apt/SOURCES.md").exists())
         self.assertTrue((retired / index / "Packages").exists())
+        return None
+
+    def test_retiring_one_of_two_owners_preserves_the_shared_split(self):
+        head = self.initialize_feed([])
+        key = self.signing_key()
+        package = make_deb(self.root, "common", 1)
+        owners = [item("first", 1), item("second", 1)]
+        feed, head = self.execute_plan(self.plan("p1", head, owners), {o["request"]: package for o in owners}, key)
+        entries = read_json(feed / "publications.json")["entries"]
+        path = entries[0]["inventory"][0]["path"]
+        retired = dict(item=owners[0]["item"], revision=1, paths=[path])
+        feed, _ = self.execute_plan(self.plan("p2", head, [], retirements=[retired]), {}, key)
+        remaining, = read_json(feed / "publications.json")["entries"]
+        self.assertEqual(remaining["item"], owners[1]["item"])
+        self.assertEqual(digest(feed / path), digest(package))
+        return None
+
+    def test_changed_served_bytes_exclude_only_republished_item(self):
+        head = self.initialize_feed([])
+        bad, good = item("older", 1), item("sibling", 1)
+        bad["prior_served"] = {"original/path": "e" * 64}
+        artifacts = {}
+        for owner in (bad, good):
+            directory = self.root / owner["package"]
+            directory.mkdir()
+            artifacts[owner["request"]] = make_deb(directory, owner["package"], 1)
+        feed, _ = self.execute_plan(self.plan("p1", head, [bad, good]), artifacts, self.signing_key())
+        first, second = read_json(feed / "publications.json")["result"]["items"]
+        self.assertEqual((first["failure"], second["outcome"]), ("served-digest-changed", "published"))
+        self.assertEqual(list(feed.rglob(artifacts[bad["request"]].name)), [])
         return None
 
     def test_namespace_collision_is_quarantined_and_rpm_digest_records_signing(self):
@@ -342,13 +369,13 @@ class PublisherTests(unittest.TestCase):
         packages["fixture-1"] = conflict
         feed, _ = self.execute_plan(self.plan("r2", expected, [item("fixture", 1, RPM), duplicate,
                                     item("fixture", 2, RPM)]), packages, private)
-        receipts = read_json(feed / "publications.json")["receipts"][-3:]
+        receipts = read_json(feed / "publications.json")["result"]["items"]
         self.assertEqual(receipts[0]["failure"], "immutable-conflict")
-        self.assertEqual(receipts[1]["reason"], "already published")
+        self.assertEqual(receipts[1]["outcome"], "already published")
         self.assertEqual(receipts[2]["outcome"], "published")
         return None
 
-    def test_legacy_import_records_old_database_or_branch_pre_x_timestamp(self):
+    def test_legacy_payloads_remain_in_native_indices(self):
         expected = self.initialize_feed([])
         date = int(command("git", "show", "-s", "--format=%ct", expected))
         feed = self.root / "input"
@@ -363,17 +390,11 @@ class PublisherTests(unittest.TestCase):
         make_ipk(ipk_path)
         legacy = [dict(unit=dict(package="fixture", version="1.0.0", revision=1), target=target,
                        files={path.relative_to(feed).as_posix(): "old"}) for target, path in ((RPM, rpm_path), (IPK, ipk_path))]
-        plan = self.plan("legacy", expected, [], legacy_dates={"fixture/1.0.0/1/" + RPM["id"]: date - 500})
-        ledger = dict(entries=[], legacy=legacy)
-        publisher.import_legacy(feed, ledger, plan, {publisher.namespace(RPM), publisher.namespace(IPK)}, None)
-        self.assertEqual(ledger["legacy"], [])
-        self.assertEqual([entry["published_at"] for entry in ledger["entries"]], [date - 500, date])
-        rpm_entry, ipk_entry = [entry["inventory"][0] for entry in ledger["entries"]]
-        self.assertEqual(rpm_entry["sha256"], "unknown")
-        self.assertEqual(ipk_entry["sha256"], "unknown")
-        self.assertEqual(rpm_entry["served_sha256"], digest(rpm_path))
-        self.assertEqual(ipk_entry["served_sha256"], digest(ipk_path))
-        self.assertEqual(ipk_entry["runtime_dependencies"], ["runtime"])
+        write_json(feed / "publications.json", legacy)
+        ledger = publisher.load_ledger(feed)
+        self.assertTrue(all(entry["legacy"] for entry in ledger["entries"]))
+        self.assertEqual({entry["inventory"][0]["path"] for entry in ledger["entries"]},
+                         {path.relative_to(feed).as_posix() for path in (rpm_path, ipk_path)})
         publisher.index(feed, ledger, RPM, "fixture", self.root, Mock(), {})
         location = ET.parse(rpm / "repodata/repomd.xml").find(".//{*}data[@type='primary']/{*}location")
         primary = rpm / location.attrib["href"]
@@ -389,33 +410,22 @@ class PublisherTests(unittest.TestCase):
                                        "-m", str(ipk / "Packages"), "-x", str(ipk / "Packages.sig"))
         return None
 
-    def test_staging_fault_leaves_receipt_in_pushed_snapshot_without_callback(self):
+    def test_lost_final_report_replays_committed_result_without_downloading_or_pushing(self):
         expected = self.initialize_feed([])
-        private = self.signing_key()
-        package = make_deb(self.root, "fixture", 1)
-        plan = self.plan("fault", expected, [item("fixture", 1)], fault="after_push")
-        with self.assertRaisesRegex(SystemExit, "after successful feed push"):
-            self.execute_plan(plan, {"fixture-1": package}, private)
-        self.workflow.report.assert_not_called()
-        head = publisher.remote_refs("refs/heads/feed-staging")["refs/heads/feed-staging"]
-        self.assertNotEqual(head, expected)
-        refs = publisher.remote_refs("refs/snapshots/feed-staging/*")
-        self.assertEqual(refs["refs/snapshots/feed-staging/fault"], head)
-        receipt, = json.loads(command("git", "show", head + ":publications.json"))["receipts"]
-        self.assertEqual((receipt["publication"], receipt["request"], receipt["outcome"]),
-                         ("fault", "fixture-1", "published"))
-        return None
-
-    def test_expected_head_and_pre_x_snapshots_are_protected(self):
-        expected = self.initialize_feed([])
-        workspace = self.root / "push"
-        workspace.mkdir()
-        branch = "refs/snapshots/feed-staging/"
-        for forbidden in ("pre-x", "current"):
-            plan = self.plan("p1", expected, [], delete_snapshots=[branch + forbidden])
-            with self.assertRaisesRegex(ValueError, "protected"):
-                publisher.push(workspace, plan, self.workflow, workspace)
-            self.assertEqual(publisher.remote_refs("refs/heads/feed-staging")["refs/heads/feed-staging"], expected)
+        plan = self.plan("p1", expected, [item("fixture", 1)])
+        self.workflow.report.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError):
+            self.execute_plan(plan, {"fixture-1": make_deb(self.root, "fixture", 1)}, self.signing_key())
+        refs = publisher.remote_refs("refs/*")
+        self.workflow.report.side_effect = None
+        with patch("publish.prepare") as prepare, patch("publish.push") as push:
+            publisher.publish(plan, self.workflow, self.root)
+        prepare.assert_not_called()
+        push.assert_not_called()
+        report = self.workflow.report.call_args.kwargs
+        self.assertEqual(report["commit"], refs["refs/rollback/feed/p1"])
+        self.assertEqual(json.loads(report["result"])["items"][0]["outcome"], "already published")
+        self.assertEqual(publisher.remote_refs("refs/*"), refs)
         return None
 
     def test_actual_lease_rejects_racing_head_without_creating_or_deleting_refs(self):
@@ -426,29 +436,31 @@ class PublisherTests(unittest.TestCase):
         feed.mkdir()
         (feed / "payload").write_text("new")
         new_head = capture("git", "rev-parse", "HEAD")
-        before = publisher.remote_refs("refs/snapshots/feed-staging/*")
+        before = publisher.remote_refs("refs/rollback/feed/*")
 
         def advance(*args):
-            command("git", "push", "origin", "HEAD:refs/heads/feed-staging")
+            command("git", "push", "origin", "HEAD:refs/heads/feed")
             return None
 
-        self.workflow.document.side_effect = advance
-        plan = self.plan("p1", expected, [], delete_snapshots=["refs/snapshots/feed-staging/stale"])
+        refs = publisher.remote_refs("refs/*")
+        advance()
         with self.assertRaises(subprocess.CalledProcessError):
-            publisher.push(feed, plan, self.workflow, workspace)
-        self.assertEqual(publisher.remote_refs("refs/heads/feed-staging")["refs/heads/feed-staging"], new_head)
-        self.assertEqual(publisher.remote_refs("refs/snapshots/feed-staging/*"), before)
+            publisher.push(feed, "p1", refs, workspace)
+        self.assertEqual(publisher.remote_refs("refs/heads/feed")["refs/heads/feed"], new_head)
+        self.assertEqual(publisher.remote_refs("refs/rollback/feed/*"), before)
         return None
 
     def test_zip_verification_checks_digest_names_and_manifest(self):
         package = b"content"
         request = item("fixture", 1)
         filename = "fixture_1.0.0-1~trixie_amd64.deb"
-        members = {filename: package, "inventory.json": b"[]"}
+        members = {filename: package}
         import hashlib
 
         manifest = dict(unit=dict(package="fixture", version="1.0.0", revision=1), request=request["request"],
                         attempt=1, target=DEB["id"], files={filename: hashlib.sha256(package).hexdigest()})
+        inventory = [dict(file=filename, sha256=manifest["files"][filename])]
+        members["inventory.json"] = json.dumps(inventory).encode()
         members["manifest.json"] = json.dumps(manifest).encode()
         for number, extra in enumerate(({}, {"../escape.deb": b"bad"})):
             target = Path(f"artifact-{number}")
@@ -457,7 +469,7 @@ class PublisherTests(unittest.TestCase):
             with zipfile.ZipFile(archive, "w") as output:
                 for name, contents in (members | extra).items():
                     output.writestr(name, contents)
-            request.update(inventory=[], artifact_digest=hashlib.sha256(archive.getvalue()).hexdigest())
+            request.update(inventory=inventory, artifact_digest=hashlib.sha256(archive.getvalue()).hexdigest())
             facts = dict(id=5, workflow_run=dict(id=42), name=f'coreci-{request["request"]}-1', expired=False)
             archive.seek(0)
             with patch("publish.api", side_effect=[io.BytesIO(json.dumps(facts).encode()), archive]):
@@ -499,7 +511,7 @@ class PublisherTests(unittest.TestCase):
                         OPENWRT_USIGN_PRIVATE_KEY="fixture", OPENWRT_APK_PRIVATE_KEY="fixture"), \
                 patch("publish.artifact", side_effect=download) as fetch, patch("publish.time.sleep") as sleep:
             publisher.publish(self.plan("partial", previous, [bad, good]), self.workflow, workspace)
-        receipts = {record["request"]: record for record in read_json(workspace / "feed/publications.json")["receipts"]}
+        receipts = {record["request"]: record for record in read_json(workspace / "feed/publications.json")["result"]["items"]}
         self.assertEqual(receipts[bad["request"]]["failure"], "artifact-unavailable")
         self.assertEqual(receipts[good["request"]]["outcome"], "published")
         self.assertEqual(fetch.call_count, 5)

@@ -4,11 +4,11 @@ This repository builds and signs distribution packages. The registry and target 
 describe the participating repositories and target environments. core-ci owns scheduling
 and sends one immutable request per build and one immutable plan per publication.
 Source repositories own their declarations, hooks, recipes, and package metadata.
-The production feed is `feed`. Qualification uses `feed-staging`.
+Packages publishes to the `feed` branch.
 
 ## Installation
 
-The production base URL is `https://raw.githubusercontent.com/SNodeC/Packages/feed`. Replace `feed` with `feed-staging` to use staging. Run installation commands as root or through sudo.
+The production base URL is `https://raw.githubusercontent.com/SNodeC/Packages/feed`. Run installation commands as root or through sudo.
 
 ### Debian, Ubuntu and Raspberry Pi OS
 
@@ -16,9 +16,10 @@ Install `ca-certificates`, `curl`, and `gpg`; choose your distribution codename 
 
 ```sh
 base=https://raw.githubusercontent.com/SNodeC/Packages/feed
+distribution=debian
 codename=trixie
 curl -fsSL "$base/keys/packages-gpg.asc" | gpg --dearmor -o /usr/share/keyrings/snodec.gpg
-printf 'deb [signed-by=/usr/share/keyrings/snodec.gpg] %s/apt %s main\n' "$base" "$codename" > /etc/apt/sources.list.d/snodec.list
+printf 'deb [signed-by=/usr/share/keyrings/snodec.gpg] %s/apt/%s %s main\n' "$base" "$distribution" "$codename" > /etc/apt/sources.list.d/snodec.list
 apt-get update
 apt-get install snodec
 ```
@@ -73,37 +74,32 @@ apk add snodec mqttsuite
 | usign | `bf7bc1c71f9755ef` |
 | apk RSA-4096, SHA-256 of public DER | `c4ea1a8bb852973e4ad9528b645165fef7b208e4e1afbeea312ce38ec005a3c8` |
 
-## Contract X workflows
+## Contract Y workflows
 
 | Workflow | Dispatch inputs |
 | --- | --- |
-| `build.yml` | `request_id`, `attempt`, `feed_branch` |
-| `publish.yml` | `publication_id`, `attempt`, `feed_branch`, staging-only `fault` |
-| `restore.yml` | `feed_branch`, `snapshot_ref`, `expected_head` |
+| `build.yml` | `request_id`, `attempt` |
+| `publish.yml` | `publication_id`, `attempt` |
+| `restore.yml` | `restore_id`, `attempt` |
+| `smoke.yml` | Family or target, optional repositories and refs |
 
-Build and publication derive the scheduler URL from `vars.CORECI_ORIGIN`.
-The claim verifies ownership for the attempt and authenticates the immutable
-request or plan by SHA-256. A rejected claim with status 409 ends the workflow
-successfully without building or publishing. The publisher verifies the plan
-again immediately before the push.
+Build, publish, and restore use `vars.CORECI_ORIGIN` to claim their attempt.
+They verify the signed grant and the SHA-256 of the frozen document. A rejected
+claim ends the run. Builds verify the served digest and native identity of
+each bound package. The build artifact is retained for 90 days, subject to the
+repository retention setting.
 
-The target catalog assigns runner labels, request prefixes, and runner architectures. The build workflow uses an allowlist generated from that catalog, and the build checks the runner against the signed target. It installs the complete
-bound inventory from `feed_commit`, and checks the installed native identities.
-Only the requested item's packages are uploaded. The artifact remains available
-for 90 days, subject to GitHub's repository retention setting.
+The publisher checks each artifact, signs the packages and rebuilds the affected
+indices. One atomic push updates the feed and rollback refs with a lease. The
+publisher sends one signed final result including failed items and retirements.
+If its publication ref already exists, the publisher reads the saved result
+from that commit and reports it again. The three newest publication refs,
+`pre-x` and `first-y` are retained. Restore moves the feed to the claimed commit
+with a lease on the observed head.
 
-Publication validates the downloaded archive and each split package, quarantines
-invalid items, and publishes valid items in a single orphan commit. Its atomic
-push checks the feed head lease, creates the publication snapshot, and applies
-the approved snapshot deletions. Receipts in `publications.json` allow core-ci
-to recover after a lost callback or an interruption after the push. The oldest
-rollback point remains protected while it is among the three most recent
-reconciled publications. Restore updates only the feed branch, with a lease.
-
-Contract X introduces per-distribution APT paths. After cutover each new
-source line uses `$base/apt/$distribution $codename main`, for example
-`$base/apt/debian trixie main`. The earlier source line shown under Installation
-applies to the pre-cutover feed and the 30-day legacy retention period.
+During the first 30 days after the first Y publication, the publisher keeps
+legacy packages and the frozen APT tree for old clients. X-published Debian
+packages stay in their distribution indices during this period.
 
 ## Declarations and hooks
 

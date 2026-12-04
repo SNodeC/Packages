@@ -1,4 +1,4 @@
-"""Contract X documents, workflow callbacks, and package identities."""
+"""Contract Y documents, workflow callbacks, and package identities."""
 
 import hashlib
 import hmac
@@ -17,7 +17,6 @@ NAME = r"[A-Za-z0-9_][A-Za-z0-9_.-]{0,99}"
 NATIVE_NAME = r"[A-Za-z0-9_][A-Za-z0-9_.+~-]{0,239}"
 COMMIT = r"[0-9a-f]{40}"
 DIGEST = r"[0-9a-f]{64}"
-BRANCHES = {"feed", "feed-staging"}
 FAMILIES = {"deb", "rpm", "ipk", "apk"}
 TRANSPORT_ERRORS = (URLError, TimeoutError, ConnectionError, IncompleteRead)
 
@@ -81,7 +80,7 @@ def retry(operation, transient):
 
 def resolved_packages(declaration, target):
     family = "openwrt" if target["family"] in ("ipk", "apk") else target["family"]
-    lists = declaration["build_dependencies"]
+    lists = declaration.get("build_dependencies", {})
     selector = f'{family}@{target["distribution"]}-{target["release"]}'
     return lists.get(family, []) + lists.get(selector, []) + lists.get(f'{selector}-{target["arch"]}', [])
 

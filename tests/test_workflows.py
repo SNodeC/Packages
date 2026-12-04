@@ -98,15 +98,12 @@ class WorkflowTests(unittest.TestCase):
             self.assertNotRegex(text, r"(?im)^\s+\w*url:\s*$")
         return None
 
-    def test_fault_valid_only_for_frozen_staging_plan(self):
-        workflow = Mock(owner=dict(id="pub1", attempt=1))
-        plan = dict(publication="pub1", attempt=1, feed_branch="feed", fault="after_push")
-        with patch.dict(os.environ, FEED_BRANCH="feed", FAULT="after_push"), self.assertRaisesRegex(ValueError, "fault"):
-            check_plan(plan, workflow)
-        plan.update(feed_branch="feed-staging", expected_head="a" * 40, deadline=time.time() + 60,
-                    items=[], retirements=[], retire_legacy_apt=True)
-        with patch.dict(os.environ, FEED_BRANCH="feed-staging", FAULT="after_push"):
-            check_plan(plan, workflow)
+    def test_publication_plan_identity_is_independent_of_attempt(self):
+        plan = dict(publication="pub1", items=[], retirements=["a/path"])
+        for attempt in (1, 2):
+            check_plan(plan, Mock(owner=dict(id="pub1", attempt=attempt)))
+        with self.assertRaisesRegex(ValueError, "wrong publication"):
+            check_plan(plan, Mock(owner=dict(id="other", attempt=1)))
         return None
 
     def test_hmac_wire_vector(self):
