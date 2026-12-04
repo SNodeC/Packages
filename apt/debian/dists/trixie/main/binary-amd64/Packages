@@ -158,6 +158,58 @@ Size: 1076
 SHA256: e5f993eb78d70a039c1627da9e444b5892aab6590c9c1c115ef95c76758c9f42
 
 Architecture: amd64
+Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-4~trixie
+Installed-Size: 2727
+Filename: pool/main/snodec-idp/debian-trixie-amd64/snodec-idp-client-dev_2.1.0-4~trixie_amd64.deb
+Size: 605914
+SHA256: c75874bb5bc6d5bbf249e5e6d1cd89f0d505e5bf330643cce425c1eef2b0f1b7
+
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~trixie), snodec-core-socket (= 4.0.0-1~trixie), snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-http (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-http-server (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-logger (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), snodec-net-in (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-utils (= 4.0.0-1~trixie)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-4~trixie
+Installed-Size: 905
+Filename: pool/main/snodec-idp/debian-trixie-amd64/snodec-idp-example_2.1.0-4~trixie_amd64.deb
+Size: 343926
+SHA256: 2607b363ee37316caaf3e865f35a771bc0d74f5078d1feab24ac14ed71b781a9
+
+Architecture: amd64
+Depends: snodec-idp-client-dev (= 2.1.0-4~trixie), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-4~trixie
+Installed-Size: 2806
+Filename: pool/main/snodec-idp/debian-trixie-amd64/snodec-idp-server-dev_2.1.0-4~trixie_amd64.deb
+Size: 697910
+SHA256: d4ce617b5add057fd117a0941a72d88ba01c49bd5b9ff62ade0eb204f6bbfbd2
+
+Architecture: amd64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~trixie), snodec-core-socket (= 4.0.0-1~trixie), snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-http (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-http-server (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-logger (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), snodec-net-in (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-utils (= 4.0.0-1~trixie)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-4~trixie
+Installed-Size: 1608
+Filename: pool/main/snodec-idp/debian-trixie-amd64/snodec-idp_2.1.0-4~trixie_amd64.deb
+Size: 661130
+SHA256: f40319b88df8d69604a922687be67cc927d934e6fadad732b98a01692a5353ab
+
+Architecture: amd64
 Depends: snodec-db-mariadb (= 4.0.0-1~trixie), snodec-websocket-client (= 4.0.0-1~trixie), snodec-websocket-server (= 4.0.0-1~trixie), snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-net-rc-stream-legacy (= 4.0.0-1~trixie), snodec-net-l2-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-net-rc-stream-tls (= 4.0.0-1~trixie), snodec-net-l2-stream-tls (= 4.0.0-1~trixie), snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-mcp-client-http (= 4.0.0-1~trixie), snodec-mcp-server-http (= 4.0.0-1~trixie), snodec-net-stdio-stream (= 4.0.0-1~trixie), snodec-jsonrpc-client-websocket (= 4.0.0-1~trixie), snodec-jsonrpc-server-websocket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
  We install Applications
