@@ -123,7 +123,7 @@ def stream_tree(feed, head):
     return None
 
 
-def push(feed, publication, refs, workspace):
+def prepare_push(feed, publication, refs, workspace):
     points = sorted((int(capture("git", "show", "-s", "--format=%s", commit).split()[-1]), ref)
                     for ref, commit in refs.items() if ref.startswith(ROLLBACK)
                     and ref[len(ROLLBACK):] not in {"pre-x", "first-y"})
@@ -141,8 +141,7 @@ def push(feed, publication, refs, workspace):
         updates[ROLLBACK + "first-y"] = commit
     updates.update((ref, "") for _, ref in points[:-2])
     leases = [f"--force-with-lease={ref}:{refs.get(ref, '')}" for ref in updates]
-    run("git", "push", "--atomic", *leases, "origin", *[f"{value}:{ref}" for ref, value in updates.items()])
-    return commit
+    return commit, ["git", "push", "--atomic", *leases, "origin", *[f"{value}:{ref}" for ref, value in updates.items()]]
 
 
 def load_ledger(feed):
@@ -299,9 +298,9 @@ def prepare(plan, workspace, refs):
 
 def publish(plan, workflow, workspace):
     publication = plan["publication"]
+    refs = remote_refs(HEAD, ROLLBACK + "*")
+    commit = refs.get(ROLLBACK + publication)
     try:
-        refs = remote_refs(HEAD, ROLLBACK + "*")
-        commit = refs.get(ROLLBACK + publication)
         run("git", "fetch", "--no-tags", "--filter=blob:none", "--depth=1", "origin", *({commit} if commit else set(refs.values())))
         if commit:
             result = json.loads(capture("git", "show", commit + ":publications.json"))["result"]
@@ -311,12 +310,14 @@ def publish(plan, workflow, workspace):
                     item["outcome"] = "already published"
         else:
             result = prepare(plan, workspace, refs)
+            commit, command = prepare_push(workspace / "feed", publication, refs, workspace)
             workflow.document(Path(".claim").read_text())
     except Exception as error:
-        workflow.report("finished", outcome="failed", failure="writer-failure", reason=str(error))
+        if ROLLBACK + publication not in refs:
+            workflow.report("finished", outcome="failed", failure="writer-failure", reason=str(error))
         raise
-    if not commit:
-        commit = push(workspace / "feed", publication, refs, workspace)
+    if ROLLBACK + publication not in refs:
+        run(*command)
     workflow.report("finished", outcome="published", commit=commit, result=json.dumps(result, separators=(",", ":")))
     return None
 

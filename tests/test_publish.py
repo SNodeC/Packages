@@ -418,7 +418,7 @@ class PublisherTests(unittest.TestCase):
             self.execute_plan(plan, {"fixture-1": make_deb(self.root, "fixture", 1)}, self.signing_key())
         refs = publisher.remote_refs("refs/*")
         self.workflow.report.side_effect = None
-        with patch("publish.prepare") as prepare, patch("publish.push") as push:
+        with patch("publish.prepare") as prepare, patch("publish.prepare_push") as push:
             publisher.publish(plan, self.workflow, self.root)
         prepare.assert_not_called()
         push.assert_not_called()
@@ -426,6 +426,21 @@ class PublisherTests(unittest.TestCase):
         self.assertEqual(report["commit"], refs["refs/rollback/feed/p1"])
         self.assertEqual(json.loads(report["result"])["items"][0]["outcome"], "already published")
         self.assertEqual(publisher.remote_refs("refs/*"), refs)
+        return None
+
+    def test_local_commit_failure_and_uncertain_ref_lookup_have_distinct_reports(self):
+        head = self.initialize_feed([])
+        plan = self.plan("p1", head, [])
+        with patch("publish.prepare") as prepare, patch("publish.prepare_push", side_effect=OSError("cannot write index")):
+            with self.assertRaises(OSError):
+                publisher.publish(plan, self.workflow, self.root)
+            prepare.assert_called_once()
+        self.workflow.report.assert_called_once_with("finished", outcome="failed", failure="writer-failure", reason="cannot write index")
+        self.workflow.report.reset_mock()
+        with patch("publish.remote_refs", side_effect=OSError("remote timeout")):
+            with self.assertRaises(OSError):
+                publisher.publish(plan, self.workflow, self.root)
+        self.workflow.report.assert_not_called()
         return None
 
     def test_actual_lease_rejects_racing_head_without_creating_or_deleting_refs(self):
@@ -445,7 +460,8 @@ class PublisherTests(unittest.TestCase):
         refs = publisher.remote_refs("refs/*")
         advance()
         with self.assertRaises(subprocess.CalledProcessError):
-            publisher.push(feed, "p1", refs, workspace)
+            _, push = publisher.prepare_push(feed, "p1", refs, workspace)
+            publisher.run(*push)
         self.assertEqual(publisher.remote_refs("refs/heads/feed")["refs/heads/feed"], new_head)
         self.assertEqual(publisher.remote_refs("refs/rollback/feed/*"), before)
         return None
