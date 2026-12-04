@@ -89,13 +89,18 @@ claim ends the run. Builds verify the served digest and native identity of
 each bound package. The build artifact is retained for 90 days, subject to the
 repository retention setting.
 
-The publisher checks each artifact, signs the packages and rebuilds the affected
-indices. One atomic push updates the feed and rollback refs with a lease. The
-publisher sends one signed final result including failed items and retirements.
-If its publication ref already exists, the publisher reads the saved result
-from that commit and reports it again. The three newest publication refs,
-`pre-x` and `first-y` are retained. Restore moves the feed to the claimed commit
-with a lease on the observed head.
+Before preparing a publication, the publisher checks the feed ledger against the
+predecessor in its frozen plan. It verifies the artifacts, signs the packages and
+rebuilds the affected indices. One atomic push fast-forwards the observed feed
+head and updates the rollback refs. The publisher then sends one signed final
+result, including per-item failures and retirements. A retry that finds its own
+publication ref reports the result saved in that commit.
+
+The publisher keeps `pre-x`, `first-y` and the publication rollback points
+selected by core-ci. A frozen plan names the point it will rotate. A restore to
+that point receives HTTP 409 with reason `rotation in progress`. Admitted
+restores pin their target until settlement and move the feed with a lease on the
+observed head.
 
 During the first 30 days after the first Y publication, the publisher keeps
 legacy packages and the frozen APT tree for old clients. X-published Debian
