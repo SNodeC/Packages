@@ -158,6 +158,58 @@ Size: 1074
 SHA256: 464a1956d2d12fa3bb468e1ed10e218182d8dda37b76ef9bf3fbe208e2026e9a
 
 Architecture: amd64
+Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-3~forky
+Installed-Size: 2830
+Filename: pool/main/snodec-idp/debian-forky-amd64/snodec-idp-client-dev_2.1.0-3~forky_amd64.deb
+Size: 628356
+SHA256: 8cc500e341c369004ef8c188d8021014bcf0836dc7a0c566ed422c4d12104a56
+
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-3~forky
+Installed-Size: 912
+Filename: pool/main/snodec-idp/debian-forky-amd64/snodec-idp-example_2.1.0-3~forky_amd64.deb
+Size: 349488
+SHA256: c6ef30cbe75938dc1d920c664534ffa7df4b8c95f45cc71fa77712732671dfbb
+
+Architecture: amd64
+Depends: snodec-idp-client-dev (= 2.1.0-3~forky), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-3~forky
+Installed-Size: 2955
+Filename: pool/main/snodec-idp/debian-forky-amd64/snodec-idp-server-dev_2.1.0-3~forky_amd64.deb
+Size: 727662
+SHA256: 3898120d6e584f44b4c9c5a499f8cb81bc9ad0635787ae642495a06de5ad853e
+
+Architecture: amd64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-3~forky
+Installed-Size: 1624
+Filename: pool/main/snodec-idp/debian-forky-amd64/snodec-idp_2.1.0-3~forky_amd64.deb
+Size: 657440
+SHA256: 60d8d693a48ab990deb7edb3834df56fb3cbf248969dfce9fdb4df718205b341
+
+Architecture: amd64
 Depends: snodec-db-mariadb (= 4.0.0-1~forky), snodec-websocket-client (= 4.0.0-1~forky), snodec-websocket-server (= 4.0.0-1~forky), snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-mcp-client-http (= 4.0.0-1~forky), snodec-mcp-server-http (= 4.0.0-1~forky), snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-jsonrpc-client-websocket (= 4.0.0-1~forky), snodec-jsonrpc-server-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
  We install Applications
