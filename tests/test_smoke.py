@@ -1,4 +1,6 @@
 import json
+import select
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -103,6 +105,33 @@ class SmokeTests(unittest.TestCase):
             self.assertTrue(smoke.smoke(target, repos, {}))
         self.assertEqual([call.args[0]["repository"] for call in hook.call_args_list], repos[::-1])
         self.assertEqual(install.call_args.args, ("rpm", ["/work/output/library/output.rpm"]))
+        return None
+
+    def test_child_output_is_live_and_preserved_on_build_failure(self):
+        log = Path("build.log")
+        log.write_text("registration\n")
+        script = """
+import subprocess, sys
+from pathlib import Path
+sys.path.insert(0, sys.argv[1])
+from smoke import capture_build
+try:
+    with capture_build(Path("build.log")):
+        subprocess.run(["sh", "-c", "echo compiling; read reply; echo failure >&2; exit 23"], check=True)
+except subprocess.CalledProcessError as error:
+    print("build failed", file=sys.stderr)
+    sys.exit(error.returncode)
+"""
+        with subprocess.Popen([sys.executable, "-c", script, str(ROOT / "ci")], stdin=subprocess.PIPE,
+                              stdout=subprocess.PIPE, stderr=subprocess.PIPE) as job:
+            try:
+                self.assertTrue(select.select([job.stdout], [], [], 10)[0], "no output while build was running")
+                self.assertEqual(job.stdout.readline(), b"compiling\n")
+                stdout, stderr = job.communicate(b"proceed\n", timeout=10)
+            finally:
+                job.kill()
+        self.assertEqual((stdout, stderr, job.returncode), (b"failure\n", b"build failed\n", 23))
+        self.assertEqual(log.read_text(), "registration\ncompiling\nfailure\n")
         return None
 
     def test_excerpt_keeps_both_diagnostics_and_final_build_context(self):

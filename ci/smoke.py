@@ -102,20 +102,20 @@ def dependencies(declaration, units, outcomes):
 def capture_build(path):
     sys.stdout.flush()
     sys.stderr.flush()
-    stdout, stderr = os.dup(1), os.dup(2)
-    try:
-        with path.open("ab") as log:
-            os.dup2(log.fileno(), 1)
-            os.dup2(log.fileno(), 2)
+    with subprocess.Popen(["tee", "-a", "--", path], stdin=subprocess.PIPE) as tee:
+        stdout, stderr = os.dup(1), os.dup(2)
+        try:
+            os.dup2(tee.stdin.fileno(), 1)
+            os.dup2(tee.stdin.fileno(), 2)
             yield
-    finally:
-        sys.stdout.flush()
-        sys.stderr.flush()
-        os.dup2(stdout, 1)
-        os.dup2(stderr, 2)
-        os.close(stdout)
-        os.close(stderr)
-    return None
+        finally:
+            sys.stdout.flush()
+            sys.stderr.flush()
+            os.dup2(stdout, 1)
+            os.dup2(stderr, 2)
+            os.close(stdout)
+            os.close(stderr)
+    return require(tee.returncode == 0, f"could not stream build log for {path.name}")
 
 
 def excerpt(path):
