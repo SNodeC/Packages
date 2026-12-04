@@ -58,12 +58,12 @@ class SmokeTests(unittest.TestCase):
         def resolve(repository, override, logs):
             package = repository.split("/")[1]
             dependencies = [dict(package="producer", version=">=1")] if repository == dependent else []
-            return (dict(repo=repository, package=package, version="1.0.0", revision=1),
+            return (dict(repository=repository, package=package, version="1.0.0", revision=1),
                     dict(targets=[target["id"]], build=dict(deb="ci/build.sh"), depends_on=dependencies,
                          build_dependencies={}))
 
         def run_hook(unit, target, action, dependencies):
-            if unit["repo"] == producer:
+            if unit["repository"] == producer:
                 raise ValueError("fixture failure")
             directory = Path("work/output") / unit["package"]
             directory.mkdir(parents=True)
@@ -74,7 +74,7 @@ class SmokeTests(unittest.TestCase):
                 patch("build.install"), patch("build.checkout"), patch("build.hook", side_effect=run_hook) as hook:
             self.assertFalse(smoke.smoke(target, repos, {}))
         container.assert_called_once_with(target)
-        self.assertEqual([call.args[0]["repo"] for call in hook.call_args_list], [producer, successful])
+        self.assertEqual([call.args[0]["repository"] for call in hook.call_args_list], [producer, successful])
         report = json.loads(Path("artifact/summary.json").read_text())
         self.assertEqual([(entry["repository"], entry["status"]) for entry in report["repositories"]],
                          [(dependent, "skipped"), (producer, "failed"), (successful, "ok")])
@@ -88,7 +88,7 @@ class SmokeTests(unittest.TestCase):
         def resolve(repository, override, logs):
             package = repository.split("/")[1]
             dependencies = [dict(package="library", version="==2")] if package == "consumer" else []
-            return (dict(repo=repository, package=package, version="2.0.0", revision=1),
+            return (dict(repository=repository, package=package, version="2.0.0", revision=1),
                     dict(targets=[target["id"]], build=dict(rpm="ci/build.sh"), depends_on=dependencies,
                          build_dependencies={}))
 
@@ -101,7 +101,7 @@ class SmokeTests(unittest.TestCase):
         with patch("smoke.resolve", side_effect=resolve), patch("build.container", return_value=nullcontext()), \
                 patch("build.install") as install, patch("build.checkout"), patch("build.hook", side_effect=run_hook) as hook:
             self.assertTrue(smoke.smoke(target, repos, {}))
-        self.assertEqual([call.args[0]["repo"] for call in hook.call_args_list], repos[::-1])
+        self.assertEqual([call.args[0]["repository"] for call in hook.call_args_list], repos[::-1])
         self.assertEqual(install.call_args.args, ("rpm", ["/work/output/library/output.rpm"]))
         return None
 

@@ -49,33 +49,27 @@ class BuildTests(unittest.TestCase):
     def test_request_validation_rejects_mismatching_owner_environment_and_closure(self):
         Path("ci").mkdir()
         (Path("ci") / "targets.json").write_bytes((ROOT / "ci/targets.json").read_bytes())
-        work = unit("fixture", repo="owner/fixture", target=target("debian-trixie-amd64"), contract="Xv2",
-                    feed_commit="f" * 40, closure=[unit("lib", repository="owner/lib", bindings=[])])
-        request = dict(request="b.1", attempt=1, inputs=work)
-        self.assertEqual(build.check_request(request), work)
-        for key, value in (("request", "b2"), ("attempt", 2)):
+        work = unit("fixture", repository="owner/fixture", target=target("debian-trixie-amd64"), contract="Y",
+                    closure=[unit("lib", repository="owner/lib", bindings=[])])
+        self.assertEqual(build.check_request(work), work)
+        for runner, request_id in (("ARM64", "b.1"), ("X64", "arm.1")):
+            with patch.dict(os.environ, REQUEST_ID=request_id, RUNNER_ARCH=runner), self.assertRaisesRegex(ValueError, "runner"):
+                build.check_request(work)
+        for key, value in (("contract", "Xv2"), ("commit", "main"), ("repository", "owner/../invalid")):
             with self.assertRaises(ValueError):
-                build.check_request(dict(request, **{key: value}))
-        with patch.dict(os.environ, RUNNER_ARCH="ARM64"), self.assertRaisesRegex(ValueError, "runner"):
-            build.check_request(request)
-        with patch.dict(os.environ, REQUEST_ID="arm.1"), self.assertRaisesRegex(ValueError, "runner"):
-            build.check_request(dict(request, request="arm.1"))
-        for key, value in (("feed_commit", "feed"), ("commit", "main"), ("repo", "owner/../invalid")):
-            with self.assertRaises(ValueError):
-                build.check_request(dict(request, inputs=dict(work, **{key: value})))
+                build.check_request(dict(work, **{key: value}))
         work["closure"][0]["bindings"] = [dict(package="later")]
         with self.assertRaisesRegex(ValueError, "topological"):
-            build.check_request(request)
+            build.check_request(work)
         return None
 
     def test_runner_label_and_architecture_come_from_the_catalog(self):
         Path("ci").mkdir()
         write_json(Path("ci/targets.json"), dict(runners={"fixture-new-runner": dict(request_prefix="new", runner_arch="RISCV64")}))
         frozen = dict(target("debian-trixie-amd64"), runner="fixture-new-runner")
-        inputs = unit("fixture", repo="owner/fixture", target=frozen, contract="Xv2", feed_commit="f" * 40, closure=[])
-        request = dict(request="new.1", attempt=1, inputs=inputs)
+        inputs = unit("fixture", repository="owner/fixture", target=frozen, contract="Y", closure=[])
         with patch.dict(os.environ, REQUEST_ID="new.1", RUNNER_ARCH="RISCV64"):
-            self.assertEqual(build.check_request(request), inputs)
+            self.assertEqual(build.check_request(inputs), inputs)
         return None
 
     def test_catalog_environment_is_content_addressed(self):
@@ -93,7 +87,7 @@ class BuildTests(unittest.TestCase):
                     self.assertTrue(all(matches(r"[0-9a-f]{64}", entry["sha256"]) for entry in bootstrap))
         return None
 
-    def test_exact_inventory_uses_pinned_commit_and_verifies_each_split(self):
+    def test_exact_inventory_uses_single_feed_and_verifies_each_split(self):
         Path("work").mkdir()
         content = b"package"
         Path("payload").write_bytes(content)
@@ -101,7 +95,7 @@ class BuildTests(unittest.TestCase):
         paths = [f"apt/debian/pool/lib/{name}_1.2.3-4~trixie_all.deb" for name in ("lib", "lib-dev")]
         inventory = [dict(name=name, path=path, served_sha256=checksum, version="1.2.3-4~trixie", arch="all")
                      for name, path in zip(("lib", "lib-dev"), paths)]
-        inputs = dict(target=target("debian-trixie-amd64"), feed_commit="d" * 40, closure=[dict(inventory=inventory)])
+        inputs = dict(target=target("debian-trixie-amd64"), closure=[dict(inventory=inventory)])
 
         def download(url, path):
             path.write_bytes(content)
@@ -111,7 +105,7 @@ class BuildTests(unittest.TestCase):
                 patch("build.docker", return_value=Mock(stdout="1.2.3-4~trixie\tall")) as docker:
             build.exact_dependencies(inputs)
         self.assertEqual([call.args[0] for call in fetch.call_args_list],
-                         ["https://raw.githubusercontent.com/fixture/packages/" + "d" * 40 + "/" + path for path in paths])
+                         ["https://raw.githubusercontent.com/fixture/packages/feed/" + path for path in paths])
         install.assert_called_once_with("deb", ["/work/locked/" + Path(path).name for path in paths])
         self.assertEqual([call.args[-1] for call in docker.call_args_list], ["lib:all", "lib-dev:all"])
         for path in Path("work/locked").iterdir():
@@ -149,7 +143,7 @@ class BuildTests(unittest.TestCase):
             return result
 
         with patch("build.run", side_effect=local_run):
-            build.checkout(dict(package="fixture", repo="owner/fixture", commit=source, ci_commit=ci))
+            build.checkout(dict(package="fixture", repository="owner/fixture", commit=source, ci_commit=ci))
         self.assertEqual(Path("work/source/fixture/payload").read_text(), "tag source")
         self.assertEqual(Path("work/ci/fixture/build.sh").read_text(), "new build hook")
         return None
@@ -206,7 +200,7 @@ class BuildTests(unittest.TestCase):
     def test_openwrt_registers_complete_closure_before_resolving_feeds_in_one_sdk(self):
         library = unit("lib", repository="owner/lib", bindings=[])
         middleware = unit("mid", repository="owner/mid", bindings=[dict(package="lib")])
-        app = unit("app", repo="owner/app", closure=[library, middleware], target=target("openwrt-25.12-x86_64"))
+        app = unit("app", repository="owner/app", closure=[library, middleware], target=target("openwrt-25.12-x86_64"))
         graph = {"lib": [], "mid": ["lib"], "app": ["mid"]}
 
         def download(url, path):

@@ -174,8 +174,8 @@ class PublisherTests(unittest.TestCase):
         git("add", ".")
         git("commit", "-qm", "default branch declaration and hook")
         ci = git("rev-parse", "HEAD")
-        request = dict(item("fixture-unknown", 1), request="b.1", repo="unregistered/unknown-deb", commit=source,
-                       ci_commit=ci, contract="Xv2", feed_commit=head)
+        request = dict(item("fixture-unknown", 1), request="b.1", repository="unregistered/unknown-deb", commit=source,
+                       ci_commit=ci, contract="Y")
         real_subprocess = subprocess.run
 
         def fixture_command(args, **kwargs):
@@ -199,18 +199,19 @@ class PublisherTests(unittest.TestCase):
         with patch.dict(os.environ, REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64"), \
                 patch("build.subprocess.run", side_effect=fixture_command), patch("build.fetch", side_effect=fixture_declaration), \
                 patch("build.base_setup"), patch("build.install") as install:
-            build.build(build.check_request(dict(request="b.1", attempt=1, inputs=request)))
+            build.build(build.check_request(request))
         install.assert_called_once_with("deb", ["fixture-amd64-tool"])
         artifact = next(Path("artifact").glob("*.deb"))
         command("dpkg-deb", "-x", str(artifact), str(self.root / "unpacked"))
         self.assertEqual((self.root / "unpacked/usr/share/fixture-unknown/payload.txt").read_text(), "tagged fixture source\n")
+        request["repo"] = request["repository"]
         request["inventory"] = read_json("artifact/inventory.json")
         feed, committed = self.execute_plan(self.plan("p.1", head, [request]), {"b.1": artifact}, self.signing_key())
         self.assertNotEqual(committed, head)
         ledger = read_json(feed / "publications.json")
         self.assertEqual(ledger["receipts"][0]["outcome"], "published")
         entry, = ledger["entries"]
-        self.assertEqual((entry["repo"], entry["commit"], entry["ci_commit"]), (request["repo"], source, ci))
+        self.assertEqual((entry["repo"], entry["commit"], entry["ci_commit"]), (request["repository"], source, ci))
         package, = entry["inventory"]
         self.assertEqual(digest(feed / package["path"]), digest(artifact))
         return None
