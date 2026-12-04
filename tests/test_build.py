@@ -85,9 +85,7 @@ class BuildTests(unittest.TestCase):
             if item["family"] in ("ipk", "apk"):
                 sdk = item["sdk"]
                 self.assertTrue(matches(r"[0-9a-f]{64}", sdk["sha256"]))
-                self.assertEqual(sum(" base " in feed for feed in sdk["feeds"]), 1, item["id"])
-                for feed in sdk["feeds"]:
-                    self.assertRegex(feed, r"\^[a-f0-9]{40}$")
+                self.assertNotIn("feeds", sdk)
                 self.assertEqual(sum("/kmods/" in repo for repo in sdk["runtime_repositories"]), 1, item["id"])
                 if item["family"] == "ipk":
                     bootstrap = sdk["runtime_bootstrap"]
@@ -171,6 +169,21 @@ class BuildTests(unittest.TestCase):
         with patch("build.docker", side_effect=opkg):
             build.openwrt_install(release, paths)
         self.assertEqual(operations, [("update",), ("install", *bootstrap, *paths)])
+        return None
+
+    def test_openwrt_uses_verified_sdk_feed_configuration(self):
+        target_data = target("openwrt-25.12-x86_64")
+        shipped = "src-git packages https://example.test/packages.git^" + "e" * 40 + "\n"
+
+        def unpack(_, directory):
+            directory.mkdir(parents=True)
+            (directory / "feeds.conf.default").write_text(shipped)
+            return None
+
+        with patch("build.unpack_sdk", side_effect=unpack):
+            build.openwrt_setup(target_data)
+        self.assertEqual(Path("work/sdk/feeds.conf.default").read_text(), shipped)
+        self.assertFalse(Path("work/sdk/feeds.conf").exists())
         return None
 
     def test_runtime_bootstrap_rejects_an_unverified_package(self):

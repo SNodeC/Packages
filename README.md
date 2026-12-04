@@ -109,8 +109,8 @@ applies to the pre-cutover feed and the 30-day legacy retention period.
 
 The schema-2 declaration at `ci_commit` specifies the supported release range,
 targets, hooks, direct `depends_on` version ranges, and build dependencies.
-Targets derive system repository setup, base images, and OpenWrt SDK and feed
-pins from `ci/targets.json`. Family dependency lists can be empty or omitted. Selectors such as `rpm@rocky-9` and `rpm@rocky-9-aarch64` add dependencies for matching targets. A range such as `>=3.0,<4` requires both conditions.
+Targets derive system repository setup, base images, and OpenWrt SDK
+digests from `ci/targets.json`. The digest-verified SDK supplies `feeds.conf.default`. Family dependency lists can be empty or omitted. Selectors such as `rpm@rocky-9` and `rpm@rocky-9-aarch64` add dependencies for matching targets. A range such as `>=3.0,<4` requires both conditions.
 
 | Hook environment | Meaning |
 | --- | --- |

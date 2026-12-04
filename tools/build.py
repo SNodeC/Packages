@@ -119,7 +119,6 @@ def openwrt_setup(target):
         path = WORK / Path(package["url"]).name
         fetch(package["url"], path)
         require(digest(path) == package["sha256"], "runtime bootstrap SHA256 mismatch")
-    (directory / "feeds.conf").write_text("\n".join(target["sdk"]["feeds"]) + "\n")
     (directory / ".config").write_text("CONFIG_ALL_NONSHARED=n\nCONFIG_ALL_KMODS=n\nCONFIG_SIGNED_PACKAGES=n\n")
     return None
 

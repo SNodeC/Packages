@@ -114,6 +114,14 @@ class WorkflowTests(unittest.TestCase):
                          "sha256=de6e84d9b3c954395b93ee316d046f31f59741249a9958e2a98c5f081fb4226f")
         return None
 
+    def test_ci_contains_no_hard_coded_commit_sha(self):
+        result = subprocess.run(
+            ["git", "grep", "-IlE", "(^|[^[:xdigit:]])[[:xdigit:]]{40}([^[:xdigit:]]|$)", "--",
+             ".github", "ci", "tools", "scripts", ":(exclude)**/tests/data/**"],
+            cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        return None
+
     def test_no_project_policy_or_legacy_workflows(self):
         registry = json.loads((ROOT / "ci/registry.json").read_text())
         names = {repo.split("/")[1].lower() for repo in registry["repositories"]}
