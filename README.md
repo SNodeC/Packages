@@ -4,11 +4,11 @@ This repository builds and signs distribution packages. The registry and target 
 describe the participating repositories and target environments. core-ci owns scheduling
 and sends one immutable request per build and one immutable plan per publication.
 Source repositories own their declarations, hooks, recipes, and package metadata.
-The production feed is `feed`. Qualification uses `feed-staging`.
+Packages publishes to the `feed` branch.
 
 ## Installation
 
-The production base URL is `https://raw.githubusercontent.com/SNodeC/Packages/feed`. Replace `feed` with `feed-staging` to use staging. Run installation commands as root or through sudo.
+The production base URL is `https://raw.githubusercontent.com/SNodeC/Packages/feed`. Run installation commands as root or through sudo.
 
 ### Debian, Ubuntu and Raspberry Pi OS
 
@@ -16,9 +16,10 @@ Install `ca-certificates`, `curl`, and `gpg`; choose your distribution codename 
 
 ```sh
 base=https://raw.githubusercontent.com/SNodeC/Packages/feed
+distribution=debian
 codename=trixie
 curl -fsSL "$base/keys/packages-gpg.asc" | gpg --dearmor -o /usr/share/keyrings/snodec.gpg
-printf 'deb [signed-by=/usr/share/keyrings/snodec.gpg] %s/apt %s main\n' "$base" "$codename" > /etc/apt/sources.list.d/snodec.list
+printf 'deb [signed-by=/usr/share/keyrings/snodec.gpg] %s/apt/%s %s main\n' "$base" "$distribution" "$codename" > /etc/apt/sources.list.d/snodec.list
 apt-get update
 apt-get install snodec
 ```
@@ -73,44 +74,44 @@ apk add snodec mqttsuite
 | usign | `bf7bc1c71f9755ef` |
 | apk RSA-4096, SHA-256 of public DER | `c4ea1a8bb852973e4ad9528b645165fef7b208e4e1afbeea312ce38ec005a3c8` |
 
-## Contract X workflows
+## Contract Y workflows
 
 | Workflow | Dispatch inputs |
 | --- | --- |
-| `build.yml` | `request_id`, `attempt`, `feed_branch` |
-| `publish.yml` | `publication_id`, `attempt`, `feed_branch`, staging-only `fault` |
-| `restore.yml` | `feed_branch`, `snapshot_ref`, `expected_head` |
+| `build.yml` | `request_id`, `attempt` |
+| `publish.yml` | `publication_id`, `attempt` |
+| `restore.yml` | `restore_id`, `attempt` |
+| `smoke.yml` | Family or target, optional repositories and refs |
 
-Build and publication derive the scheduler URL from `vars.CORECI_ORIGIN`.
-The claim verifies ownership for the attempt and authenticates the immutable
-request or plan by SHA-256. A rejected claim with status 409 ends the workflow
-successfully without building or publishing. The publisher verifies the plan
-again immediately before the push.
+Build, publish, and restore use `vars.CORECI_ORIGIN` to claim their attempt.
+Each job verifies the signed claim and the SHA-256 of the frozen UTF-8 document carried in the grant, then sends one final report. A rejected
+claim ends the run. Builds verify the served digest and native identity of
+each bound package. The build artifact is retained for 90 days, subject to the
+repository retention setting.
 
-The target catalog assigns runner labels, request prefixes, and runner architectures. The build workflow uses an allowlist generated from that catalog, and the build checks the runner against the signed target. It installs the complete
-bound inventory from `feed_commit`, and checks the installed native identities.
-Only the requested item's packages are uploaded. The artifact remains available
-for 90 days, subject to GitHub's repository retention setting.
+Before preparing a publication, the publisher checks the feed ledger against the
+predecessor in its frozen plan. It verifies the artifacts, signs the packages and
+rebuilds the affected indices. One atomic push fast-forwards the observed feed
+head and updates the rollback refs. The publisher then sends one signed final
+result, including per-item failures and retirements. A retry that finds its own
+publication ref reports the result saved in that commit.
 
-Publication validates the downloaded archive and each split package, quarantines
-invalid items, and publishes valid items in a single orphan commit. Its atomic
-push checks the feed head lease, creates the publication snapshot, and applies
-the approved snapshot deletions. Receipts in `publications.json` allow core-ci
-to recover after a lost callback or an interruption after the push. The oldest
-rollback point remains protected while it is among the three most recent
-reconciled publications. Restore updates only the feed branch, with a lease.
+The publisher keeps `pre-x`, `first-y` and the publication rollback points
+selected by core-ci. A frozen plan names the point it will rotate. A restore to
+that point receives HTTP 409 with reason `rotation in progress`. Admitted
+restores pin their target until settlement and move the feed with a lease on the
+observed head.
 
-Contract X introduces per-distribution APT paths. After cutover each new
-source line uses `$base/apt/$distribution $codename main`, for example
-`$base/apt/debian trixie main`. The earlier source line shown under Installation
-applies to the pre-cutover feed and the 30-day legacy retention period.
+During the first 30 days after the first Y publication, the publisher keeps
+legacy packages and the frozen APT tree for old clients. X-published Debian
+packages stay in their distribution indices during this period.
 
 ## Declarations and hooks
 
 The schema-2 declaration at `ci_commit` specifies the supported release range,
 targets, hooks, direct `depends_on` version ranges, and build dependencies.
-Targets derive system repository setup, base images, and OpenWrt SDK and feed
-pins from `ci/targets.json`. Family dependency lists can be empty or omitted. Selectors such as `rpm@rocky-9` and `rpm@rocky-9-aarch64` add dependencies for matching targets. A range such as `>=3.0,<4` requires both conditions.
+Targets derive system repository setup, base images, and OpenWrt SDK
+digests from `ci/targets.json`. The digest-verified SDK supplies `feeds.conf.default`. Family dependency lists can be empty or omitted. Selectors such as `rpm@rocky-9` and `rpm@rocky-9-aarch64` add dependencies for matching targets. A range such as `>=3.0,<4` requires both conditions.
 
 | Hook environment | Meaning |
 | --- | --- |

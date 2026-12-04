@@ -9,28 +9,13 @@ on:
       attempt:
         description: Publication attempt
         required: true
-      feed_branch:
-        description: Destination feed
-        required: true
-        type: choice
-        options: [feed, feed-staging]
-      fault:
-        description: Staging interruption test
-        type: choice
-        options: [none, after_push]
-        default: none
 permissions:
   contents: write
   actions: read
-concurrency:
-  group: publish-${{ inputs.feed_branch }}
-  cancel-in-progress: false
 env:
   CORECI_ORIGIN: ${{ vars.CORECI_ORIGIN }}
   REQUEST_ID: ${{ inputs.publication_id }}
   ATTEMPT: ${{ inputs.attempt }}
-  FEED_BRANCH: ${{ inputs.feed_branch }}
-  FAULT: ${{ inputs.fault }}
 jobs:
   publish:
     runs-on: ubuntu-24.04

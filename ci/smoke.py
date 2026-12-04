@@ -80,7 +80,7 @@ def resolve(repository, override, directory):
     version = tuple(map(int, explicit_tag.groups())) if explicit_tag else max(compatible)
     require(version in compatible, "requested tag is outside releases")
     _, source_commit = versions[version]
-    unit = dict(repo=repository, package=declaration["package"], version=".".join(map(str, version)), revision=1,
+    unit = dict(repository=repository, package=declaration["package"], version=".".join(map(str, version)), revision=1,
                 commit=ci_commit if override else source_commit, ci_commit=ci_commit)
     return unit, declaration
 
@@ -91,7 +91,7 @@ def dependencies(declaration, units, outcomes):
         package = dependency["package"]
         require(package in units, f"dependency {package} was excluded or has no declaration")
         producer = units[package][0]
-        require(outcomes.get(producer["repo"], {}).get("status") == "ok", f"dependency {package} did not build")
+        require(outcomes.get(producer["repository"], {}).get("status") == "ok", f"dependency {package} did not build")
         version = tuple(map(int, producer["version"].split(".")))
         require(in_range(version, dependency["version"]), f"dependency {package} does not satisfy {dependency['version']}")
         upstream.append(producer)
@@ -102,20 +102,20 @@ def dependencies(declaration, units, outcomes):
 def capture_build(path):
     sys.stdout.flush()
     sys.stderr.flush()
-    stdout, stderr = os.dup(1), os.dup(2)
-    try:
-        with path.open("ab") as log:
-            os.dup2(log.fileno(), 1)
-            os.dup2(log.fileno(), 2)
+    with subprocess.Popen(["tee", "-a", "--", path], stdin=subprocess.PIPE) as tee:
+        stdout, stderr = os.dup(1), os.dup(2)
+        try:
+            os.dup2(tee.stdin.fileno(), 1)
+            os.dup2(tee.stdin.fileno(), 2)
             yield
-    finally:
-        sys.stdout.flush()
-        sys.stderr.flush()
-        os.dup2(stdout, 1)
-        os.dup2(stderr, 2)
-        os.close(stdout)
-        os.close(stderr)
-    return None
+        finally:
+            sys.stdout.flush()
+            sys.stderr.flush()
+            os.dup2(stdout, 1)
+            os.dup2(stderr, 2)
+            os.close(stdout)
+            os.close(stderr)
+    return require(tee.returncode == 0, f"could not stream build log for {path.name}")
 
 
 def excerpt(path):
@@ -167,7 +167,7 @@ def build_selected(target, units, outcomes, artifact, logs):
             for package in order:
                 unit, declaration = units[package]
                 log = logs / package
-                if unit["repo"] not in outcomes:
+                if unit["repository"] not in outcomes:
                     try:
                         with capture_build(log):
                             build.checkout(unit)
@@ -175,11 +175,11 @@ def build_selected(target, units, outcomes, artifact, logs):
                                        [build.identity(units[key][0]) for key in graph[package]])
                         feeds.update(resolved_packages(declaration, target))
                     except ERRORS as error:
-                        outcome(outcomes, unit["repo"], "failed", f"registration: {error}", log)
+                        outcome(outcomes, unit["repository"], "failed", f"registration: {error}", log)
             build.prepare_feeds(feeds)
         for package in order:
             unit, declaration = units[package]
-            repository = unit["repo"]
+            repository = unit["repository"]
             log = logs / package
             if repository not in outcomes:
                 try:

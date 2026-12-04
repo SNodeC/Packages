@@ -1,40 +1,55 @@
 name: Restore package feed
-run-name: restore ${{ inputs.feed_branch }} ${{ inputs.snapshot_ref }}
+run-name: restore ${{ inputs.restore_id }}/${{ inputs.attempt }}
 on:
   workflow_dispatch:
     inputs:
-      feed_branch:
-        description: Destination feed
+      restore_id:
+        description: Frozen restore intent
         required: true
-        type: choice
-        options: [feed, feed-staging]
-      snapshot_ref:
-        description: Snapshot ref to restore
-        required: true
-      expected_head:
-        description: Expected feed head
+      attempt:
+        description: Restore attempt
         required: true
 permissions:
   contents: write
-concurrency:
-  group: publish-${{ inputs.feed_branch }}
-  cancel-in-progress: false
+env:
+  CORECI_ORIGIN: ${{ vars.CORECI_ORIGIN }}
+  REQUEST_ID: ${{ inputs.restore_id }}
+  ATTEMPT: ${{ inputs.attempt }}
 jobs:
   restore:
     runs-on: ubuntu-24.04
     environment: publish
     steps:
       - uses: actions/checkout@v4
-      - env:
-          FEED_BRANCH: ${{ inputs.feed_branch }}
-          SNAPSHOT: ${{ inputs.snapshot_ref }}
-          EXPECTED_HEAD: ${{ inputs.expected_head }}
-        shell: bash
+      - id: claim
+        env:
+          CORECI_CALLBACK_SECRET: ${{ secrets.CORECI_CALLBACK_SECRET }}
+        run: python3 tools/common.py claim restores
+      - if: steps.claim.outputs.accepted == 'true'
+        env:
+          PYTHONPATH: tools
+          CORECI_CALLBACK_SECRET: ${{ secrets.CORECI_CALLBACK_SECRET }}
+        shell: python
         run: |
-          [[ "$FEED_BRANCH" =~ ^feed(-staging)?$ ]]
-          [[ "$SNAPSHOT" =~ ^refs/snapshots/feed(-staging)?/[A-Za-z0-9_.-]+$ ]]
-          [[ "$EXPECTED_HEAD" =~ ^[a-f0-9]{40}$ ]]
-          git check-ref-format "$SNAPSHOT"
-          git fetch --depth=1 origin "$SNAPSHOT"
-          git push --force-with-lease="refs/heads/$FEED_BRANCH:$EXPECTED_HEAD" \
-            origin "FETCH_HEAD:refs/heads/$FEED_BRANCH"
+          from common import COMMIT, NAME, Workflow, capture, matches, read_json, require, run
+          from publish import remote_refs
+
+          workflow = Workflow("restores")
+          head = "refs/heads/feed"
+          try:
+              document = read_json(".document")
+              target, commit = document["target"], document["commit"]
+              require(matches(NAME, target) and matches(COMMIT, commit), "invalid restore point")
+              ref = "refs/rollback/feed/" + target
+              refs = remote_refs(head, ref)
+              current = refs[head]
+              if current != commit:
+                  require(refs.get(ref) == commit, "rollback point moved")
+                  run("git", "fetch", "--no-tags", "--depth=1", "origin", ref)
+                  require(capture("git", "rev-parse", "FETCH_HEAD") == commit, "rollback point moved")
+          except Exception as error:
+              workflow.report(outcome="failed", reason=str(error))
+              raise
+          if current != commit:
+              run("git", "push", "--force-with-lease=" + head + ":" + current, "origin", commit + ":" + head)
+          workflow.report(outcome="restored", target=target, commit=commit)

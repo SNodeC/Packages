@@ -1,4 +1,4 @@
-"""Contract X documents, workflow callbacks, and package identities."""
+"""Contract Y documents, workflow callbacks, and package identities."""
 
 import hashlib
 import hmac
@@ -17,7 +17,6 @@ NAME = r"[A-Za-z0-9_][A-Za-z0-9_.-]{0,99}"
 NATIVE_NAME = r"[A-Za-z0-9_][A-Za-z0-9_.+~-]{0,239}"
 COMMIT = r"[0-9a-f]{40}"
 DIGEST = r"[0-9a-f]{64}"
-BRANCHES = {"feed", "feed-staging"}
 FAMILIES = {"deb", "rpm", "ipk", "apk"}
 TRANSPORT_ERRORS = (URLError, TimeoutError, ConnectionError, IncompleteRead)
 
@@ -81,7 +80,7 @@ def retry(operation, transient):
 
 def resolved_packages(declaration, target):
     family = "openwrt" if target["family"] in ("ipk", "apk") else target["family"]
-    lists = declaration["build_dependencies"]
+    lists = declaration.get("build_dependencies", {})
     selector = f'{family}@{target["distribution"]}-{target["release"]}'
     return lists.get(family, []) + lists.get(selector, []) + lists.get(f'{selector}-{target["arch"]}', [])
 
@@ -117,6 +116,9 @@ def signature(secret, timestamp, body):
                                 hashlib.sha256).hexdigest()
 
 
+DOCUMENT_LIMIT = 32 * 1024 * 1024
+
+
 class Workflow:
     def __init__(self, kind):
         origin = os.environ.get("CORECI_ORIGIN", "")
@@ -136,18 +138,18 @@ class Workflow:
         self.http = build_opener(NoRedirect())
         return None
 
-    def request(self, path, fields=None):
-        body, headers = None, {}
-        if fields is not None:
-            body = urlencode(fields).encode()
-            stamp = str(int(time.time()))
-            headers = {"Content-Type": "application/x-www-form-urlencoded", "X-CoreCI-Timestamp": stamp,
-                       "X-CoreCI-Signature-256": signature(self.secret, stamp, body)}
+    def request(self, path, fields):
+        body = urlencode(fields).encode()
+        stamp = str(int(time.time()))
+        headers = {"Content-Type": "application/x-www-form-urlencoded", "X-CoreCI-Timestamp": stamp,
+                   "X-CoreCI-Signature-256": signature(self.secret, stamp, body)}
+        # A JSON string can double the size of the original UTF-8 JSON document.
+        limit = 2 * DOCUMENT_LIMIT + 1024 if path == "/claim" else DOCUMENT_LIMIT
         request = Request(self.endpoint + path, body, headers)
 
         def exchange():
             with self.http.open(request, timeout=30) as response:
-                reply = response.status, response.headers, response.read(32 * 1024 * 1024 + 1)
+                reply = response.status, response.headers, response.read(limit + 1)
             return reply
 
         try:
@@ -157,7 +159,7 @@ class Workflow:
                 raise
             error.close()
             result = 409, {}, b""
-        require(len(result[2]) <= 32 * 1024 * 1024, "scheduler response exceeds size limit")
+        require(len(result[2]) <= limit, "scheduler response exceeds size limit")
         return result
 
     def claim(self):
@@ -173,21 +175,18 @@ class Workflow:
             require(all(type(grant.get(k)) is type(v) and grant[k] == v for k, v in self.owner.items()) and
                     grant.get("granted") is True and matches(DIGEST, grant.get("document_sha256")),
                     "invalid claim grant")
-            checksum = grant["document_sha256"]
-            Path(".document").write_bytes(self.document(checksum))
-            Path(".claim").write_text(checksum)
+            require(isinstance(grant.get("document"), str), "missing frozen document")
+            document = grant["document"].encode("utf-8")
+            require(len(document) <= DOCUMENT_LIMIT and hashlib.sha256(document).hexdigest() == grant["document_sha256"],
+                    "document digest mismatch")
+            Path(".document").write_bytes(document)
         else:
             require(status == 409, "claim was rejected")
             print("claim 409; no work")
         return accepted
 
-    def document(self, checksum):
-        status, _, body = self.request(f'/attempts/{self.owner["attempt"]}')
-        require(status == 200 and hashlib.sha256(body).hexdigest() == checksum, "document digest mismatch")
-        return body
-
-    def report(self, status, **fields):
-        code, _, _ = self.request("/report", dict(self.owner, status=status, **fields))
+    def report(self, **fields):
+        code, _, _ = self.request("/report", dict(self.owner, status="finished", **fields))
         require(code == 200, "report rejected")
         return None
 
@@ -201,9 +200,7 @@ if __name__ == "__main__":
         accepted = workflow.claim()
         with open(os.environ["GITHUB_OUTPUT"], "a") as job:
             job.write("accepted=" + str(accepted).lower() + "\n")
-    elif action == "started":
-        workflow.report("started")
-    else:
+    elif action == "finished":
         status = os.environ["JOB_STATUS"]
         kind = "cancelled" if status == "cancelled" else "workflow failed"
         artifact = os.environ.get("ARTIFACT_ID", "")
@@ -211,7 +208,9 @@ if __name__ == "__main__":
         if status == "success" and artifact:
             require(matches(DIGEST, checksum), "missing artifact digest")
             timings = dict(read_json("artifact/manifest.json")["timings"], upload=int(time.time()) - int(os.environ["UPLOAD_STARTED"]))
-            workflow.report("finished", outcome="built", artifact_id=artifact,
+            workflow.report(outcome="built", artifact_id=artifact,
                             artifact_digest=checksum, inventory=Path("artifact/inventory.json").read_text(), timings=json.dumps(timings))
         else:
-            workflow.report("finished", outcome="failed", reason=kind)
+            workflow.report(outcome="failed", reason=kind)
+    else:
+        raise ValueError("unknown workflow action")

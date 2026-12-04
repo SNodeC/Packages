@@ -9,11 +9,6 @@ on:
       attempt:
         description: Build attempt
         required: true
-      feed_branch:
-        description: Feed branch
-        required: true
-        type: choice
-        options: [feed, feed-staging]
 permissions:
   contents: read
 env:
@@ -35,10 +30,6 @@ jobs:
         env:
           CORECI_CALLBACK_SECRET: ${{ secrets.CORECI_CALLBACK_SECRET }}
         run: python3 tools/common.py claim requests
-      - if: steps.claim.outputs.accepted == 'true'
-        env:
-          CORECI_CALLBACK_SECRET: ${{ secrets.CORECI_CALLBACK_SECRET }}
-        run: python3 tools/common.py started requests
       - if: steps.claim.outputs.accepted == 'true'
         run: python3 tools/build.py
       - if: steps.claim.outputs.accepted == 'true'

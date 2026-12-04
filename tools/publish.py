@@ -5,7 +5,6 @@ import os
 import shutil
 import stat
 import subprocess
-import sys
 import tarfile
 import tempfile
 import time
@@ -15,7 +14,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, build_opener
 
 from build import identity, unpack_sdk
-from common import (BRANCHES, COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
+from common import (COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
                     capture, digest, fetch, matches, namespace, positive, read_json, require, retry, run, version, write_json)
 from indices import index
 from metadata import metadata
@@ -26,10 +25,6 @@ class ItemError(ValueError):
         super().__init__(message)
         self.code = code
         return None
-
-
-def group(item):
-    return [item[key] for key in ("package", "version", "revision")] + [item["target"]["id"]]
 
 
 def index_group(target):
@@ -80,7 +75,9 @@ def artifact(item, destination):
         checksums = manifest["files"]
         require(bool(checksums) and files.keys() == control | checksums.keys(), "artifact manifest contents mismatch")
         declared = json.loads(archive.read("inventory.json"))
-        require(declared == item["inventory"], "artifact inventory does not match the build report")
+        require(declared == item["inventory"] and len(declared) == len(checksums) and
+                {entry["file"]: entry["sha256"] for entry in declared} == checksums,
+                "artifact inventory does not match manifest and build report")
         for filename, checksum in checksums.items():
             mode = stat.S_IFMT(files[filename].external_attr >> 16)
             require(matches(NATIVE_NAME, filename) and filename.endswith("." + item["target"]["family"]) and
@@ -93,18 +90,13 @@ def artifact(item, destination):
 
 
 def check_plan(plan, workflow):
-    branch = os.environ["FEED_BRANCH"]
-    fault = os.environ["FAULT"]
-    require(branch in BRANCHES and plan["feed_branch"] == branch and fault == plan["fault"] and
-            (fault == "none" or (fault == "after_push" and branch == "feed-staging")), "invalid feed or fault")
-    require(plan["publication"] == workflow.owner["id"] and plan["attempt"] == workflow.owner["attempt"] and
-            matches(COMMIT, plan["expected_head"]) and time.time() < plan["deadline"], "invalid or expired publication")
-    require(plan["items"] or plan["retirements"] or plan["retire_legacy_apt"], "empty publication")
+    require(plan["publication"] == workflow.owner["id"], "wrong publication")
+    require(plan["items"] or plan["retirements"], "empty publication")
     seen = set()
     for item in plan["items"]:
         target = item["target"]
         require(matches(NAME, item["request"]) and item["request"] not in seen and
-                all(positive(item[key]) for key in ("attempt", "revision", "run_id", "artifact_id")) and
+                all(positive(item[key]) for key in ("item", "attempt", "revision", "run_id", "artifact_id")) and
                 all(matches(DIGEST, item[key]) for key in ("identity", "artifact_digest")), "invalid publication item")
         require(target["family"] in FAMILIES and all(matches(NAME, target[key]) for key in
                 ("distribution", "release", "codename", "arch", "id")) and matches(NAME, item["package"]),
@@ -118,28 +110,21 @@ def remote_refs(*patterns):
     return {ref: commit for commit, ref in (line.split("\t") for line in text.splitlines())}
 
 
-def stream_tree(feed, branch, expected):
-    run("git", "fetch", "--depth=1", "origin", "refs/heads/" + branch)
-    require(capture("git", "rev-parse", "FETCH_HEAD") == expected, "expected feed head changed")
+HEAD = "refs/heads/feed"
+ROLLBACK = "refs/rollback/feed/"
+
+
+def stream_tree(feed, head):
     feed.mkdir()
-    with subprocess.Popen(["git", "archive", expected], stdout=subprocess.PIPE) as process, \
-            tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+    with subprocess.Popen(["git", "archive", head], stdout=subprocess.PIPE) as process, process.stdout as stream, \
+            tarfile.open(fileobj=stream, mode="r|", ignore_zeros=True) as archive:
         archive.extractall(feed, filter="data")
         require(process.wait() == 0, "cannot stream feed tree")
     return None
 
 
-def push(feed, plan, workflow, workspace):
-    branch = plan["feed_branch"]
-    head = "refs/heads/" + branch
-    prefix = "refs/snapshots/" + branch + "/"
-    fresh = prefix + plan["publication"]
-    delete = plan["delete_snapshots"]
-    refs = remote_refs(prefix + "*")
-    require(fresh not in refs and len(delete) == len(set(delete)), "snapshot already exists or duplicate deletion")
-    for ref in delete:
-        require(ref.startswith(prefix) and matches(NAME, ref[len(prefix):]) and ref in refs and
-                ref != prefix + "pre-x" and refs[ref] != plan["expected_head"], "protected or unknown snapshot")
+def prepare_push(feed, plan, refs, workspace):
+    publication = plan["publication"]
     environment = dict(os.environ, GIT_DIR=str(Path(".git").resolve()), GIT_WORK_TREE=str(feed),
                        GIT_INDEX_FILE=str(workspace / "index"), GIT_AUTHOR_NAME="github-actions[bot]",
                        GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com",
@@ -147,46 +132,33 @@ def push(feed, plan, workflow, workspace):
                        GIT_COMMITTER_EMAIL="41898282+github-actions[bot]@users.noreply.github.com")
     run("git", "add", "--", ".", cwd=feed, env=environment)
     tree = capture("git", "write-tree", env=environment)
-    commit = capture("git", "commit-tree", tree, "-m", "Publish " + plan["publication"], env=environment)
-    workflow.document(Path(".claim").read_text())
-    require(time.time() < plan["deadline"], "publication deadline elapsed before push")
-    leases = [f"--force-with-lease={head}:{plan['expected_head']}", f"--force-with-lease={fresh}:"]
-    leases.extend(f"--force-with-lease={ref}:{refs[ref]}" for ref in delete)
-    run("git", "push", "--atomic", *leases, "origin", f"{commit}:{head}", f"{commit}:{fresh}",
-        *[":" + ref for ref in delete])
-    return commit
+    commit = capture("git", "commit-tree", tree, "-p", refs[HEAD], "-m", f"Publish {publication}", env=environment)
+    updates = {HEAD: commit, ROLLBACK + publication: commit}
+    if ROLLBACK + "first-y" not in refs:
+        updates[ROLLBACK + "first-y"] = commit
+    rotate = plan["rotate"]
+    if rotate is not None:
+        name = rotate["name"]
+        require(matches(NAME, name) and name not in ("first-y", "pre-x", publication) and
+                refs.get(ROLLBACK + name) == rotate["commit"] and matches(COMMIT, rotate["commit"]), "rollback point moved")
+        updates[ROLLBACK + name] = ""
+    leases = [f"--force-with-lease={ref}:{refs.get(ref, '')}" for ref in updates if ref != HEAD]
+    return commit, ["git", "-c", f"core.hooksPath={Path(__file__).resolve().parent / 'hooks'}", "-c",
+                    "coreci.feedHead=" + refs[HEAD], "push", "--atomic", *leases, "origin", *[f"{value}:{ref}" for ref, value in updates.items()]]
 
 
 def load_ledger(feed):
     data = read_json(feed / "publications.json")
     if isinstance(data, list):
-        data = dict(entries=[], receipts=[], by_hash={},
-                    legacy=[item for item in data if item["target"]["family"] != "deb"])
+        data = {"legacy": data}
+    if "result" not in data:
+        entries = [dict(entry, legacy=True) for entry in data.get("entries", [])]
+        for old in data.get("legacy", []):
+            if old["target"]["family"] != "deb":
+                entries.append(dict(old["unit"], legacy=True, target=old["target"],
+                                    inventory=[dict(path=path) for path in old["files"]]))
+        data = dict(entries=entries, by_hash=data.get("by_hash", {}))
     return data
-
-
-def import_legacy(feed, ledger, plan, touched, apk):
-    pending = []
-    snapshot = "refs/snapshots/" + plan["feed_branch"] + "/pre-x"
-    date = None
-    for entry in ledger["legacy"]:
-        target = entry["target"]
-        if namespace(target) in touched:
-            if date is None:
-                run("git", "fetch", "--depth=1", "origin", snapshot)
-                date = int(capture("git", "show", "-s", "--format=%ct", "FETCH_HEAD"))
-            record = {**entry["unit"], "target": target, "legacy": True}
-            record["published_at"] = plan["legacy_dates"].get("/".join(map(str, group(record))), date)
-            known = []
-            for path in sorted(entry["files"]):
-                package = feed / path
-                data = metadata(target["family"], package, apk=apk)
-                known.append(dict(data, path=path, sha256="unknown", served_sha256=digest(package)))
-            ledger["entries"].append(dict(record, inventory=known))
-        else:
-            pending.append(entry)
-    ledger["legacy"] = pending
-    return None
 
 
 def signers(workspace):
@@ -219,7 +191,7 @@ def place(feed, item, source, checksums, known, apk, home, fingerprint):
         try:
             record = metadata(family, source / filename, apk=apk)
         except subprocess.CalledProcessError as error:
-            raise ItemError("malformed-artifact", "cannot read native package metadata") from error
+            raise ItemError("artifact-invalid", "cannot read native package metadata") from error
         require(record["version"] == version(item, target), "native artifact version mismatch")
         require(record["arch"] in {target["arch"], "all", "noarch"}, "native artifact architecture mismatch")
         token = native(record, target)
@@ -234,31 +206,47 @@ def place(feed, item, source, checksums, known, apk, home, fingerprint):
             path = space / filename
             if family == "deb":
                 path = space / "pool/main" / item["package"] / target["id"] / filename
+            payload = source / filename
+            if family == "rpm":
+                run("rpmsign", "--define", "_gpg_name " + fingerprint, "--define", "_gpg_path " + str(home),
+                    "--addsign", str(payload))
+            record.update(path=path.as_posix(), sha256=checksum, served_sha256=digest(payload))
             if (feed / path).exists():
                 raise ItemError("immutable-conflict", "native filename already present in namespace")
-            pending.append((filename, dict(record, path=path.as_posix(), sha256=checksum)))
-    for filename, record in pending:
+            pending.append((payload, record))
+            inventory.append(record)
+    if "prior_served" in item and item["prior_served"] != {r["path"]: r["served_sha256"] for r in inventory}:
+        raise ItemError("served-digest-changed", "served bytes differ from the previously published revision")
+    for payload, record in pending:
         path = feed / record["path"]
         path.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source / filename, path)
-        if family == "rpm":
-            run("rpmsign", "--define", "_gpg_name " + fingerprint, "--define", "_gpg_path " + str(home),
-                "--addsign", str(path))
-        record["served_sha256"] = digest(path)
+        payload.replace(path)
         known[native(record, target)] = record
-        inventory.append(record)
     return inventory, bool(pending)
 
 
-def publish(plan, workflow, workspace):
+def prepare(plan, workspace, refs):
     feed = workspace / "feed"
-    stream_tree(feed, plan["feed_branch"], plan["expected_head"])
+    stream_tree(feed, refs[HEAD])
     ledger = load_ledger(feed)
+    require(ledger.get("result", {}).get("publication") == plan["predecessor"], "ledger predecessor mismatch")
+    first = refs.get(ROLLBACK + "first-y")
+    cleanup = first and time.time() >= int(capture("git", "show", "-s", "--format=%ct", first)) + 30 * 86400
     files, gpg, home, fingerprint = signers(workspace)
     touched = {index_group(item["target"]): item["target"] for item in plan["items"]}
-    expired = {(tuple(entry)) for entry in plan["retirements"]}
-    touched.update((index_group(entry["target"]), entry["target"])
-                   for entry in ledger["entries"] if tuple(group(entry)) in expired)
+    expired = {(row["item"], row["revision"]): set(row["paths"]) for row in plan["retirements"]}
+    retained = []
+    for entry in ledger["entries"]:
+        paths = {record["path"] for record in entry["inventory"]}
+        key = (entry.get("item"), entry.get("revision"))
+        if key in expired:
+            require(expired.pop(key) == paths, "retirement inventory mismatch")
+            touched[index_group(entry["target"])] = entry["target"]
+        elif entry.get("legacy") and cleanup:
+            touched[index_group(entry["target"])] = entry["target"]
+        else:
+            retained.append(entry)
+    require(not expired, "unknown retired output")
     tools = workspace / "openwrt"
     if any(target["family"] in {"ipk", "apk"} for target in touched.values()):
         catalog = read_json("ci/targets.json")
@@ -267,31 +255,29 @@ def publish(plan, workflow, workspace):
         unpack_sdk(sdk, tools)
     tools /= "staging_dir/host/bin"
     apk = str(tools / "apk")
-    import_legacy(feed, ledger, plan, {space for space, _ in touched}, apk)
-    known = {native(record, entry["target"]): record for entry in ledger["entries"] for record in entry["inventory"]}
+    known = {native(record, entry["target"]): record for entry in retained if not entry.get("legacy")
+             for record in entry["inventory"]}
+    old_paths = {record["path"] for entry in ledger["entries"] for record in entry["inventory"]}
+    old_paths.update(path for history in ledger["by_hash"].values() for gen in history for path in gen["paths"])
+    ledger["entries"] = retained
     results = []
     for number, item in enumerate(plan["items"]):
-        receipt = {key: item[key] for key in ("request", "revision", "identity", "artifact_digest")}
-        receipt.update(publication=plan["publication"], attempt=plan["attempt"], inventory=[])
+        result = dict(request=item["request"], inventory=[])
         source = workspace / f"artifact-{number}"
         source.mkdir()
         try:
             checksums = retry(lambda: artifact(item, source), lambda code: code in (404, 429) or code >= 500)
             inventory, added = place(feed, item, source, checksums, known, apk, home, fingerprint)
-            entry = {key: item[key] for key in ("package", "version", "revision", "target", "identity",
-                                               "repo", "commit", "ci_commit", "bindings", "closure")}
-            if added or not any(group(existing) == group(entry) for existing in ledger["entries"]):
-                ledger["entries"].append(dict(entry, inventory=inventory, published_at=int(time.time()), openwrt_register=item.get("openwrt_register", "")))
-            receipt.update(outcome="published", reason="" if added else "already published", inventory=inventory)
+            entry = {key: item[key] for key in ("item", "package", "version", "revision", "target", "identity")}
+            if not any(old.get("item") == item["item"] and old["revision"] == item["revision"] for old in retained):
+                retained.append(dict(entry, inventory=inventory))
+            result.update(outcome="published" if added else "already published", inventory=inventory)
         except TRANSPORT_ERRORS as error:
             detail = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
-            receipt.update(outcome="failed", reason=f"artifact download failed ({detail})", failure="artifact-unavailable")
+            result.update(outcome="failed", reason=f"artifact download failed ({detail})", failure="artifact-unavailable")
         except (ValueError, TypeError, KeyError, RuntimeError, zipfile.BadZipFile, tarfile.TarError, StopIteration) as error:
-            receipt.update(outcome="failed", reason=str(error), failure=getattr(error, "code", "malformed-artifact"))
-        results.append(receipt)
-    old_paths = {record["path"] for entry in ledger["entries"] for record in entry["inventory"]}
-    old_paths.update(path for history in ledger["by_hash"].values() for gen in history for path in gen["paths"])
-    ledger["entries"] = [entry for entry in ledger["entries"] if tuple(group(entry)) not in expired]
+            result.update(outcome="failed", reason=str(error), failure=getattr(error, "code", "artifact-invalid"))
+        results.append(result)
     for target in touched.values():
         if target["family"] == "deb":
             index(feed, ledger, target, fingerprint, tools, gpg, files)
@@ -302,22 +288,40 @@ def publish(plan, workflow, workspace):
     for target in touched.values():
         if target["family"] != "deb":
             index(feed, ledger, target, fingerprint, tools, gpg, files)
-    if plan["retire_legacy_apt"]:
+    if cleanup:
         for directory in ("apt/dists", "apt/pool"):
             shutil.rmtree(feed / directory, ignore_errors=True)
         (feed / "apt/SOURCES.md").unlink(missing_ok=True)
     elif (feed / "apt/dists").is_dir():
         shutil.copyfile("ci/legacy-apt.md", feed / "apt/SOURCES.md")
-    acknowledged = {tuple(key) for key in plan["acknowledged_receipts"]}
-    ledger["receipts"] = [r for r in ledger["receipts"]
-                          if (r["publication"], r["attempt"], r["request"]) not in acknowledged] + results
+    result = dict(publication=plan["publication"], items=results, retirements=plan["retirements"])
     shutil.copytree("keys", feed / "keys", dirs_exist_ok=True)
-    write_json(feed / "publications.json", dict(ledger, publication=plan["publication"]))
-    commit = push(feed, plan, workflow, workspace)
-    if plan["fault"] == "after_push":
-        sys.exit("qualification fault after successful feed push")
-    for receipt in results:
-        workflow.report("item", receipt=json.dumps(receipt), feed_commit=commit)
+    write_json(feed / "publications.json", dict(ledger, result=result))
+    return result
+
+
+def publish(plan, workflow, workspace):
+    publication = plan["publication"]
+    refs = remote_refs(HEAD, ROLLBACK + "*")
+    commit = refs.get(ROLLBACK + publication)
+    try:
+        run("git", "fetch", "--no-tags", "--filter=blob:none", "--depth=1", "origin", *({commit} if commit else set(refs.values())))
+        if commit:
+            result = json.loads(capture("git", "show", commit + ":publications.json"))["result"]
+            require(result["publication"] == publication, "rollback result mismatch")
+            for item in result["items"]:
+                if item["outcome"] == "published":
+                    item["outcome"] = "already published"
+        else:
+            result = prepare(plan, workspace, refs)
+            commit, command = prepare_push(workspace / "feed", plan, refs, workspace)
+    except Exception as error:
+        if ROLLBACK + publication not in refs:
+            workflow.report(outcome="failed", failure="writer-failure", reason=str(error))
+        raise
+    if ROLLBACK + publication not in refs:
+        run(*command)
+    workflow.report(outcome="published", commit=commit, result=json.dumps(result, separators=(",", ":")))
     return None
 
 
@@ -325,11 +329,5 @@ if __name__ == "__main__":
     workflow = Workflow("publications")
     plan = read_json(".document")
     check_plan(plan, workflow)
-    workflow.report("started")
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as directory:
-        try:
-            publish(plan, workflow, Path(directory))
-        except Exception as error:
-            workflow.report("finished", outcome="failed", reason=str(error))
-            raise
-    workflow.report("finished", outcome="published")
+        publish(plan, workflow, Path(directory))

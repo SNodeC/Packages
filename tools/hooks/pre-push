@@ -1,0 +1,3 @@
+#!/bin/sh
+# Check the actual advertised feed head. Receive-pack compares that same oid atomically.
+exec awk -v expected="$(git config --get coreci.feedHead)" '$3 == "refs/heads/feed" && $4 != expected { exit 1 }'

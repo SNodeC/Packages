@@ -34,25 +34,22 @@ def identity(unit):
     return {key: unit[key] for key in ("package", "version", "revision")}
 
 
-def check_request(request):
-    inputs = request["inputs"]
+def check_request(inputs):
     target = inputs["target"]
-    require(request["request"] == os.environ["REQUEST_ID"] and request["attempt"] == int(os.environ["ATTEMPT"]),
-            "request envelope mismatch")
-    require(inputs["contract"] == "Xv2" and matches(COMMIT, inputs["feed_commit"]), "invalid contract or feed snapshot")
+    require(inputs["contract"] == "Y", "invalid build contract")
     require(target["family"] in FAMILIES and matches(r"[^\s@]+@sha256:[0-9a-f]{64}", target["image"]),
             "invalid build environment")
     require(all(matches(NAME, target[key]) for key in ("id", "codename", "distribution", "release", "arch")),
             "invalid target")
     runner = read_json("ci/targets.json")["runners"].get(target["runner"])
     require(runner and os.environ["RUNNER_ARCH"] == runner["runner_arch"] and
-            request["request"].startswith(runner["request_prefix"] + "."), "runner does not match frozen target")
+            os.environ["REQUEST_ID"].startswith(runner["request_prefix"] + "."), "runner does not match frozen target")
     seen = set()
     for unit in [*inputs["closure"], inputs]:
         package = unit["package"]
         require(matches(NAME, package) and package not in seen and positive(unit["revision"]), "invalid package or revision")
         require(matches(r"(0|[1-9][0-9]*)(\.(0|[1-9][0-9]*)){2}", unit["version"]), "invalid release")
-        repo = unit.get("repository", unit.get("repo"))
+        repo = unit["repository"]
         require(matches(r"[A-Za-z0-9-]{1,39}/[A-Za-z0-9_][A-Za-z0-9_.-]{0,99}", repo) and
                 all(matches(COMMIT, unit[key]) for key in ("commit", "ci_commit")), "invalid repository or commit")
         require(all(binding["package"] in seen for binding in unit.get("bindings", [])), "closure is not topological")
@@ -72,7 +69,7 @@ def install(family, packages):
 
 def checkout(unit):
     package = unit["package"]
-    repo = "https://github.com/" + unit.get("repository", unit.get("repo")) + ".git"
+    repo = "https://github.com/" + unit["repository"] + ".git"
     git = ("git", "-C", str(WORK / "source" / package))
     run("git", "init", "-q", git[2])
     run(*git, "fetch", "--depth=1", repo, unit["commit"])
@@ -119,7 +116,6 @@ def openwrt_setup(target):
         path = WORK / Path(package["url"]).name
         fetch(package["url"], path)
         require(digest(path) == package["sha256"], "runtime bootstrap SHA256 mismatch")
-    (directory / "feeds.conf").write_text("\n".join(target["sdk"]["feeds"]) + "\n")
     (directory / ".config").write_text("CONFIG_ALL_NONSHARED=n\nCONFIG_ALL_KMODS=n\nCONFIG_SIGNED_PACKAGES=n\n")
     return None
 
@@ -139,7 +135,7 @@ def exact_dependencies(inputs):
     target = inputs["target"]
     family = target["family"]
     native = family not in OPENWRT
-    base = "https://raw.githubusercontent.com/" + os.environ["GITHUB_REPOSITORY"] + "/" + inputs["feed_commit"]
+    base = "https://raw.githubusercontent.com/" + os.environ["GITHUB_REPOSITORY"] + "/feed"
     locked = WORK / "locked"
     locked.mkdir()
     packages = {}
@@ -155,7 +151,7 @@ def exact_dependencies(inputs):
             local = locked / Path(path).name
             require(not local.exists(), "duplicate inventory filename")
             fetch(base + "/" + path, local)
-            require(digest(local) == checksum, "snapshot package digest mismatch")
+            require(digest(local) == checksum, "served package digest mismatch")
             packages[name] = entry, "/work/locked/" + local.name
     paths = [path for _, path in packages.values()]
     if native and paths:
@@ -245,7 +241,7 @@ def build(inputs):
 
     def declare(unit):
         package = unit["package"]
-        repo = unit.get("repository", unit.get("repo"))
+        repo = unit["repository"]
         path = WORK / (package + ".json")
         fetch(f'https://raw.githubusercontent.com/{repo}/{unit["ci_commit"]}/ci/packages.json', path)
         declared = read_json(path)
