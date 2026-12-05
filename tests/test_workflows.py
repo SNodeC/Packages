@@ -143,10 +143,11 @@ class WorkflowTests(unittest.TestCase):
         generator = ROOT / "ci/generate_workflow_runners.py"
         subprocess.run([sys.executable, str(generator), "--check"], check=True)
         routes = runpy.run_path(str(generator))["routes"]
-        runner = dict(request_prefix="other", runner_arch="RISCV64")
-        catalog = dict(runners={"fixture-riscv": runner}, targets=[dict(runner="fixture-riscv")])
-        self.assertIn("startsWith(inputs.request_id, 'other.') && 'fixture-riscv'", routes(catalog))
-        runner["request_prefix"] = "-invalid"
+        runner = dict(runner_arch="RISCV64")
+        target = dict(id="fixture-riscv64", runner="fixture-riscv")
+        catalog = dict(runners={"fixture-riscv": runner}, targets=[target])
+        self.assertIn("""fromJSON('{"fixture-riscv64":"fixture-riscv"}')[inputs.target]""", routes(catalog))
+        target["id"] = "invalid'target"
         with self.assertRaisesRegex(ValueError, "invalid catalog runner route"):
             routes(catalog)
         return None

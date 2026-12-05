@@ -78,10 +78,9 @@ apk add snodec mqttsuite
 
 | Workflow | Dispatch inputs |
 | --- | --- |
-| `build.yml` | `request_id`, `attempt`, `title` |
+| `build.yml` | `request_id`, `target`, `attempt`, `title` |
 | `publish.yml` | `publication_id`, `attempt`, `title` |
 | `restore.yml` | `restore_id`, `attempt`, `title` |
-| `smoke.yml` | Family or target, optional repositories and refs |
 
 Publication results record the outcome of every item in the frozen plan.
 
@@ -139,7 +138,7 @@ OpenWrt targets require both `build.openwrt` and `build.openwrt_register`. The r
 
 The catalog defines the target environments. When runner routes change, regenerate the workflow with `python3 ci/generate_workflow_runners.py`.
 
-Raspberry Pi OS targets use Debian arm64 containers and Raspberry Pi's signed archive. The catalog also specifies whether each target uses native execution or emulation. Native armhf execution was verified on the ARM runner. [Runner qualification](https://github.com/SNodeC/Packages/actions/runs/43633330866)
+Raspberry Pi OS targets use Debian arm64 containers and Raspberry Pi's signed archive. The catalog also specifies whether each target uses native execution or emulation. Debian armhf targets use QEMU on ubuntu-24.04, including retries of earlier requests.
 
 ## Verification
 

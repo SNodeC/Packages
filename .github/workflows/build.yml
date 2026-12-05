@@ -6,6 +6,9 @@ on:
       title:
         description: Run title
         required: true
+      target:
+        description: Catalog target ID
+        required: true
       request_id:
         description: Frozen build request
         required: true
@@ -17,12 +20,12 @@ permissions:
 env:
   CORECI_ORIGIN: ${{ vars.CORECI_ORIGIN }}
   REQUEST_ID: ${{ inputs.request_id }}
+  BUILD_TARGET: ${{ inputs.target }}
   ATTEMPT: ${{ inputs.attempt }}
 jobs:
   build:
     # BEGIN catalog runner routes
-    if: ${{ startsWith(inputs.request_id, 'b.') || startsWith(inputs.request_id, 'arm.') }}
-    runs-on: ${{ startsWith(inputs.request_id, 'b.') && 'ubuntu-24.04' || startsWith(inputs.request_id, 'arm.') && 'ubuntu-24.04-arm' }}
+    runs-on: ${{ fromJSON('{"debian-trixie-amd64":"ubuntu-24.04","debian-trixie-arm64":"ubuntu-24.04-arm","debian-trixie-armhf":"ubuntu-24.04","debian-trixie-riscv64":"ubuntu-24.04","debian-forky-amd64":"ubuntu-24.04","debian-forky-arm64":"ubuntu-24.04-arm","debian-forky-armhf":"ubuntu-24.04","debian-forky-riscv64":"ubuntu-24.04","debian-sid-amd64":"ubuntu-24.04","debian-sid-arm64":"ubuntu-24.04-arm","debian-sid-armhf":"ubuntu-24.04","debian-sid-riscv64":"ubuntu-24.04","ubuntu-noble-amd64":"ubuntu-24.04","ubuntu-noble-arm64":"ubuntu-24.04-arm","ubuntu-resolute-amd64":"ubuntu-24.04","ubuntu-resolute-arm64":"ubuntu-24.04-arm","fedora-43-x86_64":"ubuntu-24.04","fedora-43-aarch64":"ubuntu-24.04-arm","fedora-44-x86_64":"ubuntu-24.04","fedora-44-aarch64":"ubuntu-24.04-arm","rocky-9-x86_64":"ubuntu-24.04","rocky-9-aarch64":"ubuntu-24.04-arm","rocky-10-x86_64":"ubuntu-24.04","rocky-10-aarch64":"ubuntu-24.04-arm","raspberrypios-bookworm-arm64":"ubuntu-24.04-arm","raspberrypios-trixie-arm64":"ubuntu-24.04-arm","openwrt-24.10-aarch64_cortex-a53":"ubuntu-24.04","openwrt-24.10-aarch64_generic":"ubuntu-24.04","openwrt-24.10-arm_cortex-a7_neon-vfpv4":"ubuntu-24.04","openwrt-24.10-arm_cortex-a9":"ubuntu-24.04","openwrt-24.10-mips_24kc":"ubuntu-24.04","openwrt-24.10-mipsel_24kc":"ubuntu-24.04","openwrt-24.10-x86_64":"ubuntu-24.04","openwrt-25.12-aarch64_cortex-a53":"ubuntu-24.04","openwrt-25.12-aarch64_generic":"ubuntu-24.04","openwrt-25.12-arm_cortex-a7_neon-vfpv4":"ubuntu-24.04","openwrt-25.12-arm_cortex-a9":"ubuntu-24.04","openwrt-25.12-mips_24kc":"ubuntu-24.04","openwrt-25.12-mipsel_24kc":"ubuntu-24.04","openwrt-25.12-x86_64":"ubuntu-24.04"}')[inputs.target] }}
     # END catalog runner routes
     timeout-minutes: 360
     steps:
