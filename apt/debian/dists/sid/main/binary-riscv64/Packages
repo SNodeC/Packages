@@ -1,4 +1,56 @@
 Architecture: riscv64
+Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-1~sid
+Installed-Size: 6219
+Filename: pool/main/snodec-idp/debian-sid-riscv64/snodec-idp-client-dev_2.1.0-1~sid_riscv64.deb
+Size: 1248286
+SHA256: d82c727d4057031495fecfa77c6e2fa6d50d02247a4bc6052c507de0e3e752c2
+
+Architecture: riscv64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-1~sid
+Installed-Size: 676
+Filename: pool/main/snodec-idp/debian-sid-riscv64/snodec-idp-example_2.1.0-1~sid_riscv64.deb
+Size: 303970
+SHA256: aab5778de3c27dc178ff225cad2540963c2230202feb47818aac6770741dc55b
+
+Architecture: riscv64
+Depends: snodec-idp-client-dev (= 2.1.0-1~sid), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-1~sid
+Installed-Size: 7094
+Filename: pool/main/snodec-idp/debian-sid-riscv64/snodec-idp-server-dev_2.1.0-1~sid_riscv64.deb
+Size: 1464516
+SHA256: f77d4bbace3c773fcd18e9721d353e709cbbec57298a5ac9b8d0ace1a07691cb
+
+Architecture: riscv64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-1~sid
+Installed-Size: 1144
+Filename: pool/main/snodec-idp/debian-sid-riscv64/snodec-idp_2.1.0-1~sid_riscv64.deb
+Size: 571022
+SHA256: da4b1bb699005946302e7998dbd934ce9fc2ee0b879f225f567ceed11bd8a0f2
+
+Architecture: riscv64
 Depends: snodec-db-mariadb (= 4.0.0-1~sid), snodec-websocket-client (= 4.0.0-1~sid), snodec-websocket-server (= 4.0.0-1~sid), snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream-legacy (= 4.0.0-1~sid), snodec-net-rc-stream-legacy (= 4.0.0-1~sid), snodec-net-l2-stream-legacy (= 4.0.0-1~sid), snodec-net-in6-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream-tls (= 4.0.0-1~sid), snodec-net-rc-stream-tls (= 4.0.0-1~sid), snodec-net-l2-stream-tls (= 4.0.0-1~sid), snodec-net-in6-stream-tls (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-mcp-client-http (= 4.0.0-1~sid), snodec-mcp-server-http (= 4.0.0-1~sid), snodec-net-stdio-stream (= 4.0.0-1~sid), snodec-jsonrpc-client-websocket (= 4.0.0-1~sid), snodec-jsonrpc-server-websocket (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
  We install Applications
