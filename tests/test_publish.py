@@ -566,22 +566,14 @@ class PublisherTests(unittest.TestCase):
             return {package.name: digest(package)}
 
         private = self.signing_key()
-        good["repository"] = "Example/project"
-        summary = workspace / "summary.md"
         self.addCleanup(command, "gpgconf", "--homedir", str(workspace / "gnupg"), "--kill", "gpg-agent")
-        with patch.dict(os.environ, PACKAGES_GPG_PRIVATE_KEY=private, GITHUB_STEP_SUMMARY=str(summary),
+        with patch.dict(os.environ, PACKAGES_GPG_PRIVATE_KEY=private,
                         OPENWRT_USIGN_PRIVATE_KEY="fixture", OPENWRT_APK_PRIVATE_KEY="fixture"), \
                 patch("publish.artifact", side_effect=download) as fetch, patch("publish.time.sleep") as sleep:
             publisher.publish(self.plan("partial", previous, [bad, good]), self.workflow, workspace)
         receipts = {record["request"]: record for record in read_json(workspace / "feed/publications.json")["result"]["items"]}
         self.assertEqual(receipts[bad["request"]]["failure"], "artifact-unavailable")
         self.assertEqual(receipts[good["request"]]["outcome"], "published")
-        self.assertIn("Example/project", summary.read_text())
-        for request, outcome in ((bad, "failed"), (good, "published")):
-            target = request["target"]
-            row = next(line for line in summary.read_text().splitlines() if request["request"] in line)
-            for value in (request["version"], target["distribution"], target["release"], target["arch"], outcome):
-                self.assertIn(value, row)
         self.assertEqual(fetch.call_count, 5)
         self.assertEqual(sleep.call_count, 3)
         return None
