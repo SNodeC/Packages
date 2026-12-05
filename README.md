@@ -74,7 +74,7 @@ apk add snodec mqttsuite
 | usign | `bf7bc1c71f9755ef` |
 | apk RSA-4096, SHA-256 of public DER | `c4ea1a8bb852973e4ad9528b645165fef7b208e4e1afbeea312ce38ec005a3c8` |
 
-## Contract Y workflows
+## Package workflows
 
 | Workflow | Dispatch inputs |
 | --- | --- |
