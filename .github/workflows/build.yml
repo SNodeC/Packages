@@ -1,8 +1,11 @@
 name: Build package
-run-name: build ${{ inputs.request_id }}/${{ inputs.attempt }}
+run-name: ${{ inputs.title }}
 on:
   workflow_dispatch:
     inputs:
+      title:
+        description: Run title
+        required: true
       request_id:
         description: Frozen build request
         required: true

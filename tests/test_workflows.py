@@ -21,6 +21,12 @@ from publish import check_plan
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_build_callbacks_are_claim_and_final_report(self):
+        steps = (ROOT / ".github/workflows/build.yml").read_text().splitlines()
+        callbacks = [step.split("tools/common.py ", 1)[1] for step in steps if "tools/common.py " in step]
+        self.assertEqual(callbacks, ["claim requests", "finished requests"])
+        return None
+
     def setUp(self):
         build = Path("/tmp/codex/build/Packages/tests")
         build.mkdir(parents=True, exist_ok=True)
@@ -216,7 +222,7 @@ class WorkflowTests(unittest.TestCase):
                 git("push", "origin", commit + ":refs/rollback/feed/" + label)
             git("push", "origin", "HEAD:refs/heads/feed")
             workflow = (ROOT / ".github/workflows/restore.yml").read_text()
-            self.assertIn("run-name: restore ${{ inputs.restore_id }}/${{ inputs.attempt }}", workflow)
+            self.assertIn("run-name: ${{ inputs.title }}", workflow)
             self.assertIn("tools/common.py claim restores", workflow)
             script = compile(dedent(workflow.split("        run: |\n")[1]), "restore.yml", "exec")
             before = git("ls-remote", "origin", "refs/rollback/*")
