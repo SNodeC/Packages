@@ -198,7 +198,7 @@ class PublisherTests(unittest.TestCase):
             path.write_text(git("show", f"{ci}:ci/packages.json"))
             return None
 
-        with patch.dict(os.environ, REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64"), \
+        with patch.dict(os.environ, REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64", BUILD_TARGET=request["target"]["id"]), \
                 patch("build.subprocess.run", side_effect=fixture_command), patch("build.fetch", side_effect=fixture_declaration), \
                 patch("build.base_setup"), patch("build.install") as install:
             build.build(build.check_request(request))

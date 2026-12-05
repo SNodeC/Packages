@@ -41,9 +41,10 @@ def check_request(inputs):
             "invalid build environment")
     require(all(matches(NAME, target[key]) for key in ("id", "codename", "distribution", "release", "arch")),
             "invalid target")
-    runner = read_json("ci/targets.json")["runners"].get(target["runner"])
-    require(runner and os.environ["RUNNER_ARCH"] == runner["runner_arch"] and
-            os.environ["REQUEST_ID"].startswith(runner["request_prefix"] + "."), "runner does not match frozen target")
+    catalog = read_json("ci/targets.json")
+    placement = next((entry for entry in catalog["targets"] if entry["id"] == target["id"]), None)
+    require(placement and target["id"] == os.environ["BUILD_TARGET"], "wrong build target")
+    require(os.environ["RUNNER_ARCH"] == catalog["runners"][placement["runner"]]["runner_arch"], "wrong runner architecture")
     seen = set()
     for unit in [*inputs["closure"], inputs]:
         package = unit["package"]
@@ -54,7 +55,7 @@ def check_request(inputs):
                 all(matches(COMMIT, unit[key]) for key in ("commit", "ci_commit")), "invalid repository or commit")
         require(all(binding["package"] in seen for binding in unit.get("bindings", [])), "closure is not topological")
         seen.add(package)
-    return inputs
+    return dict(inputs, target=dict(target, runner=placement["runner"], emulated=placement["emulated"]))
 
 
 def install(family, packages):

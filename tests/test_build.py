@@ -32,7 +32,7 @@ class BuildTests(unittest.TestCase):
         temporary = self.enterContext(tempfile.TemporaryDirectory(dir=root))
         self.enterContext(chdir(temporary))
         self.enterContext(patch.dict(os.environ, GITHUB_REPOSITORY="fixture/packages",
-                                    REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64"))
+                                    REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64", BUILD_TARGET="debian-trixie-amd64"))
         return None
 
     def test_selectors_match_distribution_release_and_optional_architecture(self):
@@ -52,9 +52,10 @@ class BuildTests(unittest.TestCase):
         work = unit("fixture", repository="owner/fixture", target=target("debian-trixie-amd64"), contract="Y",
                     closure=[unit("lib", repository="owner/lib", bindings=[])])
         self.assertEqual(build.check_request(work), work)
-        for runner, request_id in (("ARM64", "b.1"), ("X64", "arm.1")):
-            with patch.dict(os.environ, REQUEST_ID=request_id, RUNNER_ARCH=runner), self.assertRaisesRegex(ValueError, "runner"):
-                build.check_request(work)
+        with patch.dict(os.environ, RUNNER_ARCH="ARM64"), self.assertRaisesRegex(ValueError, "runner"):
+            build.check_request(work)
+        with patch.dict(os.environ, BUILD_TARGET="another-target"), self.assertRaisesRegex(ValueError, "target"):
+            build.check_request(work)
         for key, value in (("contract", "Xv2"), ("commit", "main"), ("repository", "owner/../invalid")):
             with self.assertRaises(ValueError):
                 build.check_request(dict(work, **{key: value}))
@@ -65,11 +66,15 @@ class BuildTests(unittest.TestCase):
 
     def test_runner_label_and_architecture_come_from_the_catalog(self):
         Path("ci").mkdir()
-        write_json(Path("ci/targets.json"), dict(runners={"fixture-new-runner": dict(request_prefix="new", runner_arch="RISCV64")}))
-        frozen = dict(target("debian-trixie-amd64"), runner="fixture-new-runner")
+        catalog = json.loads((ROOT / "ci/targets.json").read_bytes())
+        write_json(Path("ci/targets.json"), catalog)
+        frozen = dict(target("debian-trixie-armhf"), runner="ubuntu-24.04-arm", emulated=False)
         inputs = unit("fixture", repository="owner/fixture", target=frozen, contract="Y", closure=[])
-        with patch.dict(os.environ, REQUEST_ID="new.1", RUNNER_ARCH="RISCV64"):
-            self.assertEqual(build.check_request(inputs), inputs)
+        with patch.dict(os.environ, REQUEST_ID="arm.1", RUNNER_ARCH="X64", BUILD_TARGET=frozen["id"]):
+            result = build.check_request(inputs)
+        self.assertEqual(result["target"], dict(frozen, runner="ubuntu-24.04", emulated=True))
+        self.assertFalse(inputs["target"]["emulated"])
+        self.assertEqual(result["revision"], inputs["revision"])
         return None
 
     def test_catalog_environment_is_content_addressed(self):
