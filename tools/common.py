@@ -1,4 +1,4 @@
-"""Contract Y documents, workflow callbacks, and package identities."""
+"""Signed workflow documents, workflow callbacks, and package identities."""
 
 import hashlib
 import hmac
