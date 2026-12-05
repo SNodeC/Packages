@@ -78,10 +78,12 @@ apk add snodec mqttsuite
 
 | Workflow | Dispatch inputs |
 | --- | --- |
-| `build.yml` | `request_id`, `attempt` |
-| `publish.yml` | `publication_id`, `attempt` |
-| `restore.yml` | `restore_id`, `attempt` |
+| `build.yml` | `request_id`, `attempt`, `title` |
+| `publish.yml` | `publication_id`, `attempt`, `title` |
+| `restore.yml` | `restore_id`, `attempt`, `title` |
 | `smoke.yml` | Family or target, optional repositories and refs |
+
+Publication results record the outcome of every item in the frozen plan.
 
 Build, publish, and restore use `vars.CORECI_ORIGIN` to claim their attempt.
 Each job verifies the signed claim and the SHA-256 of the frozen UTF-8 document carried in the grant, then sends one final report. A rejected
