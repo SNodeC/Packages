@@ -322,6 +322,14 @@ def publish(plan, workflow, workspace):
     if ROLLBACK + publication not in refs:
         run(*command)
     workflow.report(outcome="published", commit=commit, result=json.dumps(result, separators=(",", ":")))
+    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        outcomes = {row["request"]: row["outcome"] for row in result["items"]}
+        with Path(summary).open("a", encoding="utf-8") as report:
+            print("| Repository | Release | Distribution | Platform release | Architecture | Request | Outcome |\n|---|---|---|---|---|---|---|", file=report)
+            for item in plan["items"]:
+                target = item["target"]
+                print(f'| {item.get("repository", item["package"])} | {item["version"]} | {target["distribution"]} | '
+                      f'{target["release"]} | {target["arch"]} | {item["request"]} | {outcomes[item["request"]]} |', file=report)
     return None
 
 

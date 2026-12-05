@@ -21,6 +21,12 @@ from publish import check_plan
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_build_callbacks_are_claim_and_final_report(self):
+        steps = (ROOT / ".github/workflows/build.yml").read_text().splitlines()
+        callbacks = [step.split("tools/common.py ", 1)[1] for step in steps if "tools/common.py " in step]
+        self.assertEqual(callbacks, ["claim requests", "finished requests"])
+        return None
+
     def setUp(self):
         build = Path("/tmp/codex/build/Packages/tests")
         build.mkdir(parents=True, exist_ok=True)
