@@ -216,7 +216,7 @@ class WorkflowTests(unittest.TestCase):
                 git("push", "origin", commit + ":refs/rollback/feed/" + label)
             git("push", "origin", "HEAD:refs/heads/feed")
             workflow = (ROOT / ".github/workflows/restore.yml").read_text()
-            self.assertIn("run-name: restore ${{ inputs.restore_id }}/${{ inputs.attempt }}", workflow)
+            self.assertIn("run-name: ${{ inputs.title }}", workflow)
             self.assertIn("tools/common.py claim restores", workflow)
             script = compile(dedent(workflow.split("        run: |\n")[1]), "restore.yml", "exec")
             before = git("ls-remote", "origin", "refs/rollback/*")

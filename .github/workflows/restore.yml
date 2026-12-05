@@ -1,8 +1,11 @@
 name: Restore package feed
-run-name: restore ${{ inputs.restore_id }}/${{ inputs.attempt }}
+run-name: ${{ inputs.title }}
 on:
   workflow_dispatch:
     inputs:
+      title:
+        description: Run title
+        required: true
       restore_id:
         description: Frozen restore intent
         required: true

@@ -1,8 +1,11 @@
 name: Publish packages
-run-name: publish ${{ inputs.publication_id }}/${{ inputs.attempt }}
+run-name: ${{ inputs.title }}
 on:
   workflow_dispatch:
     inputs:
+      title:
+        description: Run title
+        required: true
       publication_id:
         description: Frozen publication plan
         required: true
