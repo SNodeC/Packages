@@ -18,7 +18,7 @@ def routes(catalog):
                 or not re.fullmatch(r"[A-Z0-9]+", configured[label]["runner_arch"])):
             raise ValueError(f"invalid catalog runner route {identifier!r}")
         mapping[identifier] = label
-    return f"    runs-on: ${{{{ fromJSON('{json.dumps(mapping, separators=(',', ':'))}')[inputs.target] }}}}\n"
+    return f"    runs-on: ${{{{ fromJSON('{json.dumps(mapping, separators=(',', ':'))}')[inputs.target] || 'ubuntu-24.04' }}}}\n"
 
 
 def update(workflow, route, check):
