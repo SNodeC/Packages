@@ -498,6 +498,23 @@ Filename: snodec-apps_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 3904913
 SHA256sum: 9634a07a2117ae2afd93a947576b2e2833c310c47f7594eeb5d82e906c2d1f05
 
+Package: snodec-apps
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in-stream-legacy, snodec-net-in-stream-tls, snodec-net-in6-stream-legacy, snodec-net-in6-stream-tls, snodec-net-l2-stream-legacy, snodec-net-l2-stream-tls, snodec-net-rc-stream-legacy, snodec-net-rc-stream-tls, snodec-net-un-stream-legacy, snodec-net-un-stream-tls, snodec-http-server-express, snodec-http-client, snodec-websocket-server, snodec-websocket-client, snodec-mqtt-server, snodec-mqtt-client, snodec-db-mariadb, snodec-mcp-server-http, snodec-mcp-client-http, snodec-net-stdio-stream, snodec-jsonrpc-server-websocket, snodec-jsonrpc-client-websocket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 11182080
+Description:  This package contains all demo applications of SNode.C.
+Filename: snodec-apps_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 3906692
+SHA256sum: 1a55a3f976c9d4cd090734d984b2f91166e2cfdd481f9793ee77a417ba1ee020
+
 Package: snodec-common
 Version: 2.1.2-r2
 Depends: libc, libstdcpp6
@@ -578,6 +595,26 @@ Filename: snodec-common_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 1111
 SHA256sum: ea2a56b99a88f23dcd104a4e05fdf3a3b2ad56e2a682da1e95fe0b58461e1fe2
 
+Package: snodec-common
+Version: 4.1.1-r1
+Depends: libc, libstdcpp6
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+Require-User: snodec:snodec
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 10240
+Description:  SNode.C is a very simple to use lightweight highly extendable event
+ driven layer-based framework for network applications in the spirit
+ of node.js written entirely in C++.
+Filename: snodec-common_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 1110
+SHA256sum: b89d3ae42f8681137d5765b932ce8c18004927108379c22dd1865eca06dc6cf9
+
 Package: snodec-control
 Version: 2.1.2-r2
 Depends: libc, snodec-common
@@ -645,6 +682,23 @@ Description:  SNode.C control socket client
 Filename: snodec-control_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 83932
 SHA256sum: ca0ffbb0779052ac2bec59d034866e9489399918ad4435735f4c393993b112d1
+
+Package: snodec-control
+Version: 4.1.1-r1
+Depends: libc, snodec-common
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 184320
+Description:  SNode.C control socket client
+Filename: snodec-control_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 83937
+SHA256sum: 3fd811daf045c452fb0c22c0064c667741427d9f75d2fe93b767d0d955b4c571
 
 Package: snodec-core-mux-epoll
 Version: 2.1.2-r2
@@ -714,6 +768,23 @@ Filename: snodec-core-mux-epoll_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 12751
 SHA256sum: f08f7d92bfa306e684b3be078016c81e3c7b6f0b8c2fbc204747724a1d60da34
 
+Package: snodec-core-mux-epoll
+Version: 4.1.1-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 40960
+Description:  This package contains the module 'core-mux-epoll' of SNode.C
+Filename: snodec-core-mux-epoll_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 12762
+SHA256sum: 493458b56b46297d2e20171561ce168480903f0de961bf852964e0086260f9bf
+
 Package: snodec-core-mux-poll
 Version: 2.1.2-r2
 Depends: libc, snodec-logger
@@ -781,6 +852,23 @@ Description:  This package contains the module 'core-mux-poll' of SNode.C
 Filename: snodec-core-mux-poll_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 10059
 SHA256sum: 6bc64b1e8f762311fa824bea41158d8ca217e93bd9af542f78730d1281ab6214
+
+Package: snodec-core-mux-poll
+Version: 4.1.1-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 30720
+Description:  This package contains the module 'core-mux-poll' of SNode.C
+Filename: snodec-core-mux-poll_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 10059
+SHA256sum: 83ced8f564f76aef38ef1a8b940739b0dc041e77d51f1fa683a7f761071e2389
 
 Package: snodec-core-mux-select
 Version: 2.1.2-r2
@@ -850,6 +938,23 @@ Filename: snodec-core-mux-select_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 6841
 SHA256sum: f8cc18b258e952bd7bcaf215d3613255c6361b68b5ef6749ff15320d342a1764
 
+Package: snodec-core-mux-select
+Version: 4.1.1-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'core-mux-select' of SNode.C
+Filename: snodec-core-mux-select_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 6841
+SHA256sum: 2deac943fe98578f6eefee7c70e985f8f43ce8d3765d282bb1bd2ba3c69ac44c
+
 Package: snodec-core-socket-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket-stream
@@ -918,6 +1023,23 @@ Filename: snodec-core-socket-stream-legacy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4818
 SHA256sum: 0f6338c2c98a4387af28114eed56b2bce574ec1b89d0524c892f25d8918ead5c
 
+Package: snodec-core-socket-stream-legacy
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'core-socket-stream-legacy' of SNode.C
+Filename: snodec-core-socket-stream-legacy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4827
+SHA256sum: e9f5e4dcd9e5ab4c16f293cac0b79c94364378ab8abb725b1f5ede916e72e89e
+
 Package: snodec-core-socket-stream-stdio
 Version: 4.0.0-r1
 Depends: libc, snodec-core-socket-stream
@@ -951,6 +1073,23 @@ Description:  This package contains the module 'core-socket-stream-stdio' of SNo
 Filename: snodec-core-socket-stream-stdio_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 36336
 SHA256sum: 15784c6e5d2faef72b5f7135062d3c992aa6b3aed2bf498e176e35f969d7d95f
+
+Package: snodec-core-socket-stream-stdio
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 112640
+Description:  This package contains the module 'core-socket-stream-stdio' of SNode.C
+Filename: snodec-core-socket-stream-stdio_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 36344
+SHA256sum: c74d065bd5c7d25c78bd7ada7d644f27f0d4ed33dddbcb2c7d2c402063f0be8a
 
 Package: snodec-core-socket-stream-tls
 Version: 2.1.2-r2
@@ -1020,6 +1159,23 @@ Filename: snodec-core-socket-stream-tls_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 29370
 SHA256sum: f9cfb5b3e61de1b2815c3cd1e4022e8fe40a2daa459b2df0ab76fba468be25c2
 
+Package: snodec-core-socket-stream-tls
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket-stream, libopenssl3
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 81920
+Description:  This package contains the module 'core-socket-stream-tls' of SNode.C
+Filename: snodec-core-socket-stream-tls_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 29369
+SHA256sum: b24e5cf5af785afa7d85426e8f9f7841f41c43518d294ff042efb97b6918f44b
+
 Package: snodec-core-socket-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket
@@ -1087,6 +1243,23 @@ Description:  This package contains the module 'core-socket-stream' of SNode.C
 Filename: snodec-core-socket-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 48684
 SHA256sum: bdef8ea990ddcd76807775142d7d7108d0dbb5ab0e0ff413e432a90472e43e6d
+
+Package: snodec-core-socket-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 153600
+Description:  This package contains the module 'core-socket-stream' of SNode.C
+Filename: snodec-core-socket-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 48673
+SHA256sum: 41f9838c8cfe0a3734c2d1401a5b4063238d870ab5a31227f76dae3454c3cae7
 
 Package: snodec-core-socket
 Version: 2.1.2-r2
@@ -1156,6 +1329,23 @@ Filename: snodec-core-socket_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 6604
 SHA256sum: 37edbe515d28a3ced3a9a3bc98fa56df3be4ec9a9528cc465ba1cf838d5ebbea
 
+Package: snodec-core-socket
+Version: 4.1.1-r1
+Depends: libc, snodec-core
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'core-socket' of SNode.C
+Filename: snodec-core-socket_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 6610
+SHA256sum: a9420a24cd126b2bd661f314add4f6a10f6d82fa9fffb74a7849077a0eaa5d6b
+
 Package: snodec-core
 Version: 2.1.2-r2
 Depends: libc, snodec-utils, libatomic1, snodec-core-mux-epoll
@@ -1223,6 +1413,23 @@ Description:  This package contains the module 'core' of SNode.C
 Filename: snodec-core_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 75043
 SHA256sum: 5a727098da9f482aa44da4beb644caef4c3bd5146a8db0bcc81954160f454acb
+
+Package: snodec-core
+Version: 4.1.1-r1
+Depends: libc, snodec-utils, libatomic1, snodec-core-mux-epoll
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 215040
+Description:  This package contains the module 'core' of SNode.C
+Filename: snodec-core_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 75039
+SHA256sum: 580ffca06c2747d015ea00e4db241766dc4cad0c631e5a1fe7d92afcf1f3915f
 
 Package: snodec-db-mariadb
 Version: 2.1.2-r2
@@ -1292,6 +1499,23 @@ Filename: snodec-db-mariadb_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 30269
 SHA256sum: 438f18cdf6de09331a536d1af8eb7a4b5a5844567bda5061545997571bf86284
 
+Package: snodec-db-mariadb
+Version: 4.1.1-r1
+Depends: libc, snodec-core, libmariadb3
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 92160
+Description:  This package contains the module 'db-mariadb' of SNode.C
+Filename: snodec-db-mariadb_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 30267
+SHA256sum: 84aafe044fe45753dc3199e937bdef183bd360e7f125d10e08156f756727033d
+
 Package: snodec-http-client
 Version: 2.1.2-r2
 Depends: libc, snodec-http
@@ -1359,6 +1583,23 @@ Description:  This package contains the module 'http-client' of SNode.C
 Filename: snodec-http-client_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 107376
 SHA256sum: b9750d8fe2ffa535e195b1712187f8b0ae4046ed3cb82964866081f5c3273312
+
+Package: snodec-http-client
+Version: 4.1.1-r1
+Depends: libc, snodec-http
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 296960
+Description:  This package contains the module 'http-client' of SNode.C
+Filename: snodec-http-client_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 107376
+SHA256sum: 47a9a8dff8a6381bf0d6156e4f3fd5f9120aa367505a8575f74ceb9f6d312dba
 
 Package: snodec-http-server-express-legacy-in6
 Version: 2.1.2-r2
@@ -1428,6 +1669,23 @@ Filename: snodec-http-server-express-legacy-in6_4.1.0-r1_arm_cortex-a7_neon-vfpv
 Size: 40244
 SHA256sum: b64e1ad577b78a5b23a3b5fb2f5c5ecb6a69d045e0f989e68b7725884bfff27f
 
+Package: snodec-http-server-express-legacy-in6
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server-express, snodec-net-in6-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-legacy-in6' of SNode.C
+Filename: snodec-http-server-express-legacy-in6_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40243
+SHA256sum: bac0498c3730aed11a0b1957b19e52c2ec33ca0f26a843c6060efdd4d55a4c71
+
 Package: snodec-http-server-express-legacy-in
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server-express, snodec-net-in-stream-legacy
@@ -1495,6 +1753,23 @@ Description:  This package contains the module 'http-server-express-legacy-in' o
 Filename: snodec-http-server-express-legacy-in_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 40273
 SHA256sum: 9b443cd33b42f70589af0232cd4e501a5b373864fe65c0e683900534e551ffb7
+
+Package: snodec-http-server-express-legacy-in
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server-express, snodec-net-in-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-legacy-in' of SNode.C
+Filename: snodec-http-server-express-legacy-in_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40277
+SHA256sum: 65837f74a3073abc3dc09a2d2677ce61a052f65363fc8f4861622e98f8232dc0
 
 Package: snodec-http-server-express-legacy-rc
 Version: 2.1.2-r2
@@ -1564,6 +1839,23 @@ Filename: snodec-http-server-express-legacy-rc_4.1.0-r1_arm_cortex-a7_neon-vfpv4
 Size: 40155
 SHA256sum: 9aca0802938abd2c6464c6c51b52e3980c04fbf0c7450dfda48d74f6b104305d
 
+Package: snodec-http-server-express-legacy-rc
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server-express, snodec-net-rc-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-legacy-rc' of SNode.C
+Filename: snodec-http-server-express-legacy-rc_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40164
+SHA256sum: 45ad9fd83cc791c9c64f34147c225d2d06e305d96a39ffd09094ca5423743ef7
+
 Package: snodec-http-server-express-legacy-un
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server-express, snodec-net-un-stream-legacy
@@ -1631,6 +1923,23 @@ Description:  This package contains the module 'http-server-express-legacy-un' o
 Filename: snodec-http-server-express-legacy-un_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 40144
 SHA256sum: 780fa07a4a19c9524bd4242a190da6456d69ab08d5413855cdbe9b076760c197
+
+Package: snodec-http-server-express-legacy-un
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server-express, snodec-net-un-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-legacy-un' of SNode.C
+Filename: snodec-http-server-express-legacy-un_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40138
+SHA256sum: 375736fd3440fef02f6c24d0d9cb2a9726dc777b82f4bd15c19f527e0fc02fbd
 
 Package: snodec-http-server-express-tls-in6
 Version: 2.1.2-r2
@@ -1700,6 +2009,23 @@ Filename: snodec-http-server-express-tls-in6_4.1.0-r1_arm_cortex-a7_neon-vfpv4.i
 Size: 40263
 SHA256sum: 6e03e3cb58509471445409513ed63f28c9209205150c0de90dc1167f338f8099
 
+Package: snodec-http-server-express-tls-in6
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in6-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-tls-in6' of SNode.C
+Filename: snodec-http-server-express-tls-in6_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40267
+SHA256sum: 472ee716a145e2677ab3cc9ac8309ce77d9c46c64a99902bcef38ac157a3e3e1
+
 Package: snodec-http-server-express-tls-in
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in-stream-tls
@@ -1767,6 +2093,23 @@ Description:  This package contains the module 'http-server-express-tls-in' of S
 Filename: snodec-http-server-express-tls-in_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 40257
 SHA256sum: 8675f050759cf2888db058ffdf326d7ba370cb573411e1d27f5161afa7c5f511
+
+Package: snodec-http-server-express-tls-in
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-tls-in' of SNode.C
+Filename: snodec-http-server-express-tls-in_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40244
+SHA256sum: ac25ad4a0f791bf72c50a7a4831e56c04c3839352b447deb6f628087cd1657b8
 
 Package: snodec-http-server-express-tls-rc
 Version: 2.1.2-r2
@@ -1836,6 +2179,23 @@ Filename: snodec-http-server-express-tls-rc_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ip
 Size: 40123
 SHA256sum: c1da1fb20290b3c576fe2ba9d2174ecec7eaf96d1942892a535fd07a7f8de081
 
+Package: snodec-http-server-express-tls-rc
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-rc-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-tls-rc' of SNode.C
+Filename: snodec-http-server-express-tls-rc_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40120
+SHA256sum: 792144bfc172acc6c3cce82a4ce57d4bc58eed175e875155121fca520fa12e4d
+
 Package: snodec-http-server-express-tls-un
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-un-stream-tls
@@ -1903,6 +2263,23 @@ Description:  This package contains the module 'http-server-express-tls-un' of S
 Filename: snodec-http-server-express-tls-un_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 40138
 SHA256sum: c757a37e5b322bcca19ca575ab5c0f7ae0cab0097a2cf834fffd4d2cb1d26956
+
+Package: snodec-http-server-express-tls-un
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-un-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'http-server-express-tls-un' of SNode.C
+Filename: snodec-http-server-express-tls-un_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 40144
+SHA256sum: 2e21e5e7c2d5446d822bfd2d7041d57c506d3355bbdf7cdcccd33a842fad2515
 
 Package: snodec-http-server-express
 Version: 2.1.2-r2
@@ -1972,6 +2349,23 @@ Filename: snodec-http-server-express_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 146252
 SHA256sum: 5e74515f5d96305e133b016b0942708f832e7500a4cf736d1dc0c032129416e1
 
+Package: snodec-http-server-express
+Version: 4.1.1-r1
+Depends: libc, snodec-http-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 450560
+Description:  This package contains the module 'http-server-express' of SNode.C
+Filename: snodec-http-server-express_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 146296
+SHA256sum: b0779f0d4a3472c8571171010821d61ca36216e7a77afc14e7596d35b3860bac
+
 Package: snodec-http-server
 Version: 2.1.2-r2
 Depends: libc, snodec-http
@@ -2039,6 +2433,23 @@ Description:  This package contains the module 'http-server' of SNode.C
 Filename: snodec-http-server_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 91970
 SHA256sum: 55c490f3aed3dae102761375594d0dc7710f26f91226e072d5b33c3ebe948fa6
+
+Package: snodec-http-server
+Version: 4.1.1-r1
+Depends: libc, snodec-http
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 256000
+Description:  This package contains the module 'http-server' of SNode.C
+Filename: snodec-http-server_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 91970
+SHA256sum: ab45c5e85ae76a45304420bd91a66644f28a7498806ce48e6e0f1f9041755274
 
 Package: snodec-http
 Version: 2.1.2-r2
@@ -2108,6 +2519,23 @@ Filename: snodec-http_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 101096
 SHA256sum: 97e2a6ecc8032e53a1003645d053f071a0572ab27f7484f160e869d89898eb52
 
+Package: snodec-http
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket-stream, libmagic
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 276480
+Description:  This package contains the module 'http' of SNode.C
+Filename: snodec-http_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 101105
+SHA256sum: c93dc88fd96c00c847caad3e297b6525d1e04e5efd604307538eaf474380de58
+
 Package: snodec-jsonrpc-client-websocket
 Version: 4.0.0-r1
 Depends: libc, snodec-jsonrpc, snodec-websocket-client
@@ -2141,6 +2569,23 @@ Description:  This package contains the module 'jsonrpc-client-websocket' of SNo
 Filename: snodec-jsonrpc-client-websocket_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4645
 SHA256sum: a37f24aff7195fd26c431f5bd4619e08bd653e28797c4032b2d8fc7e04861611
+
+Package: snodec-jsonrpc-client-websocket
+Version: 4.1.1-r1
+Depends: libc, snodec-jsonrpc, snodec-websocket-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'jsonrpc-client-websocket' of SNode.C
+Filename: snodec-jsonrpc-client-websocket_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4642
+SHA256sum: d2cfeff9db7e698b85b5bc331f03b2365e75b5c9918af8bb029b3e600e296f3b
 
 Package: snodec-jsonrpc-server-websocket
 Version: 4.0.0-r1
@@ -2176,6 +2621,23 @@ Filename: snodec-jsonrpc-server-websocket_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4641
 SHA256sum: 44d1885337ff27f2282a22cafa4c46d81f485d6c93a137124ec9cc988277db9d
 
+Package: snodec-jsonrpc-server-websocket
+Version: 4.1.1-r1
+Depends: libc, snodec-jsonrpc, snodec-websocket-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'jsonrpc-server-websocket' of SNode.C
+Filename: snodec-jsonrpc-server-websocket_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4643
+SHA256sum: 87fea94d8608bec8416e5928d4db3ca535abc467c6b2d5c63315c84d8035e73e
+
 Package: snodec-jsonrpc
 Version: 4.0.0-r1
 Depends: libc, snodec-core-socket-stream
@@ -2209,6 +2671,23 @@ Description:  This package contains the module 'jsonrpc' of SNode.C
 Filename: snodec-jsonrpc_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 67298
 SHA256sum: cc94404b6be0260e5fd93f026db02cab6c33b032ddec3baa64b8e8061c92ec20
+
+Package: snodec-jsonrpc
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 204800
+Description:  This package contains the module 'jsonrpc' of SNode.C
+Filename: snodec-jsonrpc_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 67294
+SHA256sum: 957ac14bb0a1b56078f49b2ba11af14db1dae2857f9a6acfa2332861183e9206
 
 Package: snodec-logger
 Version: 2.1.2-r2
@@ -2278,6 +2757,23 @@ Filename: snodec-logger_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 134550
 SHA256sum: 1e9c13b6fa5deb535c8769e06f5f107b1b5c1889d56f516d9001abca283af0eb
 
+Package: snodec-logger
+Version: 4.1.1-r1
+Depends: libc, snodec-common
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 378880
+Description:  This package contains the module 'logger' of SNode.C
+Filename: snodec-logger_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 134546
+SHA256sum: ca263fb69ad2224dbf881cfa667d3d3f800be0c6009ebf31b84f9d7f3abeb0d1
+
 Package: snodec-mcp-client-http
 Version: 4.0.0-r1
 Depends: libc, snodec-mcp-client, snodec-http-client, snodec-net-in-stream-legacy, snodec-net-in-stream-tls
@@ -2311,6 +2807,23 @@ Description:  This package contains the module 'mcp-client-http' of SNode.C
 Filename: snodec-mcp-client-http_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 124368
 SHA256sum: bf6d14af73b0b8838e9ac3a8b2a8f3ff620b217184e11a7714b00df8d6cc7651
+
+Package: snodec-mcp-client-http
+Version: 4.1.1-r1
+Depends: libc, snodec-mcp-client, snodec-http-client, snodec-net-in-stream-legacy, snodec-net-in-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 532480
+Description:  This package contains the module 'mcp-client-http' of SNode.C
+Filename: snodec-mcp-client-http_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 124373
+SHA256sum: 8d8ac35285ed6377bdc9ee30db0521ffc08348e44d6cebeb51d36b06c314c566
 
 Package: snodec-mcp-client
 Version: 4.0.0-r1
@@ -2346,6 +2859,23 @@ Filename: snodec-mcp-client_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 101311
 SHA256sum: 5a140c55ec65b108a2585284c5fafc98766f3a0c36d512f3703067726be628dd
 
+Package: snodec-mcp-client
+Version: 4.1.1-r1
+Depends: libc, snodec-mcp, snodec-jsonrpc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 307200
+Description:  This package contains the module 'mcp-client' of SNode.C
+Filename: snodec-mcp-client_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 101318
+SHA256sum: 09242310d0a12ad22bd9cc8418509b62475ad3c80eda8929dc090e1140ace9e0
+
 Package: snodec-mcp-server-http
 Version: 4.0.0-r1
 Depends: libc, snodec-mcp-server, snodec-http-server-express
@@ -2379,6 +2909,23 @@ Description:  This package contains the module 'mcp-server-http' of SNode.C
 Filename: snodec-mcp-server-http_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 106096
 SHA256sum: 424681ea45381a5582893563f564605c31dfce57b5a839c5b8f01a9aebd71520
+
+Package: snodec-mcp-server-http
+Version: 4.1.1-r1
+Depends: libc, snodec-mcp-server, snodec-http-server-express
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 296960
+Description:  This package contains the module 'mcp-server-http' of SNode.C
+Filename: snodec-mcp-server-http_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 106093
+SHA256sum: ff144f7188c2539754ba521e2062f52da766263ef2711c41521734d730542ca7
 
 Package: snodec-mcp-server
 Version: 4.0.0-r1
@@ -2414,6 +2961,23 @@ Filename: snodec-mcp-server_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 214506
 SHA256sum: 8684b27c7e3af109b092790b98a73c4446a6c909198da939c2bd2d093ac22d5b
 
+Package: snodec-mcp-server
+Version: 4.1.1-r1
+Depends: libc, snodec-mcp, snodec-jsonrpc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 614400
+Description:  This package contains the module 'mcp-server' of SNode.C
+Filename: snodec-mcp-server_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 214568
+SHA256sum: 624315fd6bd479dfdc2d4829634017b12f25a3e464269d7ae5618024fd423b46
+
 Package: snodec-mcp
 Version: 4.0.0-r1
 Depends: libc, snodec-utils, snodec-core, snodec-jsonrpc, libpcre2
@@ -2447,6 +3011,23 @@ Description:  This package contains the module 'mcp' of SNode.C
 Filename: snodec-mcp_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 206016
 SHA256sum: 40997ce8155cfe018e67f03fd0c2d832abcb9387df523bd22a239ff896b23d61
+
+Package: snodec-mcp
+Version: 4.1.1-r1
+Depends: libc, snodec-utils, snodec-core, snodec-jsonrpc, libpcre2
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 573440
+Description:  This package contains the module 'mcp' of SNode.C
+Filename: snodec-mcp_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 206032
+SHA256sum: b0331560e7c7eaff97048caa67b64e3d8b22342dfb6cbe8797f41ac8d16fcf81
 
 Package: snodec-mqtt-client-websocket
 Version: 2.1.2-r2
@@ -2516,6 +3097,23 @@ Filename: snodec-mqtt-client-websocket_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 9161
 SHA256sum: d97488a13232e5456a0e216ead641989f8a7dd0b62b9dd8619c380f674961910
 
+Package: snodec-mqtt-client-websocket
+Version: 4.1.1-r1
+Depends: libc, snodec-mqtt-client, snodec-websocket-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 30720
+Description:  This package contains the module 'mqtt-client-websocket' of SNode.C
+Filename: snodec-mqtt-client-websocket_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 9149
+SHA256sum: e2cebd6806f93da1206af51780ade1de283db9117137498dca3ad0fb1fe3518c
+
 Package: snodec-mqtt-client
 Version: 2.1.2-r2
 Depends: libc, snodec-mqtt
@@ -2583,6 +3181,23 @@ Description:  This package contains the module 'mqtt-client' of SNode.C
 Filename: snodec-mqtt-client_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 61815
 SHA256sum: 14f92b99f564b18ef0765d3351e400c47e75b4dc4804da2dff912dd4640ba9ee
+
+Package: snodec-mqtt-client
+Version: 4.1.1-r1
+Depends: libc, snodec-mqtt
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 184320
+Description:  This package contains the module 'mqtt-client' of SNode.C
+Filename: snodec-mqtt-client_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 61829
+SHA256sum: cad2678e8639bf527a827a7a4c3719a3123e39bd90a8cea730f59b37e89c4296
 
 Package: snodec-mqtt-server-websocket
 Version: 2.1.2-r2
@@ -2652,6 +3267,23 @@ Filename: snodec-mqtt-server-websocket_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 9142
 SHA256sum: ae725ca1920bbcdf1f9113995c19a556b92d463ad6531032a899a1dd5e26bcee
 
+Package: snodec-mqtt-server-websocket
+Version: 4.1.1-r1
+Depends: libc, snodec-mqtt-server, snodec-websocket-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 30720
+Description:  This package contains the module 'mqtt-server-websocket' of SNode.C
+Filename: snodec-mqtt-server-websocket_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 9142
+SHA256sum: ed7ca7ddcade963131e00165ec81be804cfa3a37210cb0731e39c97c160735ee
+
 Package: snodec-mqtt-server
 Version: 2.1.2-r2
 Depends: libc, snodec-mqtt
@@ -2719,6 +3351,23 @@ Description:  This package contains the module 'mqtt-server' of SNode.C
 Filename: snodec-mqtt-server_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 105021
 SHA256sum: 6aa266a2e2c323b30133f534d8112635466b5224ae68b6dcb042f060cf95658e
+
+Package: snodec-mqtt-server
+Version: 4.1.1-r1
+Depends: libc, snodec-mqtt
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 296960
+Description:  This package contains the module 'mqtt-server' of SNode.C
+Filename: snodec-mqtt-server_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 105037
+SHA256sum: 38d5a353d3787fdedc712f3a3913602e33e554c9ae9a8b9f19845a38eb0a0693
 
 Package: snodec-mqtt
 Version: 2.1.2-r2
@@ -2788,6 +3437,23 @@ Filename: snodec-mqtt_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 46806
 SHA256sum: 17b6e1180eb05bc19fbcf99c1b282b5782f31bac91de9829a53f32796b27d46f
 
+Package: snodec-mqtt
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 133120
+Description:  This package contains the module 'mqtt' of SNode.C
+Filename: snodec-mqtt_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 46798
+SHA256sum: a87c3a88f9fd7b9f45f3811547c93ff1ad41d1811afda81de7a4ca202cc19d80
+
 Package: snodec-net-in-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-phy
@@ -2855,6 +3521,23 @@ Description:  This package contains the module 'net-in-phy-stream' of SNode.C
 Filename: snodec-net-in-phy-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4394
 SHA256sum: 9ea3cb0248236a4e57d2df638c0b9c7198889b17302e63a176e7a0c3a3285527
+
+Package: snodec-net-in-phy-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-in-phy-stream' of SNode.C
+Filename: snodec-net-in-phy-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4397
+SHA256sum: fe815e3d6f5844b76d5ce3c7883b5d391cc74c98d9f7061c580701af53cf1596
 
 Package: snodec-net-in-phy
 Version: 2.1.2-r2
@@ -2924,6 +3607,23 @@ Filename: snodec-net-in-phy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 5482
 SHA256sum: 3791e69e5e71b0ebe11b7cdeb2fbc512aacef8c030afe8d2a9902a6b2e1994f4
 
+Package: snodec-net-in-phy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-in-phy' of SNode.C
+Filename: snodec-net-in-phy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 5488
+SHA256sum: 6745757177f0e84750893369515b8b54f74dd477d6b3952736c6cc17021df539
+
 Package: snodec-net-in-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-legacy
@@ -2991,6 +3691,23 @@ Description:  This package contains the module 'net-in-stream-legacy' of SNode.C
 Filename: snodec-net-in-stream-legacy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 75829
 SHA256sum: 65cc9187bd6245cae9a3fa5cbf15ae3085f21e661b02a6b5a100c04bce00035d
+
+Package: snodec-net-in-stream-legacy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 276480
+Description:  This package contains the module 'net-in-stream-legacy' of SNode.C
+Filename: snodec-net-in-stream-legacy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 75832
+SHA256sum: 894982d73d16be4173d11c11a4fdfaef4326981f3f0c4770807885765ec20e25
 
 Package: snodec-net-in-stream-tls
 Version: 2.1.2-r2
@@ -3060,6 +3777,23 @@ Filename: snodec-net-in-stream-tls_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 111499
 SHA256sum: f95e1403a6481437b3b0dacd0baa80a589aafac9576ac5b32d24dd80a54826c1
 
+Package: snodec-net-in-stream-tls
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 409600
+Description:  This package contains the module 'net-in-stream-tls' of SNode.C
+Filename: snodec-net-in-stream-tls_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 111494
+SHA256sum: f666e2e7f08334ebc1667b281aad19b454a5ee92c93de7db46fd63300adbe40b
+
 Package: snodec-net-in-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-phy-stream
@@ -3127,6 +3861,23 @@ Description:  This package contains the module 'net-in-stream' of SNode.C
 Filename: snodec-net-in-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 48548
 SHA256sum: 21decf1a2eb2890b100ad8d29092cf3a11cd35f5fb50942f078475943372e1b4
+
+Package: snodec-net-in-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 133120
+Description:  This package contains the module 'net-in-stream' of SNode.C
+Filename: snodec-net-in-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 48555
+SHA256sum: 10ffb15273599f091599349bcfb3f8090ce0d27c083a89decacb6ba83274b511
 
 Package: snodec-net-in6-phy-stream
 Version: 2.1.2-r2
@@ -3196,6 +3947,23 @@ Filename: snodec-net-in6-phy-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4392
 SHA256sum: f4439ee315a5f36750c3fb74aaf49154b42100a79566ff0b91a7a8f60758163e
 
+Package: snodec-net-in6-phy-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in6-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-in6-phy-stream' of SNode.C
+Filename: snodec-net-in6-phy-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4393
+SHA256sum: 2473b7e83b52f6e322f8eb22f98ce91e7587b20af0d8e0b34f6bcf515ace9ba5
+
 Package: snodec-net-in6-phy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in6
@@ -3263,6 +4031,23 @@ Description:  This package contains the module 'net-in6-phy' of SNode.C
 Filename: snodec-net-in6-phy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 5504
 SHA256sum: 22bb9dc7b1c828c46172728aaedce0647a848d55048672e8fe0db6aa92a6fed1
+
+Package: snodec-net-in6-phy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in6
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-in6-phy' of SNode.C
+Filename: snodec-net-in6-phy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 5492
+SHA256sum: 6cb27653c3c40c0d116f3b48586cc54599e0981b4c88dd79436f2de5f339ea6c
 
 Package: snodec-net-in6-stream-legacy
 Version: 2.1.2-r2
@@ -3332,6 +4117,23 @@ Filename: snodec-net-in6-stream-legacy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 75880
 SHA256sum: 9a77b6fda4a6e477e1a11407113edc2b496ef0a28b216af3e050bd02991a8003
 
+Package: snodec-net-in6-stream-legacy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 276480
+Description:  This package contains the module 'net-in6-stream-legacy' of SNode.C
+Filename: snodec-net-in6-stream-legacy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 75846
+SHA256sum: 9506eb40ecc7361d48e53b8a5e91e0faaf5521e5fbb2cc81ceefd4b897f81a42
+
 Package: snodec-net-in6-stream-tls
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-tls
@@ -3399,6 +4201,23 @@ Description:  This package contains the module 'net-in6-stream-tls' of SNode.C
 Filename: snodec-net-in6-stream-tls_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 111407
 SHA256sum: 8881fd30893fa68899c4f09b62bd0de558efdc50d0510ec0f5973be200ed45cc
+
+Package: snodec-net-in6-stream-tls
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 409600
+Description:  This package contains the module 'net-in6-stream-tls' of SNode.C
+Filename: snodec-net-in6-stream-tls_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 111404
+SHA256sum: 915e24e3a0738e2a3c86467c3faff99aadbf8bffc8a3fabfc38e45714aa90b23
 
 Package: snodec-net-in6-stream
 Version: 2.1.2-r2
@@ -3468,6 +4287,23 @@ Filename: snodec-net-in6-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 49611
 SHA256sum: c06a9f6c01f1e052ea3efb9e16841761a66958e8b6603c8ff604a59b18ece052
 
+Package: snodec-net-in6-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-in6-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 143360
+Description:  This package contains the module 'net-in6-stream' of SNode.C
+Filename: snodec-net-in6-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 49611
+SHA256sum: e761f95139336db8fa614515fe7569d65d100732f5f86f1078b9b72028740acc
+
 Package: snodec-net-in6
 Version: 2.1.2-r2
 Depends: libc, snodec-net
@@ -3535,6 +4371,23 @@ Description:  This package contains the module 'net-in6' of SNode.C
 Filename: snodec-net-in6_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 59995
 SHA256sum: 603b887dd6fd1db8c12d8ac8c378dda4e48b85b463be115f1c5ec5736597819a
+
+Package: snodec-net-in6
+Version: 4.1.1-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 174080
+Description:  This package contains the module 'net-in6' of SNode.C
+Filename: snodec-net-in6_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 59995
+SHA256sum: d7db60856d799089abcae39b40696ea311c1a1035d34b487ca1231244a3cefe7
 
 Package: snodec-net-in
 Version: 2.1.2-r2
@@ -3604,6 +4457,23 @@ Filename: snodec-net-in_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 59574
 SHA256sum: d2b16ca93c5a420aca085913253de6d3d7eedefa3e5d357a78c0c335109fc47a
 
+Package: snodec-net-in
+Version: 4.1.1-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 174080
+Description:  This package contains the module 'net-in' of SNode.C
+Filename: snodec-net-in_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 59558
+SHA256sum: f337b8d8ac72cfb3570bccfa35fb8144f1a96d6061bd708d4d829f549d249f40
+
 Package: snodec-net-l2-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-phy
@@ -3671,6 +4541,23 @@ Description:  This package contains the module 'net-l2-phy-stream' of SNode.C
 Filename: snodec-net-l2-phy-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4469
 SHA256sum: 6bbd0a7def1616e834ca5fd50f9467f24e4d0bc16c75cb9134d4fa8c2b981230
+
+Package: snodec-net-l2-phy-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-l2-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-l2-phy-stream' of SNode.C
+Filename: snodec-net-l2-phy-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4474
+SHA256sum: d45cd940f8d13fd6156c7ac6ac21e0e75cf4ba74b2d2d6d201abd69844b0d22d
 
 Package: snodec-net-l2-phy
 Version: 2.1.2-r2
@@ -3740,6 +4627,23 @@ Filename: snodec-net-l2-phy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 5088
 SHA256sum: 1fa62108020a4b27e03625d70e325a0aa6e57ecfac56d3e2d9d05e853fb7ca54
 
+Package: snodec-net-l2-phy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-l2, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-l2-phy' of SNode.C
+Filename: snodec-net-l2-phy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 5092
+SHA256sum: 2a2aabdcdc25720a4b7c754035a6c28b4460567f3452dd80ef6295908c9a4453
+
 Package: snodec-net-l2-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-legacy
@@ -3807,6 +4711,23 @@ Description:  This package contains the module 'net-l2-stream-legacy' of SNode.C
 Filename: snodec-net-l2-stream-legacy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 75505
 SHA256sum: 5f59e356249c8c568766faa3b99c5ab53dfb480db29ef2952e0e2e573dde81e4
+
+Package: snodec-net-l2-stream-legacy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 276480
+Description:  This package contains the module 'net-l2-stream-legacy' of SNode.C
+Filename: snodec-net-l2-stream-legacy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 75505
+SHA256sum: 5bb70c7b5dde26f7d5ca16290ffba0ddb039d5e897670674f6d19e42b0d39702
 
 Package: snodec-net-l2-stream-tls
 Version: 2.1.2-r2
@@ -3876,6 +4797,23 @@ Filename: snodec-net-l2-stream-tls_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 110983
 SHA256sum: bb9d3a5fc2b878a9d15631fded4632223a099071df6ce940487ac48f53a5a9dc
 
+Package: snodec-net-l2-stream-tls
+Version: 4.1.1-r1
+Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 409600
+Description:  This package contains the module 'net-l2-stream-tls' of SNode.C
+Filename: snodec-net-l2-stream-tls_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 110939
+SHA256sum: eb1fbe92221543c52af2e3e5c461d92c57eecdd6fa71a223a95934c20cd3b4a3
+
 Package: snodec-net-l2-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-phy-stream
@@ -3943,6 +4881,23 @@ Description:  This package contains the module 'net-l2-stream' of SNode.C
 Filename: snodec-net-l2-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 23600
 SHA256sum: 5073822769564b6a2a59156aed610b2326ccf141adf83d67177cbb0d18c6047f
+
+Package: snodec-net-l2-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-l2-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 81920
+Description:  This package contains the module 'net-l2-stream' of SNode.C
+Filename: snodec-net-l2-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 23601
+SHA256sum: 9525b1789288cca16ba8ab10abbd420a2727091f40662e9c76bf6030ecbb7c3d
 
 Package: snodec-net-l2
 Version: 2.1.2-r2
@@ -4012,6 +4967,23 @@ Filename: snodec-net-l2_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 83659
 SHA256sum: fcbc069339aacfb06719c47953e5093d2c321fde18cdc89e279ec8f39bd74683
 
+Package: snodec-net-l2
+Version: 4.1.1-r1
+Depends: libc, snodec-net, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 256000
+Description:  This package contains the module 'net-l2' of SNode.C
+Filename: snodec-net-l2_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 83647
+SHA256sum: fbaa95b7a4f3ed98ddad9d9e862a7bdbf9b03c53e7d29409f0065dcde80dfb57
+
 Package: snodec-net-rc-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-phy
@@ -4079,6 +5051,23 @@ Description:  This package contains the module 'net-rc-phy-stream' of SNode.C
 Filename: snodec-net-rc-phy-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 4410
 SHA256sum: 5beb531f037580ccef1c10616fbb7f14edb2d769b8ba2f7977e8819a7c943256
+
+Package: snodec-net-rc-phy-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-rc-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-rc-phy-stream' of SNode.C
+Filename: snodec-net-rc-phy-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 4406
+SHA256sum: d36943ec77a0ede831e51fbd2741939c2218e860469a98a032887c00f3985413
 
 Package: snodec-net-rc-phy
 Version: 2.1.2-r2
@@ -4148,6 +5137,23 @@ Filename: snodec-net-rc-phy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 5102
 SHA256sum: 983bb4e82713f4c904dda6842f7408d3cbd171d859dce36fedea7adb26b4025b
 
+Package: snodec-net-rc-phy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-rc, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-rc-phy' of SNode.C
+Filename: snodec-net-rc-phy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 5099
+SHA256sum: 24128512645940b72cf574b34ab9cd93546384c0617d908603183336857daaef
+
 Package: snodec-net-rc-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-legacy
@@ -4215,6 +5221,23 @@ Description:  This package contains the module 'net-rc-stream-legacy' of SNode.C
 Filename: snodec-net-rc-stream-legacy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 75519
 SHA256sum: 645dba812333fd94a0228949411ff58b90acab1a7b57af86398ae07cbd8844b1
+
+Package: snodec-net-rc-stream-legacy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 276480
+Description:  This package contains the module 'net-rc-stream-legacy' of SNode.C
+Filename: snodec-net-rc-stream-legacy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 75512
+SHA256sum: 90af5547ab428654f8d271af1feabfe2da8ac20d39161ae85bb76f51bc3d1336
 
 Package: snodec-net-rc-stream-tls
 Version: 2.1.2-r2
@@ -4284,6 +5307,23 @@ Filename: snodec-net-rc-stream-tls_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 110916
 SHA256sum: 19b3fdcba7abe525b4fc59c88c1c8c199759145e662c58a95446abe6636f5a64
 
+Package: snodec-net-rc-stream-tls
+Version: 4.1.1-r1
+Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 409600
+Description:  This package contains the module 'net-rc-stream-tls' of SNode.C
+Filename: snodec-net-rc-stream-tls_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 110906
+SHA256sum: 4e92e991e3e2bfd03e41fd9d19d875a4e1c4a060967d8dc267d005beec2b2a7d
+
 Package: snodec-net-rc-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-phy-stream
@@ -4351,6 +5391,23 @@ Description:  This package contains the module 'net-rc-stream' of SNode.C
 Filename: snodec-net-rc-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 23589
 SHA256sum: 0c758870b64f0072118c8d2e770617dc0d9ffb3c5e7309d4fed3deba04b35d7c
+
+Package: snodec-net-rc-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-rc-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 81920
+Description:  This package contains the module 'net-rc-stream' of SNode.C
+Filename: snodec-net-rc-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 23587
+SHA256sum: 102d548cb082d24f7abf968f513184cab44cee812eb382773c1b66425af753cf
 
 Package: snodec-net-rc
 Version: 2.1.2-r2
@@ -4420,6 +5477,23 @@ Filename: snodec-net-rc_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 83797
 SHA256sum: 030d46d4e208b386eeaf4d4d3129293319116b89f041c1ecaa05ea623c6dc2bc
 
+Package: snodec-net-rc
+Version: 4.1.1-r1
+Depends: libc, snodec-net, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 256000
+Description:  This package contains the module 'net-rc' of SNode.C
+Filename: snodec-net-rc_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 83809
+SHA256sum: 231b8f36ac6dfeaeb98baf5371277168c04da6d1b1991cdc5de75bb25fc35a9f
+
 Package: snodec-net-stdio-phy-stream
 Version: 4.0.0-r1
 Depends: libc, snodec-net-stdio
@@ -4453,6 +5527,23 @@ Description:  This package contains the module 'net-stdio-phy-stream' of SNode.C
 Filename: snodec-net-stdio-phy-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 6204
 SHA256sum: c15f4a595981b29dde62f6481225bdf3ab97581e65ccd3bfc04020b28919b47c
+
+Package: snodec-net-stdio-phy-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-stdio
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-stdio-phy-stream' of SNode.C
+Filename: snodec-net-stdio-phy-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 6212
+SHA256sum: 04d8b30a99fac7155b6a0ed42b61c3cff9fa1c05b4da10d4c68c0b969c034ef0
 
 Package: snodec-net-stdio-stream
 Version: 4.0.0-r1
@@ -4488,6 +5579,23 @@ Filename: snodec-net-stdio-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 46734
 SHA256sum: ebef826e1ffeb4db3b54a6b5a3afb8b66242778ebfd56fc0885fabe162155afd
 
+Package: snodec-net-stdio-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-stdio-phy-stream, snodec-core-socket-stream-stdio
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 184320
+Description:  This package contains the module 'net-stdio-stream' of SNode.C
+Filename: snodec-net-stdio-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 46729
+SHA256sum: fe4697ab2d2e462d7b54bfb8f05d504d5e628715cd796c316c166ecae841c6dc
+
 Package: snodec-net-stdio
 Version: 4.0.0-r1
 Depends: libc, snodec-net
@@ -4521,6 +5629,23 @@ Description:  This package contains the module 'net-stdio' of SNode.C
 Filename: snodec-net-stdio_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 57595
 SHA256sum: 5f590e1a07ea42fff9ce56395a3521d950aa5739f5e19113f12f742f22a4237b
+
+Package: snodec-net-stdio
+Version: 4.1.1-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 163840
+Description:  This package contains the module 'net-stdio' of SNode.C
+Filename: snodec-net-stdio_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 57620
+SHA256sum: c75a114637686c7abda195ca94bd77b1f786d4bee1a3d8c6efec78f40d128e01
 
 Package: snodec-net-un-dgram
 Version: 2.1.2-r2
@@ -4590,6 +5715,23 @@ Filename: snodec-net-un-dgram_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 12521
 SHA256sum: da8245c659ab103f130f69d864fd3edf3a3462889e44b104bc7a4d4c1f3187b2
 
+Package: snodec-net-un-dgram
+Version: 4.1.1-r1
+Depends: libc, snodec-net-un-phy, snodec-net-un
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 40960
+Description:  This package contains the module 'net-un-dgram' of SNode.C
+Filename: snodec-net-un-dgram_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 12520
+SHA256sum: 6796b5892858cbc843f8cf7adc9b3af68826fce960e11a7b6c6b6291fc46fda0
+
 Package: snodec-net-un-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-phy
@@ -4657,6 +5799,23 @@ Description:  This package contains the module 'net-un-phy-stream' of SNode.C
 Filename: snodec-net-un-phy-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 15426
 SHA256sum: 92eb5f0abe5ada3546dc67bebac6f95ab74f72f5a77319e9ed8f77fbd5564d74
+
+Package: snodec-net-un-phy-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-un-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 51200
+Description:  This package contains the module 'net-un-phy-stream' of SNode.C
+Filename: snodec-net-un-phy-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 15433
+SHA256sum: 264f3c90d24f52509e03f265b85fcba0dab85ca0c436f20567b01afcd976d3e0
 
 Package: snodec-net-un-phy
 Version: 2.1.2-r2
@@ -4726,6 +5885,23 @@ Filename: snodec-net-un-phy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 5139
 SHA256sum: 7e2660051a9349ae8ba05ee0f4a95cf902dd705a551e58695fd876f7d09b06f9
 
+Package: snodec-net-un-phy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-un
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 20480
+Description:  This package contains the module 'net-un-phy' of SNode.C
+Filename: snodec-net-un-phy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 5146
+SHA256sum: ed15af153225b1ea7340fe3dd1bd5f105506e473f82d2339172498a4badfd414
+
 Package: snodec-net-un-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-legacy
@@ -4793,6 +5969,23 @@ Description:  This package contains the module 'net-un-stream-legacy' of SNode.C
 Filename: snodec-net-un-stream-legacy_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 75335
 SHA256sum: 0819556bbfd82b94cae1e4111101b7e7246c511b9a09264e51a553dfc511e79c
+
+Package: snodec-net-un-stream-legacy
+Version: 4.1.1-r1
+Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 276480
+Description:  This package contains the module 'net-un-stream-legacy' of SNode.C
+Filename: snodec-net-un-stream-legacy_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 75345
+SHA256sum: 20f388f7a477710f157ec255112b75b029add1b73b23817a18b24b12a159f64c
 
 Package: snodec-net-un-stream-tls
 Version: 2.1.2-r2
@@ -4862,6 +6055,23 @@ Filename: snodec-net-un-stream-tls_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 110933
 SHA256sum: 96ff5d1c832f72232c5709aa4a36488ad7c56976e6c6a7c9af313dbcbba4dcd3
 
+Package: snodec-net-un-stream-tls
+Version: 4.1.1-r1
+Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 409600
+Description:  This package contains the module 'net-un-stream-tls' of SNode.C
+Filename: snodec-net-un-stream-tls_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 110942
+SHA256sum: 8c708cf413a9f0af8cc6d1878458e885996a83856f304f09869d8bf7d811141a
+
 Package: snodec-net-un-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-phy-stream
@@ -4929,6 +6139,23 @@ Description:  This package contains the module 'net-un-stream' of SNode.C
 Filename: snodec-net-un-stream_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 23549
 SHA256sum: 3b9ef5b217394fdf5f86d7116739d23f6730bb006af9a15135097508565cbef8
+
+Package: snodec-net-un-stream
+Version: 4.1.1-r1
+Depends: libc, snodec-net-un-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 81920
+Description:  This package contains the module 'net-un-stream' of SNode.C
+Filename: snodec-net-un-stream_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 23556
+SHA256sum: a557603c771ab76cd2c114bec4ea077f95e7d6e9c5966c3e62994e1353ba67d6
 
 Package: snodec-net-un
 Version: 2.1.2-r2
@@ -4998,6 +6225,23 @@ Filename: snodec-net-un_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 43269
 SHA256sum: 8f024134c28d4d5dfafea1570bd5b382ff73afe57661481a0a02ede05d57a7af
 
+Package: snodec-net-un
+Version: 4.1.1-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 122880
+Description:  This package contains the module 'net-un' of SNode.C
+Filename: snodec-net-un_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 43280
+SHA256sum: 5382379486b23116157e71150d8ae45fb3520af67a1698d570cfc8b33580afbe
+
 Package: snodec-net
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket
@@ -5065,6 +6309,23 @@ Description:  This package contains the module 'net' of SNode.C
 Filename: snodec-net_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 117461
 SHA256sum: 7768f8b586b03ca615b3594c55710b99461fe9a2171511eb410df3fea60187fa
+
+Package: snodec-net
+Version: 4.1.1-r1
+Depends: libc, snodec-core-socket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 337920
+Description:  This package contains the module 'net' of SNode.C
+Filename: snodec-net_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 117478
+SHA256sum: fe43330ba45f94545520f53bea29d8c409d0a767e734f821b1e7d2623083daa4
 
 Package: snodec-utils
 Version: 2.1.2-r2
@@ -5134,6 +6395,23 @@ Filename: snodec-utils_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 216387
 SHA256sum: 913176bc1072324633c0ede5fb503654d020ad595398187164c36c350d03947e
 
+Package: snodec-utils
+Version: 4.1.1-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 532480
+Description:  This package contains the module 'utils' of SNode.C
+Filename: snodec-utils_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 216411
+SHA256sum: e269ae131043c30e2d0b00090e63ec8222ff2108b89c59f7844b9591b17a1a64
+
 Package: snodec-websocket-client
 Version: 2.1.2-r2
 Depends: libc, snodec-websocket, snodec-http-client
@@ -5201,6 +6479,23 @@ Description:  This package contains the module 'websocket-client' of SNode.C
 Filename: snodec-websocket-client_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 38954
 SHA256sum: c2200f7f21b95d18db1778b0462b83993be526d0231e831fcdbd0ba17df13a92
+
+Package: snodec-websocket-client
+Version: 4.1.1-r1
+Depends: libc, snodec-websocket, snodec-http-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 122880
+Description:  This package contains the module 'websocket-client' of SNode.C
+Filename: snodec-websocket-client_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 38953
+SHA256sum: 0ef2c668dfaf05ba101f75c9ad8669903abb93b5d844e562ddc59a84b3bc53bd
 
 Package: snodec-websocket-server
 Version: 2.1.2-r2
@@ -5270,6 +6565,23 @@ Filename: snodec-websocket-server_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 43114
 SHA256sum: 439023a10d02ee47907213a4e3b8dd2ab8330be93ffd46c1d7c77b7a6fd97c88
 
+Package: snodec-websocket-server
+Version: 4.1.1-r1
+Depends: libc, snodec-websocket, snodec-http-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 133120
+Description:  This package contains the module 'websocket-server' of SNode.C
+Filename: snodec-websocket-server_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 43211
+SHA256sum: 7a723727ac126b7a8bf90cffbd5a94c0fc202b2eb76701f5b2df2a342f19dcb7
+
 Package: snodec-websocket
 Version: 2.1.2-r2
 Depends: libc, snodec-utils
@@ -5337,6 +6649,23 @@ Description:  This package contains the module 'websocket' of SNode.C
 Filename: snodec-websocket_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 10978
 SHA256sum: 870f2b1a998d993fbc46faf49e1544687e568f2180896ff44693079513bb225c
+
+Package: snodec-websocket
+Version: 4.1.1-r1
+Depends: libc, snodec-utils
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 30720
+Description:  This package contains the module 'websocket' of SNode.C
+Filename: snodec-websocket_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 10976
+SHA256sum: 9569269b32510479ff5f3987fe7a4f8b678457416cd97c3cbe1a3ce8d1698081
 
 Package: snodec
 Version: 2.1.2-r2
@@ -5409,4 +6738,22 @@ Description:  This meta-package selects all SNode.C runtime modules, demonstrati
 Filename: snodec_4.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
 Size: 1082
 SHA256sum: 9b6758c639d9f794d8195007ac10ecc9886f7c575cbe681789a50bff4ab3e432
+
+Package: snodec
+Version: 4.1.1-r1
+Depends: libc, snodec-apps, snodec-control, snodec-core-mux-epoll, snodec-core-mux-poll, snodec-core-mux-select, snodec-net-in-stream-legacy, snodec-net-in-stream-tls, snodec-net-in6-stream-legacy, snodec-net-in6-stream-tls, snodec-net-l2-stream-legacy, snodec-net-l2-stream-tls, snodec-net-rc-stream-legacy, snodec-net-rc-stream-tls, snodec-net-un-stream-legacy, snodec-net-un-stream-tls, snodec-net-un-dgram, snodec-http-server-express, snodec-http-server-express-legacy-in, snodec-http-server-express-legacy-in6, snodec-http-server-express-legacy-rc, snodec-http-server-express-legacy-un, snodec-http-server-express-tls-in, snodec-http-server-express-tls-in6, snodec-http-server-express-tls-rc, snodec-http-server-express-tls-un, snodec-http-client, snodec-websocket-server, snodec-websocket-client, snodec-mqtt-server-websocket, snodec-mqtt-client-websocket, snodec-db-mariadb
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 10240
+Description:  This meta-package selects all SNode.C runtime modules, demonstration
+ applications and the control tool.
+Filename: snodec_4.1.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 1084
+SHA256sum: 8a1fffadb40bc01c12c90b9e417ce7809232a5089f475cf938c2269fbddc3425
 
