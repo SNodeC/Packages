@@ -1,12 +1,17 @@
+import hashlib
+import io
 import json
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
-from contextlib import chdir
+from contextlib import chdir, redirect_stdout
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Event, Thread
 from unittest.mock import Mock, patch
+from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -33,6 +38,50 @@ class BuildTests(unittest.TestCase):
         self.enterContext(chdir(temporary))
         self.enterContext(patch.dict(os.environ, GITHUB_REPOSITORY="fixture/packages",
                                     REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64", BUILD_TARGET="debian-trixie-amd64"))
+        return None
+
+    def test_sdk_fetch_restarts_after_a_stalled_body(self):
+        requests = []
+        release = Event()
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_GET(self):
+                requests.append(self.path)
+                self.send_response(200)
+                self.send_header("Content-Length", "8")
+                self.end_headers()
+                if len(requests) == 1:
+                    self.wfile.write(b"old")
+                    release.wait(5)
+                else:
+                    self.wfile.write(b"complete")
+                return None
+
+            def log_message(self, *args):
+                return None
+
+        def open_locally(url, timeout):
+            self.assertEqual(timeout, 120)
+            return urlopen(url, timeout=0.25)
+
+        with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
+            thread = Thread(target=server.serve_forever)
+            thread.start()
+            try:
+                url = f"http://127.0.0.1:{server.server_port}/sdk?signature=private"
+                with patch("common.urlopen", side_effect=open_locally), patch("common.time.sleep") as sleep, redirect_stdout(io.StringIO()) as log:
+                    sdk = {"url": url, "sha256": hashlib.sha256(b"complete").hexdigest()}
+                    with patch("build.run") as unpack:
+                        build.unpack_sdk({"sdk": sdk}, Path("sdk"))
+            finally:
+                release.set()
+                server.shutdown()
+                thread.join()
+        self.assertEqual(requests, ["/sdk?signature=private"] * 2)
+        sleep.assert_called_once_with(1)
+        unpack.assert_called_once()
+        for line, size in zip(log.getvalue().splitlines(), (3, 8), strict=True):
+            self.assertRegex(line, rf"^SDK attempt 127\.0\.0\.1/sdk [0-9]+\.[0-9]{{2}}s {size} bytes$")
         return None
 
     def test_selectors_match_distribution_release_and_optional_architecture(self):

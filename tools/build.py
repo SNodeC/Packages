@@ -11,7 +11,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 from common import (COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, digest, fetch, matches, positive, read_json,
-                    release, require, resolved_packages, run, write_json)
+                    release, require, resolved_packages, retry, run, write_json)
 from metadata import metadata
 
 WORK = Path("work")
@@ -102,7 +102,7 @@ def base_setup(target):
 def unpack_sdk(target, directory):
     sdk = target["sdk"]
     archive = directory.with_suffix(".tar.zst")
-    fetch(sdk["url"], archive)
+    retry(lambda: fetch(sdk["url"], archive, sdk=True), lambda code: code in (408, 429) or 500 <= code < 600)
     require(digest(archive) == sdk["sha256"], "SDK SHA256 mismatch")
     directory.mkdir()
     run("tar", "--zstd", "-xf", str(archive), "-C", str(directory), "--strip-components=1")
