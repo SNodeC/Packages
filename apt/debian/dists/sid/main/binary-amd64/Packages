@@ -765,6 +765,20 @@ Size: 10547910
 SHA256: 452740bf63c10bb9733e62ff3b40e22d584ce0e97897105ca3d036462f3da2c9
 
 Architecture: amd64
+Depends: snodec-db-mariadb (= 4.2.1-1~sid), snodec-websocket-client (= 4.2.1-1~sid), snodec-websocket-server (= 4.2.1-1~sid), snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-net-un-stream-legacy (= 4.2.1-1~sid), snodec-net-rc-stream-legacy (= 4.2.1-1~sid), snodec-net-l2-stream-legacy (= 4.2.1-1~sid), snodec-net-in6-stream-legacy (= 4.2.1-1~sid), snodec-net-in-stream-legacy (= 4.2.1-1~sid), snodec-net-un-stream-tls (= 4.2.1-1~sid), snodec-net-rc-stream-tls (= 4.2.1-1~sid), snodec-net-l2-stream-tls (= 4.2.1-1~sid), snodec-net-in6-stream-tls (= 4.2.1-1~sid), snodec-net-in-stream-tls (= 4.2.1-1~sid), snodec-http-client (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), snodec-mcp-client-http (= 4.2.1-1~sid), snodec-mcp-server-http (= 4.2.1-1~sid), snodec-net-stdio-stream (= 4.2.1-1~sid), snodec-jsonrpc-client-websocket (= 4.2.1-1~sid), snodec-jsonrpc-server-websocket (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+ We install Applications
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-apps
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 25950
+Filename: pool/main/snodec/debian-sid-amd64/snodec-apps_4.2.1-1~sid_amd64.deb
+Size: 10547740
+SHA256: 3d5dcd5c374c776fcf149d1a42ee14c860cd201d0ba67889eb3561a950427798
+
+Architecture: amd64
 Depends: adduser
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -804,6 +818,19 @@ Size: 794
 SHA256: d0ac24a4a259d59293615815754fe3c51068cbb79df8d69807ee7e6cd4d32e0c
 
 Architecture: amd64
+Depends: adduser
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-common
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 12
+Filename: pool/main/snodec/debian-sid-amd64/snodec-common_4.2.1-1~sid_amd64.deb
+Size: 796
+SHA256: e01ecd2c7dc8a057cf7a193eafc8760ddda30d852e634255c62f78720c026fb4
+
+Architecture: amd64
 Depends: snodec-common (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -841,6 +868,19 @@ Installed-Size: 708
 Filename: pool/main/snodec/debian-sid-amd64/snodec-control_4.2.0-1~sid_amd64.deb
 Size: 320382
 SHA256: 7cfebf8d64228f24d5213c1ae58e5739f5d8b680e47db334b67888a960702b1e
+
+Architecture: amd64
+Depends: snodec-common (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-control
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 708
+Filename: pool/main/snodec/debian-sid-amd64/snodec-control_4.2.1-1~sid_amd64.deb
+Size: 320382
+SHA256: 32b98b6b8a28f19517b6e6f833808feb83cab9158e8ee5d543bcd5f91d37e49b
 
 Architecture: amd64
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -885,6 +925,19 @@ Architecture: amd64
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-epoll
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 226
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-mux-epoll_4.2.1-1~sid_amd64.deb
+Size: 26476
+SHA256: b53db8fdd12c8ac39f540ea489038b2eb2fe29063e8439446951ee15316c28eb
+
+Architecture: amd64
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-core-mux-poll
 Priority: optional
 Section: devel
@@ -919,6 +972,19 @@ Installed-Size: 117
 Filename: pool/main/snodec/debian-sid-amd64/snodec-core-mux-poll_4.2.0-1~sid_amd64.deb
 Size: 14462
 SHA256: a6b435f7064837eb1d13502f0e7708d1a2394d4fa0ca622ba0666969da442de4
+
+Architecture: amd64
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-poll
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 117
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-mux-poll_4.2.1-1~sid_amd64.deb
+Size: 14466
+SHA256: 81846b54582a1a0b23b4cd66fb0d70b384287200a20e351069cc43b3fe98ef24
 
 Architecture: amd64
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -960,6 +1026,19 @@ Size: 9796
 SHA256: e16dc45af8654f4d726b441a20d7b54eb359ef3b603aadc50955e0902951d4b7
 
 Architecture: amd64
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-select
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 105
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-mux-select_4.2.1-1~sid_amd64.deb
+Size: 9802
+SHA256: b1844cc48a1ec0110ea583aaeaa65d12672c5bed5d273e714dc49edeea8ef116
+
+Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -997,6 +1076,19 @@ Installed-Size: 145
 Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket-stream-legacy_4.2.0-1~sid_amd64.deb
 Size: 10416
 SHA256: 4492f9608e348bf23424e987c61132bf91fdbc8c2bb39a678aecf6e74b964035
+
+Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-legacy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 145
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket-stream-legacy_4.2.1-1~sid_amd64.deb
+Size: 10410
+SHA256: 6e3ebe61720a4e7c731563d3b944fe3700bbdef520b4a2de5d9a6d08a13f2074
 
 Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), libstdc++6 (>= 13.1)
@@ -1038,6 +1130,19 @@ Size: 128648
 SHA256: 106b9b52d303f9613dfc44ca0fc8af2e34e7bb786d7fca7c406972dae3f51c41
 
 Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-stdio
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 980
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket-stream-stdio_4.2.1-1~sid_amd64.deb
+Size: 128646
+SHA256: bdd46d487bff8a16a186f6583e8e8a2b5fe622ec333b62a639cf6d6549b23f3f
+
+Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1075,6 +1180,19 @@ Installed-Size: 637
 Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket-stream-tls_4.2.0-1~sid_amd64.deb
 Size: 70574
 SHA256: 110c9af2c32534a0a457222a39d836c36a3f137021fbf7ca2273c325c5ca8234
+
+Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-tls
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 637
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket-stream-tls_4.2.1-1~sid_amd64.deb
+Size: 70576
+SHA256: 071ea6d34e5ed0b0714ba8e2216ba8090cc3eec24cc4d046e4f9b624b2f83c8b
 
 Architecture: amd64
 Depends: snodec-core-socket (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1116,6 +1234,19 @@ Size: 170860
 SHA256: 3377bcfa7777e026188f764571b2bbed2b75a237b77276ed58874edacc4c4519
 
 Architecture: amd64
+Depends: snodec-core-socket (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1365
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket-stream_4.2.1-1~sid_amd64.deb
+Size: 170862
+SHA256: 388640b75b021a1900d86d2d11e288a16cad76771cc9e5968c30e9c50cbc5bcb
+
+Architecture: amd64
 Depends: snodec-core (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1153,6 +1284,19 @@ Installed-Size: 125
 Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket_4.2.0-1~sid_amd64.deb
 Size: 14542
 SHA256: d059d7aace045ab258de1e10d2489a5602a70ef0c6e5ac4eeb3ef238320e4834
+
+Architecture: amd64
+Depends: snodec-core (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 125
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core-socket_4.2.1-1~sid_amd64.deb
+Size: 14544
+SHA256: 2d06637c81a9269e0fe2c8da9b28a9190066d0a54fa1b88b85e10e80324487d6
 
 Architecture: amd64
 Depends: snodec-utils (= 4.0.0-1~sid), snodec-core-mux-epoll (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1194,6 +1338,19 @@ Size: 206204
 SHA256: 4b6f9b56e1b7c8618ade05cc460ee0d9d1afb28cf9ed18947eb4f1786dca50ab
 
 Architecture: amd64
+Depends: snodec-utils (= 4.2.1-1~sid), snodec-core-mux-epoll (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1551
+Filename: pool/main/snodec/debian-sid-amd64/snodec-core_4.2.1-1~sid_amd64.deb
+Size: 206198
+SHA256: b4499a6065c979f93c5d7aed4b74f9068545e9174298d76bbc9a4c17c4ee5d3e
+
+Architecture: amd64
 Depends: snodec-core (= 4.0.0-1~sid), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1231,6 +1388,19 @@ Installed-Size: 527
 Filename: pool/main/snodec/debian-sid-amd64/snodec-db-mariadb_4.2.0-1~sid_amd64.deb
 Size: 53838
 SHA256: 85826c6354ccc706a83f6dbc7f45f9ec9aae89ad897276288781c41de22c7c81
+
+Architecture: amd64
+Depends: snodec-core (= 4.2.1-1~sid), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-db-mariadb
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 527
+Filename: pool/main/snodec/debian-sid-amd64/snodec-db-mariadb_4.2.1-1~sid_amd64.deb
+Size: 53838
+SHA256: 118f35c5b64f321e8754f16805755faad04b1e2a535e7c1fd1fabeacd24db116
 
 Architecture: amd64
 Depends: snodec-http (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1272,6 +1442,19 @@ Size: 267018
 SHA256: 7a8632153dee95db0dcc76f7cb24f7e4042d36fd12f1b8508d32155d3cd94c35
 
 Architecture: amd64
+Depends: snodec-http (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-client
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2032
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-client_4.2.1-1~sid_amd64.deb
+Size: 267020
+SHA256: 6030bae05656ac8325a03ebe301fb4b8a64415a9c7919ce3eed9a3756890bd9c
+
+Architecture: amd64
 Depends: snodec-net-in6-stream-legacy (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1309,6 +1492,19 @@ Installed-Size: 1073
 Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-legacy-in6_4.2.0-1~sid_amd64.deb
 Size: 132152
 SHA256: 6ffbe5fe126d8cd0d6a0a2e438bdd5d9f542f68e69126d626c7138f62d851d54
+
+Architecture: amd64
+Depends: snodec-net-in6-stream-legacy (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in6
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-legacy-in6_4.2.1-1~sid_amd64.deb
+Size: 132146
+SHA256: ef5e6cdaa65db33879a19480eae39053ccf68a74556ea4e3fe25e9588cffa038
 
 Architecture: amd64
 Depends: snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1350,6 +1546,19 @@ Size: 132146
 SHA256: e704a5a23b15464e83a40d354702ef431b21b5fe054dd489056e933aeaf025b8
 
 Architecture: amd64
+Depends: snodec-net-in-stream-legacy (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-legacy-in_4.2.1-1~sid_amd64.deb
+Size: 132146
+SHA256: f5dc7adb77e74ac20c5e168c761a0620f093c2c158f019b4580869face92a16e
+
+Architecture: amd64
 Depends: snodec-net-rc-stream-legacy (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1387,6 +1596,19 @@ Installed-Size: 1073
 Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-legacy-rc_4.2.0-1~sid_amd64.deb
 Size: 132066
 SHA256: 7eb7a0da7d364565bc67e7ca790097867343764727f80a4b0f1a7cf0322c1050
+
+Architecture: amd64
+Depends: snodec-net-rc-stream-legacy (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-rc
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-legacy-rc_4.2.1-1~sid_amd64.deb
+Size: 132062
+SHA256: cfc26a54565ff617c6c85586726aaa041f88f8cb5ace1047f5c289f52a52d3e2
 
 Architecture: amd64
 Depends: snodec-net-un-stream-legacy (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1428,6 +1650,19 @@ Size: 132032
 SHA256: bb152e5f875a75b69e0f12b4284e205225adb686c9ad736e9fb206f0344d4641
 
 Architecture: amd64
+Depends: snodec-net-un-stream-legacy (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-un
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-legacy-un_4.2.1-1~sid_amd64.deb
+Size: 132028
+SHA256: fd95c43acaf8efd2f2cc165b57cc5a2d36cb7f7fc3fb8000116264dbe599dc6d
+
+Architecture: amd64
 Depends: snodec-net-in6-stream-tls (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1465,6 +1700,19 @@ Installed-Size: 1073
 Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-tls-in6_4.2.0-1~sid_amd64.deb
 Size: 132118
 SHA256: 6280ce59e6ad2696c4d8d88396dc2ed6003d4cc13503c5fcc0dcac760d7349bb
+
+Architecture: amd64
+Depends: snodec-net-in6-stream-tls (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in6
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-tls-in6_4.2.1-1~sid_amd64.deb
+Size: 132114
+SHA256: 6534bbf8e0c659b8047f8af7dd517d60a714ff9adcbea72c89575ecac7c787c5
 
 Architecture: amd64
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1506,6 +1754,19 @@ Size: 132082
 SHA256: 43f027ee55ea0af19d625b700a3df367b3a5083c4a21a7db30bdf3acc09e885d
 
 Architecture: amd64
+Depends: snodec-net-in-stream-tls (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-tls-in_4.2.1-1~sid_amd64.deb
+Size: 132080
+SHA256: bd82c5216c74f74a458f7850215cecabca05c7a0f54473617c2e4934b46142b6
+
+Architecture: amd64
 Depends: snodec-net-rc-stream-tls (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1543,6 +1804,19 @@ Installed-Size: 1073
 Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-tls-rc_4.2.0-1~sid_amd64.deb
 Size: 131976
 SHA256: 9e987c8c34997d2d903724421afc20bf6febe8a2309a76aa6206b8c8dcaf3834
+
+Architecture: amd64
+Depends: snodec-net-rc-stream-tls (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-rc
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-tls-rc_4.2.1-1~sid_amd64.deb
+Size: 131976
+SHA256: e107154d953046037026e86703a5f918b4ed8a0c0231784a6435197dc74b4596
 
 Architecture: amd64
 Depends: snodec-net-un-stream-tls (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1584,6 +1858,19 @@ Size: 131990
 SHA256: 4ddd8345470739ea374748dc91da52d59439614308983ee902342d6d16025f89
 
 Architecture: amd64
+Depends: snodec-net-un-stream-tls (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-un
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1073
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express-tls-un_4.2.1-1~sid_amd64.deb
+Size: 131990
+SHA256: dfc7ca430e85cd2d00b032e333858fa2b9b0107bdd6554c2f6804f7a56516d33
+
+Architecture: amd64
 Depends: snodec-http-server (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1621,6 +1908,19 @@ Installed-Size: 2818
 Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express_4.2.0-1~sid_amd64.deb
 Size: 359662
 SHA256: 030698d9d9d8a0a793017e1d618a39f8114186d5b260e270a89b956f68057977
+
+Architecture: amd64
+Depends: snodec-http-server (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2818
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server-express_4.2.1-1~sid_amd64.deb
+Size: 359660
+SHA256: 16d103849894941aa87aa342e236073272957978cf00346c704fd9f81f457bf8
 
 Architecture: amd64
 Depends: snodec-http (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1662,6 +1962,19 @@ Size: 224034
 SHA256: 1990b486137c6700596aa7ba548be2252ee58f498595e4e6f911f2fbbd327e4c
 
 Architecture: amd64
+Depends: snodec-http (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1683
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http-server_4.2.1-1~sid_amd64.deb
+Size: 224028
+SHA256: 86666a501739d794869ca2501cc8835a8ef1ecd80875c7b9406254692932648c
+
+Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1699,6 +2012,19 @@ Installed-Size: 1670
 Filename: pool/main/snodec/debian-sid-amd64/snodec-http_4.2.0-1~sid_amd64.deb
 Size: 230416
 SHA256: b9b34a7c0fac6092c9a861149b8b797827c38d85d0616c0e8933448d0e331ae0
+
+Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1670
+Filename: pool/main/snodec/debian-sid-amd64/snodec-http_4.2.1-1~sid_amd64.deb
+Size: 230416
+SHA256: 1da5521e0c8b68a0537480d8a8477567060d8c6f16b744e29bf1fa0c58554e28
 
 Architecture: amd64
 Depends: snodec-websocket-client (= 4.0.0-1~sid), snodec-jsonrpc (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -1740,6 +2066,19 @@ Size: 9094
 SHA256: f1175a5b41c368bcd029eb92a3cb039b6e46326b30edf17878a1f5e6c5ccff27
 
 Architecture: amd64
+Depends: snodec-websocket-client (= 4.2.1-1~sid), snodec-jsonrpc (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-client-websocket
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 108
+Filename: pool/main/snodec/debian-sid-amd64/snodec-jsonrpc-client-websocket_4.2.1-1~sid_amd64.deb
+Size: 9094
+SHA256: 9cdd00192cff92244a22bce3ffa55df4b57843534d8531f1a5d383b383fde1df
+
+Architecture: amd64
 Depends: snodec-websocket-server (= 4.0.0-1~sid), snodec-jsonrpc (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1777,6 +2116,19 @@ Installed-Size: 108
 Filename: pool/main/snodec/debian-sid-amd64/snodec-jsonrpc-server-websocket_4.2.0-1~sid_amd64.deb
 Size: 9082
 SHA256: ce7ca350008dc5535157739789d36de34a43525b134fa893e5587cf2372718f0
+
+Architecture: amd64
+Depends: snodec-websocket-server (= 4.2.1-1~sid), snodec-jsonrpc (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-server-websocket
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 108
+Filename: pool/main/snodec/debian-sid-amd64/snodec-jsonrpc-server-websocket_4.2.1-1~sid_amd64.deb
+Size: 9082
+SHA256: 59465b5b2a069e380e160492ad318ca28d9301e3d7c058dfe7c3cab1d62c9538
 
 Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1818,6 +2170,19 @@ Size: 118026
 SHA256: 282df081e0e4b555529037b3eac57a593748ed63ebabed770f844d3c51159f6b
 
 Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 906
+Filename: pool/main/snodec/debian-sid-amd64/snodec-jsonrpc_4.2.1-1~sid_amd64.deb
+Size: 118028
+SHA256: 2c96fcb92b1b2ecee5c22c8227e04d43eff3b150649a918216e0102fbf6d8d08
+
+Architecture: amd64
 Depends: snodec-common (= 4.0.0-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1855,6 +2220,19 @@ Installed-Size: 2058
 Filename: pool/main/snodec/debian-sid-amd64/snodec-logger_4.2.0-1~sid_amd64.deb
 Size: 264336
 SHA256: a3e01723f0153b45c893c32650d8245c285ebee00985502fb604b5900663878c
+
+Architecture: amd64
+Depends: snodec-common (= 4.2.1-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-logger
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2058
+Filename: pool/main/snodec/debian-sid-amd64/snodec-logger_4.2.1-1~sid_amd64.deb
+Size: 264332
+SHA256: 36aee898de6ee77f2302aa1e982cc97c39107f994650e2936456f2f1ad36dda8
 
 Architecture: amd64
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-mcp-client (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1896,6 +2274,19 @@ Size: 254206
 SHA256: f08c48d40a77f4804e48a05c374ddb6ded26e7a79852a669debbf936e39ab40b
 
 Architecture: amd64
+Depends: snodec-net-in-stream-tls (= 4.2.1-1~sid), snodec-net-in-stream-legacy (= 4.2.1-1~sid), snodec-http-client (= 4.2.1-1~sid), snodec-mcp-client (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client-http
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2331
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp-client-http_4.2.1-1~sid_amd64.deb
+Size: 254206
+SHA256: 6de8a642fbcdef352e792a392451fcd382206850ee5948e7e37631e3a3a06a7a
+
+Architecture: amd64
 Depends: snodec-net-stdio-stream (= 4.0.0-1~sid), snodec-jsonrpc (= 4.0.0-1~sid), snodec-mcp (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1933,6 +2324,19 @@ Installed-Size: 1253
 Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp-client_4.2.0-1~sid_amd64.deb
 Size: 170012
 SHA256: 1ff5931a52e6b000f6c226949109384e3b68944866a5226b0dfdaba48e199937
+
+Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), snodec-jsonrpc (= 4.2.1-1~sid), snodec-mcp (= 4.2.1-1~sid), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1253
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp-client_4.2.1-1~sid_amd64.deb
+Size: 170014
+SHA256: 498c7e02276e5b373650a970bdd89e0cd391ad89ddb87f27595047c5e97f8385
 
 Architecture: amd64
 Depends: snodec-http-server-express (= 4.0.0-1~sid), snodec-mcp-server (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -1974,6 +2378,19 @@ Size: 239992
 SHA256: 315de44ce8baebbdd3c6f03c1276c5c8d2c99a5a1ca735308397d8f3cb9d7213
 
 Architecture: amd64
+Depends: snodec-http-server-express (= 4.2.1-1~sid), snodec-mcp-server (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server-http
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1745
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp-server-http_4.2.1-1~sid_amd64.deb
+Size: 239994
+SHA256: 9977db169e0aed9f3d9a266dc340d1e94065b244f9e7620f89c93b795a9530a8
+
+Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), snodec-jsonrpc (= 4.0.0-1~sid), snodec-mcp (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2011,6 +2428,19 @@ Installed-Size: 3028
 Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp-server_4.2.0-1~sid_amd64.deb
 Size: 418466
 SHA256: cf012c70af6264bb7b90e307fc6dc001cc1668a707a7b628be55f431d6a979d6
+
+Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), snodec-jsonrpc (= 4.2.1-1~sid), snodec-mcp (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 3028
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp-server_4.2.1-1~sid_amd64.deb
+Size: 418468
+SHA256: 047ce7ab582052185eefb81bee12a1fc63155e08d34efa200759a898564e24fe
 
 Architecture: amd64
 Depends: snodec-utils (= 4.0.0-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14)
@@ -2052,6 +2482,19 @@ Size: 399384
 SHA256: d6c653fbafd5d36b58f820f1b901f724eaf37861cdda9b1e03cf0c30538d4e39
 
 Architecture: amd64
+Depends: snodec-utils (= 4.2.1-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2798
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mcp_4.2.1-1~sid_amd64.deb
+Size: 399376
+SHA256: c535f1a9c3f4e1d8b8952f4a785353445a1ca759c86a66c45c5b0af385c6fa14
+
+Architecture: amd64
 Depends: snodec-websocket-client (= 4.0.0-1~sid), snodec-mqtt-client (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2089,6 +2532,19 @@ Installed-Size: 164
 Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt-client-websocket_4.2.0-1~sid_amd64.deb
 Size: 16766
 SHA256: d6d14a13024a749e3554b38038c93a75d91fe9d81071135850f153eaebbd3adf
+
+Architecture: amd64
+Depends: snodec-websocket-client (= 4.2.1-1~sid), snodec-mqtt-client (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client-websocket
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 164
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt-client-websocket_4.2.1-1~sid_amd64.deb
+Size: 16764
+SHA256: 49ebe42a40f239c90abc127142dce50d4052578deb62b23e4c1469615418616a
 
 Architecture: amd64
 Depends: snodec-mqtt (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2130,6 +2586,19 @@ Size: 97678
 SHA256: 4d045c73e6c46c056840eb9f9fde118b654de94ef8179568f1708bcdd81eea20
 
 Architecture: amd64
+Depends: snodec-mqtt (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 813
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt-client_4.2.1-1~sid_amd64.deb
+Size: 97674
+SHA256: 2e161dde5bb9283d13e23f294b78a64a0af0fa600344bf5251491c41b0ee873f
+
+Architecture: amd64
 Depends: snodec-websocket-server (= 4.0.0-1~sid), snodec-mqtt-server (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2167,6 +2636,19 @@ Installed-Size: 164
 Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt-server-websocket_4.2.0-1~sid_amd64.deb
 Size: 16752
 SHA256: 560f78f8b097d94c7e2d8d73fc36173d981ab7ad734954c04d8d4f1dbd1c54c3
+
+Architecture: amd64
+Depends: snodec-websocket-server (= 4.2.1-1~sid), snodec-mqtt-server (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server-websocket
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 164
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt-server-websocket_4.2.1-1~sid_amd64.deb
+Size: 16756
+SHA256: 6e5d627fc08e8f2df37f0172ca512f9b87fa07b5ca839b4c2419a4cc20de068c
 
 Architecture: amd64
 Depends: snodec-mqtt (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2208,6 +2690,19 @@ Size: 194274
 SHA256: 26c496f9e29209c3275a3eaedcdbc8f0fde5e109117ea094a03544125bf1f542
 
 Architecture: amd64
+Depends: snodec-mqtt (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1499
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt-server_4.2.1-1~sid_amd64.deb
+Size: 194276
+SHA256: f4ab1c0a48ab8e4c974382649f3a51bdc84efc472500730ecc99b73db87614d2
+
+Architecture: amd64
 Depends: snodec-core-socket-stream (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2245,6 +2740,19 @@ Installed-Size: 737
 Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt_4.2.0-1~sid_amd64.deb
 Size: 86294
 SHA256: bbecabc419cb25ac701dac0c0f7d66d768d86c426f6fbb233a08cf6aebaf40a5
+
+Architecture: amd64
+Depends: snodec-core-socket-stream (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 737
+Filename: pool/main/snodec/debian-sid-amd64/snodec-mqtt_4.2.1-1~sid_amd64.deb
+Size: 86298
+SHA256: bc945b1b59f339ee2793bc35e7921bc07acb2a28e35460d4522b7a5779ab07c5
 
 Architecture: amd64
 Depends: snodec-net-in-phy (= 4.0.0-1~sid), libstdc++6 (>= 5)
@@ -2286,6 +2794,19 @@ Size: 9480
 SHA256: 6ad63c804a1ca81f774e05ecd3bdfa824126552937bad68296d4b3c4cf785e9d
 
 Architecture: amd64
+Depends: snodec-net-in-phy (= 4.2.1-1~sid), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 128
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-phy-stream_4.2.1-1~sid_amd64.deb
+Size: 9492
+SHA256: 85461ed620ed0caf2842cecc60cc32b11662ffcd15a9b9eb0feb5e7d07fac7d4
+
+Architecture: amd64
 Depends: snodec-net-in (= 4.0.0-1~sid), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2323,6 +2844,19 @@ Installed-Size: 119
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-phy_4.2.0-1~sid_amd64.deb
 Size: 11902
 SHA256: 70d49bca5bf3bcf1995ff87ad5f7bfa42b0c23383b3b42b015c16644144cc6da
+
+Architecture: amd64
+Depends: snodec-net-in (= 4.2.1-1~sid), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 119
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-phy_4.2.1-1~sid_amd64.deb
+Size: 11902
+SHA256: 1f1c0f4219d75e108bebe972bff7b5e4c71b705691e23d81e0f6dc7946c4294b
 
 Architecture: amd64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2364,6 +2898,19 @@ Size: 215144
 SHA256: 2cb378b22ac3a12e6b59be73f1cc9db5995d64e646b747d9715526649071dd91
 
 Architecture: amd64
+Depends: snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-net-in-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-legacy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1922
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-stream-legacy_4.2.1-1~sid_amd64.deb
+Size: 215156
+SHA256: 27f21149d29463157bde0918ca60b46db39f1448473c4e243f2b74736e2d002f
+
+Architecture: amd64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-net-in-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2401,6 +2948,19 @@ Installed-Size: 2404
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-stream-tls_4.2.0-1~sid_amd64.deb
 Size: 261044
 SHA256: 39b5f0f72134910659d8462c2e82682d159505cf051ec77344cd8ece547f2c9d
+
+Architecture: amd64
+Depends: snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-net-in-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-tls
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2404
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-stream-tls_4.2.1-1~sid_amd64.deb
+Size: 261044
+SHA256: 5ad171347a9acb634c2fdb9680d4f4db68c48c7f3af4e91ed84df2fa28fdb4fa
 
 Architecture: amd64
 Depends: snodec-net-in-phy-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2442,6 +3002,19 @@ Size: 130792
 SHA256: b212432d6e4c6249b631c1d787d6a1a7c618be8daad72c19287145848d1ecf9e
 
 Architecture: amd64
+Depends: snodec-net-in-phy-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 990
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in-stream_4.2.1-1~sid_amd64.deb
+Size: 130786
+SHA256: 2962a7edb7aa986c15b3692422ed409dd05720b1a8f1fbd4e2f791f3209cbb6d
+
+Architecture: amd64
 Depends: snodec-net-in6-phy (= 4.0.0-1~sid), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2479,6 +3052,19 @@ Installed-Size: 128
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-phy-stream_4.2.0-1~sid_amd64.deb
 Size: 9440
 SHA256: 2a52fde13b85d0687038bd0465b6da770f73245207bc6beb1c2c9c606ce99c60
+
+Architecture: amd64
+Depends: snodec-net-in6-phy (= 4.2.1-1~sid), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 128
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-phy-stream_4.2.1-1~sid_amd64.deb
+Size: 9448
+SHA256: 8f76248f425b815da848df2a09dc1d2cedb9e30eaa191099aabe34c321b41eac
 
 Architecture: amd64
 Depends: snodec-net-in6 (= 4.0.0-1~sid), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
@@ -2520,6 +3106,19 @@ Size: 11918
 SHA256: 63d32b7fa410e78f2c6a5a5eb2119cb3552b589db14e6a02b2375a82aaa44c9b
 
 Architecture: amd64
+Depends: snodec-net-in6 (= 4.2.1-1~sid), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 119
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-phy_4.2.1-1~sid_amd64.deb
+Size: 11916
+SHA256: 169e08ee52d483a0a7144f745001d26fb92ad1798a98aa53967abbbcd3e6cd9f
+
+Architecture: amd64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-in6-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2557,6 +3156,19 @@ Installed-Size: 1923
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-stream-legacy_4.2.0-1~sid_amd64.deb
 Size: 215304
 SHA256: de002319d0fc8069a516520ba86dc49ecf42379816da35658f35e379e14fe5fc
+
+Architecture: amd64
+Depends: snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-net-in6-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-legacy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1923
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-stream-legacy_4.2.1-1~sid_amd64.deb
+Size: 215310
+SHA256: c1c315899c6f4b5fce7f431b2a0a27cb6efdbcec2d67834ea7c4fc47bf0ec65c
 
 Architecture: amd64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-net-in6-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -2598,6 +3210,19 @@ Size: 261298
 SHA256: 598549f92f5c43a2e52993f5819192441f9d4e2f0e27039383b6d16b8bd9ff4f
 
 Architecture: amd64
+Depends: snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-net-in6-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-tls
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2416
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-stream-tls_4.2.1-1~sid_amd64.deb
+Size: 261300
+SHA256: 8f77a74963ae25178c6ba108c192fde51fd93a0f2e91bd23853afa22fc5890a8
+
+Architecture: amd64
 Depends: snodec-net-in6-phy-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2635,6 +3260,19 @@ Installed-Size: 1003
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-stream_4.2.0-1~sid_amd64.deb
 Size: 132430
 SHA256: 51f95cb0e6c9624ebda3d9f586045ff2ad33b1b9e301bd5bacc99ba4ea329393
+
+Architecture: amd64
+Depends: snodec-net-in6-phy-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1003
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6-stream_4.2.1-1~sid_amd64.deb
+Size: 132432
+SHA256: dc489ababa56d433db910878d8d878f4e4c1d86c4bf049e633a44bf9114fcc32
 
 Architecture: amd64
 Depends: snodec-net (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2676,6 +3314,19 @@ Size: 155170
 SHA256: cf03f8ce26c50a783f7d949f57ec3d237684143df6b89890807de503ace3e160
 
 Architecture: amd64
+Depends: snodec-net (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1173
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in6_4.2.1-1~sid_amd64.deb
+Size: 155176
+SHA256: 1ba6522a8b2f06d34dea2532dd87ce3e6082de7417b37772e7a448777b3c11fa
+
+Architecture: amd64
 Depends: snodec-net (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2713,6 +3364,19 @@ Installed-Size: 1393
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in_4.2.0-1~sid_amd64.deb
 Size: 187396
 SHA256: 881ac157031aa8ea103a70700e4288643bb463145aa6f15d42603b6fc3196267
+
+Architecture: amd64
+Depends: snodec-net (= 4.2.1-1~sid), libc6 (>= 2.38), libcares2 (>= 1.16.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1393
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-in_4.2.1-1~sid_amd64.deb
+Size: 187384
+SHA256: dff3ed7ed334a5155b4cd6171a7a580ce0d5e429493044068e1f3ab6cdd0d3d3
 
 Architecture: amd64
 Depends: snodec-net-l2-phy (= 4.0.0-1~sid), libstdc++6 (>= 5)
@@ -2754,6 +3418,19 @@ Size: 9676
 SHA256: 03d965e41fd2b55e7e7243bb473006a2d7b77b4b54da9b0248afa2046d32948e
 
 Architecture: amd64
+Depends: snodec-net-l2-phy (= 4.2.1-1~sid), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 129
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-phy-stream_4.2.1-1~sid_amd64.deb
+Size: 9680
+SHA256: 93b31504963c64f537b84de38cab70426c3167a77d684cac705c1a8856f85c44
+
+Architecture: amd64
 Depends: snodec-net-l2 (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2791,6 +3468,19 @@ Installed-Size: 107
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-phy_4.2.0-1~sid_amd64.deb
 Size: 9892
 SHA256: a2986da0cfc76af8bc0d582bc85e94e4ee09c818462cd0ada0adf06bbcc28778
+
+Architecture: amd64
+Depends: snodec-net-l2 (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 107
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-phy_4.2.1-1~sid_amd64.deb
+Size: 9894
+SHA256: e31539465751b8a83cce5bfbf868dcbb6f1f88f3d786dcfd2ae9534141a7b42b
 
 Architecture: amd64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-l2-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2832,6 +3522,19 @@ Size: 216996
 SHA256: bad2c009b62160f4d946c86879bf08804b3951793e92873fe552f0c0ea324ce9
 
 Architecture: amd64
+Depends: snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-net-l2-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-legacy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1934
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-stream-legacy_4.2.1-1~sid_amd64.deb
+Size: 216998
+SHA256: 3343a4212b04dc3a1e01244295c5ec1d05fbddff33d5db0839442adbb707abf6
+
+Architecture: amd64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-net-l2-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2869,6 +3572,19 @@ Installed-Size: 2404
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-stream-tls_4.2.0-1~sid_amd64.deb
 Size: 261376
 SHA256: f275cfb51b7a5d389378b828ce6f9530701d82ea5bb4a7494d380f1ef4b5e49c
+
+Architecture: amd64
+Depends: snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-net-l2-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-tls
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2404
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-stream-tls_4.2.1-1~sid_amd64.deb
+Size: 261380
+SHA256: 271003c81700a841ae7e32b805d7e2a3086ee8ea6c2bf061bf4036092deda2db
 
 Architecture: amd64
 Depends: snodec-net-l2-phy-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2910,6 +3626,19 @@ Size: 115958
 SHA256: 2f18e7bd4bbdc928b1966a92792095c4e8c4314825734677c2071f94870575b3
 
 Architecture: amd64
+Depends: snodec-net-l2-phy-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 905
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2-stream_4.2.1-1~sid_amd64.deb
+Size: 115968
+SHA256: 97795ac36893362f212885f03f045d478571de1d633f0deec4e46a5189913253
+
+Architecture: amd64
 Depends: snodec-net (= 4.0.0-1~sid), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2947,6 +3676,19 @@ Installed-Size: 1449
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2_4.2.0-1~sid_amd64.deb
 Size: 188712
 SHA256: ed376fa2e954a2d36e54e5ab7383d804c2d9c12ef4659019d4c214c3049aa1bb
+
+Architecture: amd64
+Depends: snodec-net (= 4.2.1-1~sid), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1449
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-l2_4.2.1-1~sid_amd64.deb
+Size: 188716
+SHA256: c3812f86709a6603ee6b9cabb8a7cf43f746340a97ca6fc9b355fc0b014615f6
 
 Architecture: amd64
 Depends: snodec-net-rc-phy (= 4.0.0-1~sid), libstdc++6 (>= 5)
@@ -2988,6 +3730,19 @@ Size: 9466
 SHA256: 14e63b07bd0108ccb608dc9e7e92dda6c6d294606677e7597d71bc61343ed03c
 
 Architecture: amd64
+Depends: snodec-net-rc-phy (= 4.2.1-1~sid), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 128
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-phy-stream_4.2.1-1~sid_amd64.deb
+Size: 9474
+SHA256: f561f637a98458133f92f6bd919b7bcf6e3366afbdf7f4318224119ab04ad9d2
+
+Architecture: amd64
 Depends: snodec-net-rc (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3025,6 +3780,19 @@ Installed-Size: 107
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-phy_4.2.0-1~sid_amd64.deb
 Size: 9878
 SHA256: 6fb8be81167ddbef6434c323290fe794c8b2bee91ae51464fa553a492ab52757
+
+Architecture: amd64
+Depends: snodec-net-rc (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 107
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-phy_4.2.1-1~sid_amd64.deb
+Size: 9882
+SHA256: bb08626ac0219168dba9b3c4615518bd7b840981d79e17ee102b128246e2b420
 
 Architecture: amd64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-rc-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3066,6 +3834,19 @@ Size: 217660
 SHA256: 0afd2f056d54f163d4e336f19b1b462863004944b00084bd2b3cc3daf631326b
 
 Architecture: amd64
+Depends: snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-net-rc-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-legacy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1934
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-stream-legacy_4.2.1-1~sid_amd64.deb
+Size: 217662
+SHA256: 0e284482cca0de1c5f9ab12b4cba4900936a044a3e61962a8d826d0bf1188d6c
+
+Architecture: amd64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-net-rc-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3103,6 +3884,19 @@ Installed-Size: 2404
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-stream-tls_4.2.0-1~sid_amd64.deb
 Size: 262368
 SHA256: 65d1f6cceb88973d7df61b4cd129e17af72f4daa653d20505afc033cc6d7daeb
+
+Architecture: amd64
+Depends: snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-net-rc-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-tls
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2404
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-stream-tls_4.2.1-1~sid_amd64.deb
+Size: 262368
+SHA256: 12bc51e667c63670ff4f6ddd410afbf9006c7f1f481678dd1d1cd9852c64d26e
 
 Architecture: amd64
 Depends: snodec-net-rc-phy-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3144,6 +3938,19 @@ Size: 115906
 SHA256: f2ef6d9efdbfdbf61d5de58a1580c3ddad828ece694c78565b2e59fd93dbd4ce
 
 Architecture: amd64
+Depends: snodec-net-rc-phy-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 905
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc-stream_4.2.1-1~sid_amd64.deb
+Size: 115908
+SHA256: 58e2ae0a9020adba9d908171e4db342362f0629776a38ec7c245a8b7d3754edf
+
+Architecture: amd64
 Depends: snodec-net (= 4.0.0-1~sid), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3181,6 +3988,19 @@ Installed-Size: 1461
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc_4.2.0-1~sid_amd64.deb
 Size: 189592
 SHA256: 4b05fdbfc828ff5cf640f9cd495d8907cb57bf99fdb302549a49ecdabf5fd61a
+
+Architecture: amd64
+Depends: snodec-net (= 4.2.1-1~sid), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1461
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-rc_4.2.1-1~sid_amd64.deb
+Size: 189588
+SHA256: f5b27f7a9dd53a5bc20298a4eebaeda8d8214c824eab80bad34736195830aa16
 
 Architecture: amd64
 Depends: snodec-net-stdio (= 4.0.0-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
@@ -3222,6 +4042,19 @@ Size: 12968
 SHA256: f0d030f02017478ad85490a0345d73478f6b5d27db6d122fd99ab22970b73a90
 
 Architecture: amd64
+Depends: snodec-net-stdio (= 4.2.1-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-phy-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 123
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-stdio-phy-stream_4.2.1-1~sid_amd64.deb
+Size: 12972
+SHA256: 95512176a41cd4743db8bea17a4d9ff43c59a5359e492bc08b174b06c1945a76
+
+Architecture: amd64
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~sid), snodec-net-stdio-phy-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3259,6 +4092,19 @@ Installed-Size: 1371
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-stdio-stream_4.2.0-1~sid_amd64.deb
 Size: 151280
 SHA256: 46a8ba89759ce55913f87411827c036e9538914a71c8a9f918b0d719e6efa65a
+
+Architecture: amd64
+Depends: snodec-core-socket-stream-stdio (= 4.2.1-1~sid), snodec-net-stdio-phy-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1371
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-stdio-stream_4.2.1-1~sid_amd64.deb
+Size: 151286
+SHA256: 1836648f2926cd19ccc5d71ad3f2ed23be0246723f7fd41117107106ce077d7d
 
 Architecture: amd64
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3300,6 +4146,19 @@ Size: 155322
 SHA256: 75fb4db1ec4e54aea0b272673045a9e9a354663fba28be53f27ec0cf029034d7
 
 Architecture: amd64
+Depends: snodec-core-socket-stream-stdio (= 4.2.1-1~sid), snodec-net (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1115
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-stdio_4.2.1-1~sid_amd64.deb
+Size: 155320
+SHA256: de51cc610cb143090e80621da85c09a650142f9924f345454c1c60aeea8b667c
+
+Architecture: amd64
 Depends: snodec-net-un-phy (= 4.0.0-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3337,6 +4196,19 @@ Installed-Size: 237
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-dgram_4.2.0-1~sid_amd64.deb
 Size: 24282
 SHA256: 350450f126508eab6b16a06bb557c3e166a5ae6c7245a1342d0553497ac6d7ea
+
+Architecture: amd64
+Depends: snodec-net-un-phy (= 4.2.1-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-dgram
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 237
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-dgram_4.2.1-1~sid_amd64.deb
+Size: 24286
+SHA256: 713f5a37c303869232583f0af90247d34ebc9ceeda041d11ee53fcf7d1d2f4c3
 
 Architecture: amd64
 Depends: snodec-net-un-phy (= 4.0.0-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
@@ -3378,6 +4250,19 @@ Size: 29650
 SHA256: ed544d52b91255a57e4be009229b73f286135b16e5001e87db5ba8a517abfc43
 
 Architecture: amd64
+Depends: snodec-net-un-phy (= 4.2.1-1~sid), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 322
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-phy-stream_4.2.1-1~sid_amd64.deb
+Size: 29650
+SHA256: aa383001ab8799a19b401495afcd42cd56d7439da5784fa04fd2b212d9637532
+
+Architecture: amd64
 Depends: snodec-net-un (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3415,6 +4300,19 @@ Installed-Size: 126
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-phy_4.2.0-1~sid_amd64.deb
 Size: 13388
 SHA256: 9801debb0ddbe90ca97f5f09ea9f614bac25d463e478d860c60ac2bf1c398c14
+
+Architecture: amd64
+Depends: snodec-net-un (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 126
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-phy_4.2.1-1~sid_amd64.deb
+Size: 13392
+SHA256: d9ff9fd2539ed6b50bf77a624f7c5917c7feb9fbac59f5fa4943f850c02abd0d
 
 Architecture: amd64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3456,6 +4354,19 @@ Size: 215890
 SHA256: 1fd948eb0231c91297e3b8b908d5710253ab59c26cdaddb9d20490253627f7da
 
 Architecture: amd64
+Depends: snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-net-un-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-legacy
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1934
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-stream-legacy_4.2.1-1~sid_amd64.deb
+Size: 215894
+SHA256: 63a864db274f158e1bb911c4aee8de14056d3edd753fa0b064ca23f9e0d739d9
+
+Architecture: amd64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-net-un-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3493,6 +4404,19 @@ Installed-Size: 2404
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-stream-tls_4.2.0-1~sid_amd64.deb
 Size: 261288
 SHA256: db77e2fb0e95ab6aec3c2b5ac41d30e27ee01947c6f4ac3818a16ee0b24305c7
+
+Architecture: amd64
+Depends: snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-net-un-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-tls
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2404
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-stream-tls_4.2.1-1~sid_amd64.deb
+Size: 261288
+SHA256: 864aa2939947587e19404a205d8b40bd4c5f056018e8bff42b963fb6b8b20d5b
 
 Architecture: amd64
 Depends: snodec-net-un-phy-stream (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3534,6 +4458,19 @@ Size: 115766
 SHA256: 3ce6858a1fca86cbdf323a139d06a2c59133faf0125399f7c99b69509fa813a6
 
 Architecture: amd64
+Depends: snodec-net-un-phy-stream (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 903
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un-stream_4.2.1-1~sid_amd64.deb
+Size: 115772
+SHA256: dfa7aa3a3bb2c88d71fcddd930210e3b7fe65cdbd53751d86b0d4db384000365
+
+Architecture: amd64
 Depends: snodec-net (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3571,6 +4508,19 @@ Installed-Size: 992
 Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un_4.2.0-1~sid_amd64.deb
 Size: 130340
 SHA256: 401062812bad5f581c4cf6f416be5bf2669db7e1edac7957234e24574c158b07
+
+Architecture: amd64
+Depends: snodec-net (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 992
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net-un_4.2.1-1~sid_amd64.deb
+Size: 130338
+SHA256: e82496f242d8b5b730efed08e64529f84a42f0cad01691818745e310aca8bb6d
 
 Architecture: amd64
 Depends: snodec-core-socket (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3612,6 +4562,19 @@ Size: 266574
 SHA256: 8df9250bea2800d3f8d768a75d2cf526ce0edc1ff5af181c63dcd7eae2b69ffb
 
 Architecture: amd64
+Depends: snodec-core-socket (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2230
+Filename: pool/main/snodec/debian-sid-amd64/snodec-net_4.2.1-1~sid_amd64.deb
+Size: 266576
+SHA256: c527c3034fa91ad0df9f747469f4a22fb6a33fd89cac1cb492a23c028fb21629
+
+Architecture: amd64
 Depends: snodec-logger (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3649,6 +4612,19 @@ Installed-Size: 2977
 Filename: pool/main/snodec/debian-sid-amd64/snodec-utils_4.2.0-1~sid_amd64.deb
 Size: 456874
 SHA256: 7da2babf132378cae19f81db224d472129c75f08d07e1d36ce7694c82d1ef3a2
+
+Architecture: amd64
+Depends: snodec-logger (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-utils
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 2977
+Filename: pool/main/snodec/debian-sid-amd64/snodec-utils_4.2.1-1~sid_amd64.deb
+Size: 456884
+SHA256: 487a71b75ab3109c6990e95404c06169926c51f2aa77f6912a3e39a8527663da
 
 Architecture: amd64
 Depends: snodec-http-client (= 4.0.0-1~sid), snodec-websocket (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3690,6 +4666,19 @@ Size: 137470
 SHA256: 7f9ca9ab71f347da26b27171e074e5cc5c5457276acc656562c6a46e2f59cf95
 
 Architecture: amd64
+Depends: snodec-http-client (= 4.2.1-1~sid), snodec-websocket (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-client
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1049
+Filename: pool/main/snodec/debian-sid-amd64/snodec-websocket-client_4.2.1-1~sid_amd64.deb
+Size: 137468
+SHA256: 35eff32dd5436e8b3ec3590c2678cb0867d679524389ea7a4509ac9488129190
+
+Architecture: amd64
 Depends: snodec-http-server (= 4.0.0-1~sid), snodec-websocket (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3727,6 +4716,19 @@ Installed-Size: 1126
 Filename: pool/main/snodec/debian-sid-amd64/snodec-websocket-server_4.2.0-1~sid_amd64.deb
 Size: 147062
 SHA256: 95582d0db2717e5d962e2bf6bfc2885822ee22123ed10db6e9a79db8b62a5b17
+
+Architecture: amd64
+Depends: snodec-http-server (= 4.2.1-1~sid), snodec-websocket (= 4.2.1-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-server
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 1126
+Filename: pool/main/snodec/debian-sid-amd64/snodec-websocket-server_4.2.1-1~sid_amd64.deb
+Size: 147060
+SHA256: af6dea88c18ff59496a949ea7a01928aa7d5d3849a146e79f679579b7950447b
 
 Architecture: amd64
 Depends: snodec-utils (= 4.0.0-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
@@ -3768,6 +4770,19 @@ Size: 25172
 SHA256: 0f50c214621128adf48ead87ab51f194ffe81348167a84bcc5133e370fbbe749
 
 Architecture: amd64
+Depends: snodec-utils (= 4.2.1-1~sid), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 241
+Filename: pool/main/snodec/debian-sid-amd64/snodec-websocket_4.2.1-1~sid_amd64.deb
+Size: 25180
+SHA256: ff037e15e264dc6c0911c4b6dfe4738628de537dc9cbb63184cc15a2e1c78115
+
+Architecture: amd64
 Depends: snodec-websocket-server (= 4.0.0-1~sid), snodec-websocket-client (= 4.0.0-1~sid), snodec-websocket (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid), snodec-net-un-stream-tls (= 4.0.0-1~sid), snodec-net-un-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream (= 4.0.0-1~sid), snodec-net-un-phy-stream (= 4.0.0-1~sid), snodec-net-un-phy (= 4.0.0-1~sid), snodec-net-un-dgram (= 4.0.0-1~sid), snodec-net-un (= 4.0.0-1~sid), snodec-net-stdio-stream (= 4.0.0-1~sid), snodec-net-stdio-phy-stream (= 4.0.0-1~sid), snodec-net-stdio (= 4.0.0-1~sid), snodec-net-rc-stream-tls (= 4.0.0-1~sid), snodec-net-rc-stream-legacy (= 4.0.0-1~sid), snodec-net-rc-stream (= 4.0.0-1~sid), snodec-net-rc-phy-stream (= 4.0.0-1~sid), snodec-net-rc-phy (= 4.0.0-1~sid), snodec-net-rc (= 4.0.0-1~sid), snodec-net-l2-stream-tls (= 4.0.0-1~sid), snodec-net-l2-stream-legacy (= 4.0.0-1~sid), snodec-net-l2-stream (= 4.0.0-1~sid), snodec-net-l2-phy-stream (= 4.0.0-1~sid), snodec-net-l2-phy (= 4.0.0-1~sid), snodec-net-l2 (= 4.0.0-1~sid), snodec-net-in6-stream-tls (= 4.0.0-1~sid), snodec-net-in6-stream-legacy (= 4.0.0-1~sid), snodec-net-in6-stream (= 4.0.0-1~sid), snodec-net-in6-phy-stream (= 4.0.0-1~sid), snodec-net-in6-phy (= 4.0.0-1~sid), snodec-net-in6 (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream (= 4.0.0-1~sid), snodec-net-in-phy-stream (= 4.0.0-1~sid), snodec-net-in-phy (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-mqtt-server-websocket (= 4.0.0-1~sid), snodec-mqtt-server (= 4.0.0-1~sid), snodec-mqtt-client-websocket (= 4.0.0-1~sid), snodec-mqtt-client (= 4.0.0-1~sid), snodec-mqtt (= 4.0.0-1~sid), snodec-mcp-server-http (= 4.0.0-1~sid), snodec-mcp-server (= 4.0.0-1~sid), snodec-mcp-client-http (= 4.0.0-1~sid), snodec-mcp-client (= 4.0.0-1~sid), snodec-mcp (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-jsonrpc-server-websocket (= 4.0.0-1~sid), snodec-jsonrpc-client-websocket (= 4.0.0-1~sid), snodec-jsonrpc (= 4.0.0-1~sid), snodec-http-server-express-tls-un (= 4.0.0-1~sid), snodec-http-server-express-tls-rc (= 4.0.0-1~sid), snodec-http-server-express-tls-in6 (= 4.0.0-1~sid), snodec-http-server-express-tls-in (= 4.0.0-1~sid), snodec-http-server-express-legacy-un (= 4.0.0-1~sid), snodec-http-server-express-legacy-rc (= 4.0.0-1~sid), snodec-http-server-express-legacy-in6 (= 4.0.0-1~sid), snodec-http-server-express-legacy-in (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-db-mariadb (= 4.0.0-1~sid), snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-core-socket-stream-stdio (= 4.0.0-1~sid), snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-mux-select (= 4.0.0-1~sid), snodec-core-mux-poll (= 4.0.0-1~sid), snodec-core-mux-epoll (= 4.0.0-1~sid), snodec-core (= 4.0.0-1~sid), snodec-control (= 4.0.0-1~sid), snodec-common (= 4.0.0-1~sid), snodec-apps (= 4.0.0-1~sid)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3805,4 +4820,17 @@ Installed-Size: 17
 Filename: pool/main/snodec/debian-sid-amd64/snodec_4.2.0-1~sid_amd64.deb
 Size: 1334
 SHA256: 5d3ce954ccc12c9ba4351c188a774f2742027f5742ee014cec828b91665c94ac
+
+Architecture: amd64
+Depends: snodec-websocket-server (= 4.2.1-1~sid), snodec-websocket-client (= 4.2.1-1~sid), snodec-websocket (= 4.2.1-1~sid), snodec-utils (= 4.2.1-1~sid), snodec-net-un-stream-tls (= 4.2.1-1~sid), snodec-net-un-stream-legacy (= 4.2.1-1~sid), snodec-net-un-stream (= 4.2.1-1~sid), snodec-net-un-phy-stream (= 4.2.1-1~sid), snodec-net-un-phy (= 4.2.1-1~sid), snodec-net-un-dgram (= 4.2.1-1~sid), snodec-net-un (= 4.2.1-1~sid), snodec-net-stdio-stream (= 4.2.1-1~sid), snodec-net-stdio-phy-stream (= 4.2.1-1~sid), snodec-net-stdio (= 4.2.1-1~sid), snodec-net-rc-stream-tls (= 4.2.1-1~sid), snodec-net-rc-stream-legacy (= 4.2.1-1~sid), snodec-net-rc-stream (= 4.2.1-1~sid), snodec-net-rc-phy-stream (= 4.2.1-1~sid), snodec-net-rc-phy (= 4.2.1-1~sid), snodec-net-rc (= 4.2.1-1~sid), snodec-net-l2-stream-tls (= 4.2.1-1~sid), snodec-net-l2-stream-legacy (= 4.2.1-1~sid), snodec-net-l2-stream (= 4.2.1-1~sid), snodec-net-l2-phy-stream (= 4.2.1-1~sid), snodec-net-l2-phy (= 4.2.1-1~sid), snodec-net-l2 (= 4.2.1-1~sid), snodec-net-in6-stream-tls (= 4.2.1-1~sid), snodec-net-in6-stream-legacy (= 4.2.1-1~sid), snodec-net-in6-stream (= 4.2.1-1~sid), snodec-net-in6-phy-stream (= 4.2.1-1~sid), snodec-net-in6-phy (= 4.2.1-1~sid), snodec-net-in6 (= 4.2.1-1~sid), snodec-net-in-stream-tls (= 4.2.1-1~sid), snodec-net-in-stream-legacy (= 4.2.1-1~sid), snodec-net-in-stream (= 4.2.1-1~sid), snodec-net-in-phy-stream (= 4.2.1-1~sid), snodec-net-in-phy (= 4.2.1-1~sid), snodec-net-in (= 4.2.1-1~sid), snodec-net (= 4.2.1-1~sid), snodec-mqtt-server-websocket (= 4.2.1-1~sid), snodec-mqtt-server (= 4.2.1-1~sid), snodec-mqtt-client-websocket (= 4.2.1-1~sid), snodec-mqtt-client (= 4.2.1-1~sid), snodec-mqtt (= 4.2.1-1~sid), snodec-mcp-server-http (= 4.2.1-1~sid), snodec-mcp-server (= 4.2.1-1~sid), snodec-mcp-client-http (= 4.2.1-1~sid), snodec-mcp-client (= 4.2.1-1~sid), snodec-mcp (= 4.2.1-1~sid), snodec-logger (= 4.2.1-1~sid), snodec-jsonrpc-server-websocket (= 4.2.1-1~sid), snodec-jsonrpc-client-websocket (= 4.2.1-1~sid), snodec-jsonrpc (= 4.2.1-1~sid), snodec-http-server-express-tls-un (= 4.2.1-1~sid), snodec-http-server-express-tls-rc (= 4.2.1-1~sid), snodec-http-server-express-tls-in6 (= 4.2.1-1~sid), snodec-http-server-express-tls-in (= 4.2.1-1~sid), snodec-http-server-express-legacy-un (= 4.2.1-1~sid), snodec-http-server-express-legacy-rc (= 4.2.1-1~sid), snodec-http-server-express-legacy-in6 (= 4.2.1-1~sid), snodec-http-server-express-legacy-in (= 4.2.1-1~sid), snodec-http-server-express (= 4.2.1-1~sid), snodec-http-server (= 4.2.1-1~sid), snodec-http-client (= 4.2.1-1~sid), snodec-http (= 4.2.1-1~sid), snodec-db-mariadb (= 4.2.1-1~sid), snodec-core-socket-stream-tls (= 4.2.1-1~sid), snodec-core-socket-stream-stdio (= 4.2.1-1~sid), snodec-core-socket-stream-legacy (= 4.2.1-1~sid), snodec-core-socket-stream (= 4.2.1-1~sid), snodec-core-socket (= 4.2.1-1~sid), snodec-core-mux-select (= 4.2.1-1~sid), snodec-core-mux-poll (= 4.2.1-1~sid), snodec-core-mux-epoll (= 4.2.1-1~sid), snodec-core (= 4.2.1-1~sid), snodec-control (= 4.2.1-1~sid), snodec-common (= 4.2.1-1~sid), snodec-apps (= 4.2.1-1~sid)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec
+Priority: optional
+Section: devel
+Version: 4.2.1-1~sid
+Installed-Size: 17
+Filename: pool/main/snodec/debian-sid-amd64/snodec_4.2.1-1~sid_amd64.deb
+Size: 1338
+SHA256: d10a2411d52090e3b29e993eba76361ebfdd2f04c32b0fe9dbf833d8958ce02b
 
