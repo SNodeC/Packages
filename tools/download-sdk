@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Keep the partial output between curl processes. curl --retry rewinds it.
+set -eu
+IFS= read -r url
+archive=$1
+touch "$archive"
+for delay in 0 1 4 16 16 16; do
+    sleep "$delay"
+    offset=$(stat -c %s "$archive")
+    status=0
+    headers=$(curl --disable --silent --fail --location --globoff --connect-timeout 120 \
+        --speed-limit 1024 --speed-time 120 --continue-at - --output "$archive" \
+        --write-out "%{stderr}SDK attempt %{url.host}%{url.path} offset=$offset bytes=%{size_download} seconds=%{time_total} http=%{response_code} curl=%{exitcode}\n%{stdout}%{response_code} %header{content-length}" \
+        -- "$url") || status=$?
+    read -r http length <<< "$headers"
+    if [[ $http == 416 || $status == 33 ]]; then
+        truncate -s 0 "$archive"
+        status=33
+    elif (( status == 0 )); then
+        if [[ -n $length ]]; then
+            [[ $length =~ ^[0-9]+$ ]]
+            echo "$((offset + 10#$length))"
+        fi
+        break
+    fi
+done
+exit "$status"

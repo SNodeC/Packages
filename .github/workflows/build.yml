@@ -37,6 +37,8 @@ jobs:
           CORECI_CALLBACK_SECRET: ${{ secrets.CORECI_CALLBACK_SECRET }}
         run: python3 tools/common.py claim requests
       - if: steps.claim.outputs.accepted == 'true'
+        uses: ./.github/actions/sdk-cache
+      - if: steps.claim.outputs.accepted == 'true'
         run: python3 tools/build.py
       - if: steps.claim.outputs.accepted == 'true'
         run: printf 'UPLOAD_STARTED=%s\n' "$(date +%s)" >> "$GITHUB_ENV"

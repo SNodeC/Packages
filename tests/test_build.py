@@ -1,17 +1,15 @@
 import hashlib
-import io
 import json
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
-from contextlib import chdir, redirect_stdout
+from contextlib import chdir
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from threading import Event, Thread
+from threading import Thread
 from unittest.mock import Mock, patch
-from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -40,48 +38,70 @@ class BuildTests(unittest.TestCase):
                                     REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64", BUILD_TARGET="debian-trixie-amd64"))
         return None
 
-    def test_sdk_fetch_restarts_after_a_stalled_body(self):
-        requests = []
-        release = Event()
+    def test_sdk_transfers_and_verified_cache(self):
+        for mode, expected in (("range", [None, "bytes=3-"]), ("ignore", [None, "bytes=3-", None]),
+                               ("digest", [None, None]), ("bad-twice", [None, None]), ("cached", [])):
+            with self.subTest(mode=mode):
+                requests = []
 
-        class Handler(BaseHTTPRequestHandler):
-            def do_GET(self):
-                requests.append(self.path)
-                self.send_response(200)
-                self.send_header("Content-Length", "8")
-                self.end_headers()
-                if len(requests) == 1:
-                    self.wfile.write(b"old")
-                    release.wait(5)
-                else:
-                    self.wfile.write(b"complete")
-                return None
+                class Handler(BaseHTTPRequestHandler):
+                    def do_GET(self):
+                        offset = self.headers.get("Range")
+                        requests.append(offset)
+                        resumed = mode == "range" and offset == "bytes=3-"
+                        self.send_response(206 if resumed else 200)
+                        if resumed:
+                            self.send_header("Content-Range", "bytes 3-7/8")
+                        self.send_header("Content-Length", "5" if resumed else "8")
+                        self.end_headers()
+                        body = b"plete" if resumed else b"complete"
+                        if mode in ("range", "ignore") and len(requests) == 1:
+                            body = body[:3]
+                        elif mode == "bad-twice" or (mode == "digest" and len(requests) == 1):
+                            body = b"badbytes"
+                        self.wfile.write(body)
+                        return None
 
-            def log_message(self, *args):
-                return None
+                    def log_message(self, *args):
+                        return None
 
-        def open_locally(url, timeout):
-            self.assertEqual(timeout, 120)
-            return urlopen(url, timeout=0.25)
+                logs = []
 
-        with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
-            thread = Thread(target=server.serve_forever)
-            thread.start()
-            try:
-                url = f"http://127.0.0.1:{server.server_port}/sdk?signature=private"
-                with patch("common.urlopen", side_effect=open_locally), patch("common.time.sleep") as sleep, redirect_stdout(io.StringIO()) as log:
-                    sdk = {"url": url, "sha256": hashlib.sha256(b"complete").hexdigest()}
-                    with patch("build.run") as unpack:
-                        build.unpack_sdk({"sdk": sdk}, Path("sdk"))
-            finally:
-                release.set()
-                server.shutdown()
-                thread.join()
-        self.assertEqual(requests, ["/sdk?signature=private"] * 2)
-        sleep.assert_called_once_with(1)
-        unpack.assert_called_once()
-        for line, size in zip(log.getvalue().splitlines(), (3, 8), strict=True):
-            self.assertRegex(line, rf"^SDK attempt 127\.0\.0\.1/sdk [0-9]+\.[0-9]{{2}}s {size} bytes$")
+                def transfer(command, **options):
+                    result = subprocess.run(command, **options, capture_output=True, check=True)
+                    logs.extend(result.stderr.splitlines())
+                    return result.stdout
+
+                archive = Path(mode + ".tar.zst")
+                if mode == "cached":
+                    archive.write_bytes(b"complete")
+                with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
+                    thread = Thread(target=server.serve_forever)
+                    thread.start()
+                    try:
+                        sdk = dict(url=f"http://127.0.0.1:{server.server_port}/sdk?signature=private",
+                                   sha256=hashlib.sha256(b"complete").hexdigest())
+                        with patch.dict(os.environ, SDK_ARCHIVE=str(archive)), patch("build.run") as unpack, \
+                                patch("build.subprocess.check_output", side_effect=transfer):
+                            if mode == "bad-twice":
+                                with self.assertRaisesRegex(ValueError, "SDK verification failed"):
+                                    build.unpack_sdk({"sdk": sdk}, Path(mode))
+                                self.assertFalse(archive.exists())
+                                unpack.assert_not_called()
+                            else:
+                                build.unpack_sdk({"sdk": sdk}, Path(mode))
+                                self.assertEqual(archive.read_bytes(), b"complete")
+                                unpack.assert_called_once()
+                    finally:
+                        server.shutdown()
+                        thread.join()
+                self.assertEqual(requests, expected)
+                self.assertEqual(len(logs), len(requests))
+                for line in logs:
+                    self.assertRegex(line, r"^SDK attempt 127\.0\.0\.1/sdk offset=\d+ bytes=\d+ seconds=[.0-9]+ http=\d+ curl=\d+$")
+                if mode == "range":
+                    self.assertIn("offset=0 bytes=3 ", logs[0])
+                    self.assertIn("offset=3 bytes=5 ", logs[1])
         return None
 
     def test_selectors_match_distribution_release_and_optional_architecture(self):

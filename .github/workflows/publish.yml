@@ -31,6 +31,8 @@ jobs:
           CORECI_CALLBACK_SECRET: ${{ secrets.CORECI_CALLBACK_SECRET }}
         run: python3 tools/common.py claim publications
       - if: steps.claim.outputs.accepted == 'true'
+        uses: ./.github/actions/sdk-cache
+      - if: steps.claim.outputs.accepted == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y rpm createrepo-c zstd
