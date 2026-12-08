@@ -11,7 +11,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 from common import (COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, digest, fetch, matches, positive, read_json,
-                    release, require, resolved_packages, retry, run, write_json)
+                    release, require, resolved_packages, run, write_json)
 from metadata import metadata
 
 WORK = Path("work")
@@ -101,12 +101,22 @@ def base_setup(target):
 
 def unpack_sdk(target, directory):
     sdk = target["sdk"]
-    archive = directory.with_suffix(".tar.zst")
-    retry(lambda: fetch(sdk["url"], archive, sdk=True), lambda code: code in (408, 429) or 500 <= code < 600)
-    require(digest(archive) == sdk["sha256"], "SDK SHA256 mismatch")
+    archive = Path(os.environ.get("SDK_ARCHIVE", directory.with_suffix(".tar.zst")))
+    if not archive.is_file() or digest(archive) != sdk["sha256"]:
+        partial = archive.with_suffix(".partial")
+        for _ in range(2):
+            length = subprocess.check_output([Path(__file__).with_name("download-sdk"), partial], input=sdk["url"] + "\n", text=True).strip()
+            if (not length or partial.stat().st_size == int(length)) and digest(partial) == sdk["sha256"]:
+                partial.replace(archive)
+                break
+            partial.unlink()
+            print("SDK length or SHA-256 mismatch", flush=True)
+        else:
+            raise ValueError("SDK verification failed twice")
     directory.mkdir()
     run("tar", "--zstd", "-xf", str(archive), "-C", str(directory), "--strip-components=1")
-    archive.unlink()
+    if "SDK_ARCHIVE" not in os.environ:
+        archive.unlink()
     return None
 
 
@@ -119,10 +129,6 @@ def openwrt_setup(target):
         require(digest(path) == package["sha256"], "runtime bootstrap SHA256 mismatch")
     (directory / ".config").write_text("CONFIG_ALL_NONSHARED=n\nCONFIG_ALL_KMODS=n\nCONFIG_SIGNED_PACKAGES=n\n")
     return None
-
-
-def prepare_feeds(feeds):
-    return builder("sh", "-ec", 'cd /work/sdk; ./scripts/feeds update -a; ./scripts/feeds install "$@"', "sh", *sorted(feeds))
 
 
 def package_outputs(package, family):
@@ -261,7 +267,8 @@ def build(inputs):
                     declare(unit)
                 checkout(unit)
                 hook(unit, target, declarations[package]["build"]["openwrt_register"], dependencies[package])
-            prepare_feeds({p for declared in declarations.values() for p in resolved_packages(declared, target)})
+            feeds = {p for declared in declarations.values() for p in resolved_packages(declared, target)}
+            builder("sh", "-ec", 'cd /work/sdk; ./scripts/feeds update -a; ./scripts/feeds install "$@"', "sh", *sorted(feeds))
             staging = time.monotonic()
             exact_dependencies(inputs)
             for unit in closure:

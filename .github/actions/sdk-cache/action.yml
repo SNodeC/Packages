@@ -1,0 +1,23 @@
+name: Cache the verified OpenWrt SDK archive
+description: Share a verified SDK across build and publication jobs on this branch
+runs:
+  using: composite
+  steps:
+    - id: identity
+      shell: bash
+      run: |
+        if jq -e 'has("publication")' .document >/dev/null; then
+          sdk=$(jq -ce '.apk_signing_sdk as $id | .targets[] | select(.id == $id) | .sdk' ci/targets.json)
+        else
+          sdk=$(jq -c '.target.sdk // empty' .document)
+        fi
+        if [[ -n $sdk ]]; then
+          identity=$(jq -ce '[.url, .sha256]' <<< "$sdk" | sha256sum)
+          echo "key=openwrt-sdk-${identity%% *}" >> "$GITHUB_OUTPUT"
+          echo "SDK_ARCHIVE=$RUNNER_TEMP/openwrt-sdk.tar.zst" >> "$GITHUB_ENV"
+        fi
+    - if: steps.identity.outputs.key != ''
+      uses: actions/cache@v4
+      with:
+        path: ${{ runner.temp }}/openwrt-sdk.tar.zst
+        key: ${{ steps.identity.outputs.key }}

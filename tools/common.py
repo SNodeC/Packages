@@ -5,6 +5,7 @@ import hmac
 import json
 import os
 import re
+import shutil
 import subprocess
 import time
 from http.client import IncompleteRead
@@ -58,17 +59,9 @@ def write_json(path, data):
     return None
 
 
-def fetch(url, destination, *, sdk=False):
-    with Path(destination).open("wb") as stream:
-        started = time.monotonic()
-        try:
-            with urlopen(url, timeout=120 if sdk else 60) as response:
-                for block in iter(lambda: response.read1(1024 * 1024), b""):
-                    stream.write(block)
-        finally:
-            if sdk:
-                uri = urlsplit(url)
-                print(f"SDK attempt {uri.hostname}{uri.path} {time.monotonic() - started:.2f}s {stream.tell()} bytes", flush=True)
+def fetch(url, destination):
+    with urlopen(url, timeout=60) as response, Path(destination).open("wb") as stream:
+        shutil.copyfileobj(response, stream)
     return None
 
 
