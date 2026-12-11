@@ -12,6 +12,7 @@ from contextlib import chdir
 from textwrap import dedent
 from pathlib import Path
 from unittest.mock import Mock, patch
+from urllib.parse import parse_qs
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -146,10 +147,33 @@ class WorkflowTests(unittest.TestCase):
         runner = dict(runner_arch="RISCV64")
         target = dict(id="fixture-riscv64", runner="fixture-riscv")
         catalog = dict(runners={"fixture-riscv": runner}, targets=[target])
-        self.assertIn("""fromJSON('{"fixture-riscv64":"fixture-riscv"}')[inputs.target]""", routes(catalog))
+        self.assertIn("""fromJSON('{"fixture-riscv64":"fixture-riscv"}')[inputs.target] || 'ubuntu-24.04'""", routes(catalog))
         target["id"] = "invalid'target"
         with self.assertRaisesRegex(ValueError, "invalid catalog runner route"):
             routes(catalog)
+        return None
+
+    def test_unknown_target_reaches_final_report(self):
+        target = dict(json.loads((ROOT / "ci/targets.json").read_text())["targets"][0], id="retired-target")
+        Path("ci").mkdir()
+        shutil.copy(ROOT / "ci/targets.json", "ci/targets.json")
+        Path(".document").write_text(json.dumps(dict(contract="Y", target=target)))
+        environment = dict(os.environ, BUILD_TARGET=target["id"], RUNNER_ARCH="X64", GITHUB_ENV="job.env")
+        result = subprocess.run([sys.executable, ROOT / "tools/build.py"], env=environment, capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("unknown target", result.stderr.lower())
+        self.assertFalse(Path("work").exists())
+        job = dict(line.split("=", 1) for line in Path("job.env").read_text().splitlines())
+        response = Mock(status=200, headers={}, read=lambda limit: b"")
+        with patch.dict(os.environ, JOB_STATUS="failure", **job), patch.object(sys, "argv", ["common.py", "finished", "requests"]), \
+                patch("urllib.request.OpenerDirector.open") as send:
+            send.return_value.__enter__.return_value = response
+            runpy.run_path(str(ROOT / "tools/common.py"), run_name="__main__")
+        request = send.call_args.args[0]
+        self.assertTrue(request.full_url.endswith("/requests/req1/report"))
+        fields = parse_qs(request.data.decode())
+        self.assertEqual(fields["outcome"], ["failed"])
+        self.assertEqual(fields["reason"], ["unknown target: retired-target"])
         return None
 
     def test_archive_keyring_is_verified_before_installation(self):

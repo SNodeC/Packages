@@ -43,7 +43,12 @@ def check_request(inputs):
             "invalid target")
     catalog = read_json("ci/targets.json")
     placement = next((entry for entry in catalog["targets"] if entry["id"] == target["id"]), None)
-    require(placement and target["id"] == os.environ["BUILD_TARGET"], "wrong build target")
+    require(target["id"] == os.environ["BUILD_TARGET"], "wrong build target")
+    if placement is None:
+        reason = "unknown target: " + target["id"]
+        with open(os.environ["GITHUB_ENV"], "a") as job:
+            job.write("BUILD_FAILURE_REASON=" + reason + "\n")
+        raise ValueError(reason)
     require(os.environ["RUNNER_ARCH"] == catalog["runners"][placement["runner"]]["runner_arch"], "wrong runner architecture")
     seen = set()
     for unit in [*inputs["closure"], inputs]:

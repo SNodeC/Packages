@@ -202,7 +202,6 @@ if __name__ == "__main__":
             job.write("accepted=" + str(accepted).lower() + "\n")
     elif action == "finished":
         status = os.environ["JOB_STATUS"]
-        kind = "cancelled" if status == "cancelled" else "workflow failed"
         artifact = os.environ.get("ARTIFACT_ID", "")
         checksum = os.environ.get("ARTIFACT_DIGEST", "")
         if status == "success" and artifact:
@@ -211,6 +210,6 @@ if __name__ == "__main__":
             workflow.report(outcome="built", artifact_id=artifact,
                             artifact_digest=checksum, inventory=Path("artifact/inventory.json").read_text(), timings=json.dumps(timings))
         else:
-            workflow.report(outcome="failed", reason=kind)
+            workflow.report(outcome="failed", reason="cancelled" if status == "cancelled" else os.environ.get("BUILD_FAILURE_REASON", "workflow failed"))
     else:
         raise ValueError("unknown workflow action")
