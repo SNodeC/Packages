@@ -1226,6 +1226,19 @@ Size: 1074
 SHA256: e0b693cbe32954fe48cc515cf0f79a08ff159fcb2b07f4998ba63294b9e3e4ec
 
 Architecture: amd64
+Depends: snodec-http-server-express-legacy-in (= 5.0.1-1~resolute), snodec-http-client (= 5.0.1-1~resolute), snodec-net-in-stream-tls (= 5.0.1-1~resolute), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-10~resolute
+Installed-Size: 2939
+Filename: pool/main/snodec-idp/ubuntu-resolute-amd64/snodec-idp-client-dev_2.1.0-10~resolute_amd64.deb
+Size: 661006
+SHA256: 278846b789d2abb248c15071a8e6cb53e76972f34b323e23bb831afc48b5910f
+
+Architecture: amd64
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~resolute), snodec-http-client (= 4.0.0-1~resolute), snodec-net-in-stream-tls (= 4.0.0-1~resolute), libssl-dev, nlohmann-json3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1302,6 +1315,19 @@ Installed-Size: 2939
 Filename: pool/main/snodec-idp/ubuntu-resolute-amd64/snodec-idp-client-dev_2.1.0-9~resolute_amd64.deb
 Size: 661004
 SHA256: e6b63d42829a0bda798b3b3a9790eca469dffccf66ca449a5dc8c3bfd805699f
+
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~resolute), snodec-core-socket (= 5.0.1-1~resolute), snodec-core-socket-stream (= 5.0.1-1~resolute), snodec-http (= 5.0.1-1~resolute), snodec-http-client (= 5.0.1-1~resolute), snodec-http-server (= 5.0.1-1~resolute), snodec-http-server-express (= 5.0.1-1~resolute), snodec-logger (= 5.0.1-1~resolute), snodec-net (= 5.0.1-1~resolute), snodec-net-in (= 5.0.1-1~resolute), snodec-net-in-stream-legacy (= 5.0.1-1~resolute), snodec-net-in-stream-tls (= 5.0.1-1~resolute), snodec-utils (= 5.0.1-1~resolute)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-10~resolute
+Installed-Size: 1022
+Filename: pool/main/snodec-idp/ubuntu-resolute-amd64/snodec-idp-example_2.1.0-10~resolute_amd64.deb
+Size: 380124
+SHA256: 51621eb050c855576d68791e9bb1dafd234a5b1658b4c1a8b9ef40b7f5ea8643
 
 Architecture: amd64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~resolute), snodec-core-socket (= 4.0.0-1~resolute), snodec-core-socket-stream (= 4.0.0-1~resolute), snodec-http (= 4.0.0-1~resolute), snodec-http-client (= 4.0.0-1~resolute), snodec-http-server (= 4.0.0-1~resolute), snodec-http-server-express (= 4.0.0-1~resolute), snodec-logger (= 4.0.0-1~resolute), snodec-net (= 4.0.0-1~resolute), snodec-net-in (= 4.0.0-1~resolute), snodec-net-in-stream-legacy (= 4.0.0-1~resolute), snodec-net-in-stream-tls (= 4.0.0-1~resolute), snodec-utils (= 4.0.0-1~resolute)
@@ -1382,6 +1408,19 @@ Size: 380118
 SHA256: 5a4cff8120897049863ddef5fddfcaefe89224dbef6e4f0d27a5d07db166e5e1
 
 Architecture: amd64
+Depends: snodec-idp-client-dev (= 2.1.0-10~resolute), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-10~resolute
+Installed-Size: 3109
+Filename: pool/main/snodec-idp/ubuntu-resolute-amd64/snodec-idp-server-dev_2.1.0-10~resolute_amd64.deb
+Size: 775106
+SHA256: d5b0bfc123b328cd9ac446ec08451ffda0509d566fca807bfaa1de15c88ae176
+
+Architecture: amd64
 Depends: snodec-idp-client-dev (= 2.1.0-4~resolute), libsqlite3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1458,6 +1497,19 @@ Installed-Size: 3109
 Filename: pool/main/snodec-idp/ubuntu-resolute-amd64/snodec-idp-server-dev_2.1.0-9~resolute_amd64.deb
 Size: 775104
 SHA256: cd1ad34635dd3ee3957cc841decf41d8605ede535b941c5bfbaba8a2566a4cbe
+
+Architecture: amd64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~resolute), snodec-core-socket (= 5.0.1-1~resolute), snodec-core-socket-stream (= 5.0.1-1~resolute), snodec-http (= 5.0.1-1~resolute), snodec-http-client (= 5.0.1-1~resolute), snodec-http-server (= 5.0.1-1~resolute), snodec-http-server-express (= 5.0.1-1~resolute), snodec-logger (= 5.0.1-1~resolute), snodec-net (= 5.0.1-1~resolute), snodec-net-in (= 5.0.1-1~resolute), snodec-net-in-stream-legacy (= 5.0.1-1~resolute), snodec-net-in-stream-tls (= 5.0.1-1~resolute), snodec-utils (= 5.0.1-1~resolute)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-10~resolute
+Installed-Size: 1882
+Filename: pool/main/snodec-idp/ubuntu-resolute-amd64/snodec-idp_2.1.0-10~resolute_amd64.deb
+Size: 734180
+SHA256: 489028413b0ffeefbb2fd89360779abf0639016c182b3ee71f1147300e53ed8e
 
 Architecture: amd64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~resolute), snodec-core-socket (= 4.0.0-1~resolute), snodec-core-socket-stream (= 4.0.0-1~resolute), snodec-http (= 4.0.0-1~resolute), snodec-http-client (= 4.0.0-1~resolute), snodec-http-server (= 4.0.0-1~resolute), snodec-http-server-express (= 4.0.0-1~resolute), snodec-logger (= 4.0.0-1~resolute), snodec-net (= 4.0.0-1~resolute), snodec-net-in (= 4.0.0-1~resolute), snodec-net-in-stream-legacy (= 4.0.0-1~resolute), snodec-net-in-stream-tls (= 4.0.0-1~resolute), snodec-utils (= 4.0.0-1~resolute)

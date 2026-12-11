@@ -1226,6 +1226,19 @@ Size: 1074
 SHA256: 10d77206424eaf19b607f76e76704e61e5596a665946edf9b89d6447bad451d2
 
 Architecture: arm64
+Depends: snodec-http-server-express-legacy-in (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-10~forky
+Installed-Size: 2718
+Filename: pool/main/snodec-idp/debian-forky-arm64/snodec-idp-client-dev_2.1.0-10~forky_arm64.deb
+Size: 585396
+SHA256: 53f7b29382da11239ebc2ac1be0010bbd48bb23719d751d3a57a9b4e5d8d49fb
+
+Architecture: arm64
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), libssl-dev, nlohmann-json3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1302,6 +1315,19 @@ Installed-Size: 2718
 Filename: pool/main/snodec-idp/debian-forky-arm64/snodec-idp-client-dev_2.1.0-9~forky_arm64.deb
 Size: 585392
 SHA256: 8b44a16db8cad63ada4204e18e3e60d48bb5a31c48a49f1ba585bc4bc6bd4821
+
+Architecture: arm64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~forky), snodec-core-socket (= 5.0.1-1~forky), snodec-core-socket-stream (= 5.0.1-1~forky), snodec-http (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-http-server (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), snodec-logger (= 5.0.1-1~forky), snodec-net (= 5.0.1-1~forky), snodec-net-in (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-utils (= 5.0.1-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-10~forky
+Installed-Size: 828
+Filename: pool/main/snodec-idp/debian-forky-arm64/snodec-idp-example_2.1.0-10~forky_arm64.deb
+Size: 304606
+SHA256: 0e8a75d6cf6dd4e7bb0d50ffa269106c0ef99f6ad8400d1468b5ed20ae03d2dd
 
 Architecture: arm64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
@@ -1382,6 +1408,19 @@ Size: 304604
 SHA256: ec3ec9783839b3a14023377e3e882ef53d7d6a3a32f5f51c6a0edda170ccd4ae
 
 Architecture: arm64
+Depends: snodec-idp-client-dev (= 2.1.0-10~forky), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-10~forky
+Installed-Size: 2649
+Filename: pool/main/snodec-idp/debian-forky-arm64/snodec-idp-server-dev_2.1.0-10~forky_arm64.deb
+Size: 657990
+SHA256: 71e9946e4042db2faa299f96edce1cfb0d6f58158436b06ec05c68f26d720692
+
+Architecture: arm64
 Depends: snodec-idp-client-dev (= 2.1.0-4~forky), libsqlite3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1458,6 +1497,19 @@ Installed-Size: 2649
 Filename: pool/main/snodec-idp/debian-forky-arm64/snodec-idp-server-dev_2.1.0-9~forky_arm64.deb
 Size: 657980
 SHA256: 826797ed7b6948fccbd41f41d3889194959e0e335baad3f8ceecfb0dcfc09901
+
+Architecture: arm64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~forky), snodec-core-socket (= 5.0.1-1~forky), snodec-core-socket-stream (= 5.0.1-1~forky), snodec-http (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-http-server (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), snodec-logger (= 5.0.1-1~forky), snodec-net (= 5.0.1-1~forky), snodec-net-in (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-utils (= 5.0.1-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-10~forky
+Installed-Size: 1364
+Filename: pool/main/snodec-idp/debian-forky-arm64/snodec-idp_2.1.0-10~forky_arm64.deb
+Size: 566924
+SHA256: aabc3fa25605d82034a3c13488bedd422e5161e486d6394918a25347ada5fc38
 
 Architecture: arm64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
