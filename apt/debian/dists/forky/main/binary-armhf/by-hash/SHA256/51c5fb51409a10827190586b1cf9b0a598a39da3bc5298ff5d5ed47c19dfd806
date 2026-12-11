@@ -363,6 +363,19 @@ Size: 941780
 SHA256: 9793b1944e568c6862427232c0b26a42bce4ac01ed3ef1069034abd61eaa76dd
 
 Architecture: armhf
+Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 5.0.0-1~forky), snodec-http-client (= 5.0.0-1~forky), snodec-net-in-stream-tls (= 5.0.0-1~forky), snodec-http-server-express-tls-in (= 5.0.0-1~forky), snodec-idp-client-dev (= 2.1.0-7~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.0-1~forky), snodec-core-socket (= 5.0.0-1~forky), snodec-core-socket-stream (= 5.0.0-1~forky), snodec-db-mariadb (= 5.0.0-1~forky), snodec-http (= 5.0.0-1~forky), snodec-http-client (= 5.0.0-1~forky), snodec-http-server (= 5.0.0-1~forky), snodec-http-server-express (= 5.0.0-1~forky), snodec-logger (= 5.0.0-1~forky), snodec-net (= 5.0.0-1~forky), snodec-net-in (= 5.0.0-1~forky), snodec-net-in-stream-legacy (= 5.0.0-1~forky), snodec-net-in-stream-tls (= 5.0.0-1~forky), snodec-utils (= 5.0.0-1~forky)
+Description: SNode.C package build orchestrator
+Maintainer: Volker Christian <me@vchrist.at>
+Package: core-ci
+Priority: optional
+Section: devel
+Version: 2.2.0-1~forky
+Installed-Size: 1783
+Filename: pool/main/core-ci/debian-forky-armhf/core-ci_2.2.0-1~forky_armhf.deb
+Size: 965238
+SHA256: 1a8c481adcba86096f2d320971a367a68f733941616078b7f7b391990c84c1f5
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -762,6 +775,19 @@ Size: 408530
 SHA256: 4b8994abc410da4438f67ca9aa06abeaa874ea18b4fbc39d9ed741f5befe57d9
 
 Architecture: armhf
+Depends: snodec-http-server-express-legacy-in (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-8~forky
+Installed-Size: 1810
+Filename: pool/main/snodec-idp/debian-forky-armhf/snodec-idp-client-dev_2.1.0-8~forky_armhf.deb
+Size: 408528
+SHA256: 1c632f1bbe5b51b7f104a38f625d1764dee504d02b4e4f447d8c33ef80f9697b
+
+Architecture: armhf
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -799,6 +825,19 @@ Installed-Size: 507
 Filename: pool/main/snodec-idp/debian-forky-armhf/snodec-idp-example_2.1.0-7~forky_armhf.deb
 Size: 202026
 SHA256: 3854577237648cc75528e3984fa802cec734a376bb9716bac494409fb3c55780
+
+Architecture: armhf
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~forky), snodec-core-socket (= 5.0.1-1~forky), snodec-core-socket-stream (= 5.0.1-1~forky), snodec-http (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-http-server (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), snodec-logger (= 5.0.1-1~forky), snodec-net (= 5.0.1-1~forky), snodec-net-in (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-utils (= 5.0.1-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-8~forky
+Installed-Size: 507
+Filename: pool/main/snodec-idp/debian-forky-armhf/snodec-idp-example_2.1.0-8~forky_armhf.deb
+Size: 202026
+SHA256: 08c0cab602c93f32d71c77b990a853f4512be8fe29ac404212ce1088676e3c03
 
 Architecture: armhf
 Depends: snodec-idp-client-dev (= 2.1.0-4~forky), libsqlite3-dev
@@ -840,6 +879,19 @@ Size: 608624
 SHA256: 8f120a3c8583ec10698ae6edbde89f84e6dd13823ff918f4eb54801249b0976a
 
 Architecture: armhf
+Depends: snodec-idp-client-dev (= 2.1.0-8~forky), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-8~forky
+Installed-Size: 1904
+Filename: pool/main/snodec-idp/debian-forky-armhf/snodec-idp-server-dev_2.1.0-8~forky_armhf.deb
+Size: 608622
+SHA256: a2dd155311c7584d89ec9db1451fa4dc55dabe22a760bf062a82c55e8e93f200
+
+Architecture: armhf
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -877,6 +929,19 @@ Installed-Size: 915
 Filename: pool/main/snodec-idp/debian-forky-armhf/snodec-idp_2.1.0-7~forky_armhf.deb
 Size: 454254
 SHA256: c3010b29a056713506cba486bc443425272faa9877e5bbc9b5e9747ea46617e4
+
+Architecture: armhf
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~forky), snodec-core-socket (= 5.0.1-1~forky), snodec-core-socket-stream (= 5.0.1-1~forky), snodec-http (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-http-server (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), snodec-logger (= 5.0.1-1~forky), snodec-net (= 5.0.1-1~forky), snodec-net-in (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-utils (= 5.0.1-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-8~forky
+Installed-Size: 915
+Filename: pool/main/snodec-idp/debian-forky-armhf/snodec-idp_2.1.0-8~forky_armhf.deb
+Size: 454260
+SHA256: ae70ed99b37edef54a989eba94d8f445c9cbcc4d3a3bfc5c14e823de6c6d41bb
 
 Architecture: armhf
 Depends: snodec-db-mariadb (= 4.0.0-1~forky), snodec-websocket-client (= 4.0.0-1~forky), snodec-websocket-server (= 4.0.0-1~forky), snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-mcp-client-http (= 4.0.0-1~forky), snodec-mcp-server-http (= 4.0.0-1~forky), snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-jsonrpc-client-websocket (= 4.0.0-1~forky), snodec-jsonrpc-server-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -921,6 +986,20 @@ Size: 4571956
 SHA256: 900c5a4211d09c45a62a5e98055a6465ac2c367e21d890c18392e9a4332dae59
 
 Architecture: armhf
+Depends: snodec-db-mariadb (= 5.0.1-1~forky), snodec-websocket-client (= 5.0.1-1~forky), snodec-websocket-server (= 5.0.1-1~forky), snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-net-un-stream-legacy (= 5.0.1-1~forky), snodec-net-rc-stream-legacy (= 5.0.1-1~forky), snodec-net-l2-stream-legacy (= 5.0.1-1~forky), snodec-net-in6-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-net-un-stream-tls (= 5.0.1-1~forky), snodec-net-rc-stream-tls (= 5.0.1-1~forky), snodec-net-l2-stream-tls (= 5.0.1-1~forky), snodec-net-in6-stream-tls (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), snodec-mcp-client-http (= 5.0.1-1~forky), snodec-mcp-server-http (= 5.0.1-1~forky), snodec-net-stdio-stream (= 5.0.1-1~forky), snodec-jsonrpc-client-websocket (= 5.0.1-1~forky), snodec-jsonrpc-server-websocket (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+ We install Applications
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-apps
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 12055
+Filename: pool/main/snodec/debian-forky-armhf/snodec-apps_5.0.1-1~forky_armhf.deb
+Size: 4571986
+SHA256: 775bb679fea8bdcdb806d8c146a099104fb458883a68575e0fa678a303a1ed04
+
+Architecture: armhf
 Depends: adduser
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -958,6 +1037,19 @@ Installed-Size: 12
 Filename: pool/main/snodec/debian-forky-armhf/snodec-common_5.0.0-1~forky_armhf.deb
 Size: 800
 SHA256: 89d88be0367a543966e15520856d6babf67460df447e2804a060af34b311c704
+
+Architecture: armhf
+Depends: adduser
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-common
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 12
+Filename: pool/main/snodec/debian-forky-armhf/snodec-common_5.0.1-1~forky_armhf.deb
+Size: 800
+SHA256: 30117faafa9b98b81ccbac46ffb218be9dc1b1c566a6ae5c298e074ce65915b9
 
 Architecture: armhf
 Depends: snodec-common (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
@@ -999,6 +1091,19 @@ Size: 222112
 SHA256: 212e47ae741c5e4945019a93c565d9b160848f7bc0f820e041b566fcaf8047a7
 
 Architecture: armhf
+Depends: snodec-common (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-control
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 395
+Filename: pool/main/snodec/debian-forky-armhf/snodec-control_5.0.1-1~forky_armhf.deb
+Size: 222112
+SHA256: 0a00843f6ad75dfc93ca5bddff3857bd95d31c9e138b47e8a8b5e55cef0d7259
+
+Architecture: armhf
 Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1036,6 +1141,19 @@ Installed-Size: 223
 Filename: pool/main/snodec/debian-forky-armhf/snodec-core-mux-epoll_5.0.0-1~forky_armhf.deb
 Size: 18906
 SHA256: 16e2668886a4ea148d7e9b697d6414ab6243581209eecf9b12e626b24f6299b3
+
+Architecture: armhf
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-epoll
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 223
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-mux-epoll_5.0.1-1~forky_armhf.deb
+Size: 18910
+SHA256: 71f3b2e19f3095f59a1e687628c5fa8cede9033ab5546e07414e444e241abd40
 
 Architecture: armhf
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -1080,6 +1198,19 @@ Architecture: armhf
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-poll
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 223
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-mux-poll_5.0.1-1~forky_armhf.deb
+Size: 11738
+SHA256: 8a7d4546a2e202538b29ef30935537c01112b1be74ceba238fc3fd449ba3565e
+
+Architecture: armhf
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-core-mux-select
 Priority: optional
 Section: devel
@@ -1114,6 +1245,19 @@ Installed-Size: 223
 Filename: pool/main/snodec/debian-forky-armhf/snodec-core-mux-select_5.0.0-1~forky_armhf.deb
 Size: 8698
 SHA256: 87b3431f203a3d09454624359ebd9e347b693af2c70047384109be660afe2240
+
+Architecture: armhf
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-select
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 223
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-mux-select_5.0.1-1~forky_armhf.deb
+Size: 8708
+SHA256: fce080fe8adb50fb42d8161c89675e18702905b86265b70bf4e357aa7e9c1fa0
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libstdc++6 (>= 13.1)
@@ -1155,6 +1299,19 @@ Size: 10080
 SHA256: 171ca904cf59d77aed163a7bd7568e86357491bf49d06b8438a8e0d5a4627ea4
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-legacy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 275
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket-stream-legacy_5.0.1-1~forky_armhf.deb
+Size: 10086
+SHA256: c11d1735aa4213464b07ef7a0cb7e54eeefd15e769ff737a3861e9e445e027d0
+
+Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1192,6 +1349,19 @@ Installed-Size: 496
 Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket-stream-stdio_5.0.0-1~forky_armhf.deb
 Size: 56952
 SHA256: f0b83df8271802dec66cfaf8bc707ef41f21864b865d669eaa9e0c14fdbd50d2
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-stdio
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 496
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket-stream-stdio_5.0.1-1~forky_armhf.deb
+Size: 56952
+SHA256: 6c0b548e3edec661249a08b2a3d194568cc6a75e77b54eb983ec35447f68b36f
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
@@ -1233,6 +1403,19 @@ Size: 56676
 SHA256: 3593c975bcf50517b475bb6d979996d9ef7d4200d205bf259ff94ee4705ae42a
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-tls
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 526
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket-stream-tls_5.0.1-1~forky_armhf.deb
+Size: 56684
+SHA256: e2ee1b9eb16344c60fbb4fc1e7961ecd241a543ab53262f4fdfa523700ed38f5
+
+Architecture: armhf
 Depends: snodec-core-socket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1270,6 +1453,19 @@ Installed-Size: 798
 Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket-stream_5.0.0-1~forky_armhf.deb
 Size: 87714
 SHA256: 96e0982058a167c68386c15dc41edfc67dec583475901dc729a249920876d438
+
+Architecture: armhf
+Depends: snodec-core-socket (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 798
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket-stream_5.0.1-1~forky_armhf.deb
+Size: 87712
+SHA256: b910df9f5c1badf069990026f2689e463000e208ba20879b8ddc532fcc834932
 
 Architecture: armhf
 Depends: snodec-core (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13)
@@ -1311,6 +1507,19 @@ Size: 12682
 SHA256: fce12e8d3dc1d14cd587bc619e54be6363d5a29d1cd67b2dc6438aacbfbe68de
 
 Architecture: armhf
+Depends: snodec-core (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 255
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core-socket_5.0.1-1~forky_armhf.deb
+Size: 12690
+SHA256: 7efcf9c7473f478c85eb10b5d74d318a916587e4d51114379d9d9f2c79de5c3f
+
+Architecture: armhf
 Depends: snodec-utils (= 4.0.0-1~forky), snodec-core-mux-epoll (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1348,6 +1557,19 @@ Installed-Size: 750
 Filename: pool/main/snodec/debian-forky-armhf/snodec-core_5.0.0-1~forky_armhf.deb
 Size: 108518
 SHA256: ab8b194bc80f17fbf1bdea46ad9b7730ea3a8fb36877a1260fd608ecd69ff414
+
+Architecture: armhf
+Depends: snodec-utils (= 5.0.1-1~forky), snodec-core-mux-epoll (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 750
+Filename: pool/main/snodec/debian-forky-armhf/snodec-core_5.0.1-1~forky_armhf.deb
+Size: 108534
+SHA256: e732f071444526930fc0b04bd2cf018d484b617dbf290df18a95e14e0aa5d26e
 
 Architecture: armhf
 Depends: snodec-core (= 4.0.0-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
@@ -1389,6 +1611,19 @@ Size: 43078
 SHA256: c3a71b02a4456bf0969a71b7e0b9358f9562a16fcb355f3d0d2b5bf9d7c750b6
 
 Architecture: armhf
+Depends: snodec-core (= 5.0.1-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-db-mariadb
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 512
+Filename: pool/main/snodec/debian-forky-armhf/snodec-db-mariadb_5.0.1-1~forky_armhf.deb
+Size: 43080
+SHA256: 40002324ebdb4deb93464d790244d7d82ac83e753d9907c691298b6ff37eda50
+
+Architecture: armhf
 Depends: snodec-http (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1426,6 +1661,19 @@ Installed-Size: 1223
 Filename: pool/main/snodec/debian-forky-armhf/snodec-http-client_5.0.0-1~forky_armhf.deb
 Size: 159134
 SHA256: 91a80e0f6368d040c23c8d9c3fa1852d4588c0318c072b3725b55fca89a45aab
+
+Architecture: armhf
+Depends: snodec-http (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-client
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1223
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-client_5.0.1-1~forky_armhf.deb
+Size: 159136
+SHA256: 4e02b9a5005fa29893b169826d46b90bee3b27bcd42740181a8bbd825435b138
 
 Architecture: armhf
 Depends: snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -1467,6 +1715,19 @@ Size: 45584
 SHA256: 778be6a536c6228ac59bd7b76a67561da723989956a93e4f263d4b870f69b59f
 
 Architecture: armhf
+Depends: snodec-net-in6-stream-legacy (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in6
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-legacy-in6_5.0.1-1~forky_armhf.deb
+Size: 45582
+SHA256: 3e67f24a5736e5c3f4ceded52cb6f0ea8a1b258159bc0be553a988f6d0a96ad4
+
+Architecture: armhf
 Depends: snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1504,6 +1765,19 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-legacy-in_5.0.0-1~forky_armhf.deb
 Size: 45564
 SHA256: f2bec6f70689edd790ad64c42a49b7c4c9d261cd735ff3eb347463e40ed201b2
+
+Architecture: armhf
+Depends: snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-legacy-in_5.0.1-1~forky_armhf.deb
+Size: 45570
+SHA256: cd3903dab964665a2a023ceea709970113bd93f39b454136eac7f5dceedd359c
 
 Architecture: armhf
 Depends: snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -1545,6 +1819,19 @@ Size: 45654
 SHA256: bbd3993b01d4288061283f08b1f42f015c60ea7dc509648210b2000b80cd984d
 
 Architecture: armhf
+Depends: snodec-net-rc-stream-legacy (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-rc
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-legacy-rc_5.0.1-1~forky_armhf.deb
+Size: 45666
+SHA256: e21efb2958214367207b162c87af9c96b61b618c3dc43712692e080bab097a37
+
+Architecture: armhf
 Depends: snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1582,6 +1869,19 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-legacy-un_5.0.0-1~forky_armhf.deb
 Size: 45626
 SHA256: 517c999a87400c9d8e68760b86228c850f591ae2fcb8245c59bb4a93fa20f62d
+
+Architecture: armhf
+Depends: snodec-net-un-stream-legacy (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-un
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-legacy-un_5.0.1-1~forky_armhf.deb
+Size: 45626
+SHA256: 0d0c86ef974d95cc707e7773eefbe99ea0d08805b87385ffd4368f35fe0c91c9
 
 Architecture: armhf
 Depends: snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -1623,6 +1923,19 @@ Size: 45486
 SHA256: 53a5e61cb4555d544253015f2b550a00d22115a8b1ea7e51e5134f56b898246c
 
 Architecture: armhf
+Depends: snodec-net-in6-stream-tls (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in6
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-tls-in6_5.0.1-1~forky_armhf.deb
+Size: 45484
+SHA256: 6064232a9d4103997bddbb00772c7c397999396aaa03dc99c7e1b8dad687ad6a
+
+Architecture: armhf
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1660,6 +1973,19 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-tls-in_5.0.0-1~forky_armhf.deb
 Size: 45422
 SHA256: 722d364184b6ce8dddef37f73b96e3cd18123cb501811dc1824a340ce10de678
+
+Architecture: armhf
+Depends: snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-tls-in_5.0.1-1~forky_armhf.deb
+Size: 45422
+SHA256: dbf8498d768a644a623c881605637f2946f7bd6bf279a8345c1b02e47f3a9f59
 
 Architecture: armhf
 Depends: snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -1701,6 +2027,19 @@ Size: 45564
 SHA256: 58d94b31500a0250c25bc9040dbb909e8a5f3015f83ed5eac4b107d3086c62ba
 
 Architecture: armhf
+Depends: snodec-net-rc-stream-tls (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-rc
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-tls-rc_5.0.1-1~forky_armhf.deb
+Size: 45562
+SHA256: 8a462fef067079bbd48d4a9ad973ca09ec2a4d63562f1cf70eb49ad98c823191
+
+Architecture: armhf
 Depends: snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1738,6 +2077,19 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-tls-un_5.0.0-1~forky_armhf.deb
 Size: 45510
 SHA256: 69af1b9e39aa629eb15c290aba60fd9760c2c7ec7ed655913e80d00eacb71747
+
+Architecture: armhf
+Depends: snodec-net-un-stream-tls (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-un
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express-tls-un_5.0.1-1~forky_armhf.deb
+Size: 45514
+SHA256: 1f6f195e3e21d7993a9b4beff5de2327ad8a30b35c9750409b052aae13ce97a3
 
 Architecture: armhf
 Depends: snodec-http-server (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -1779,6 +2131,19 @@ Size: 212168
 SHA256: 5033f8b8dc870e7911c1ee16c24de9871e3dedeeed34bc1d9c48f650619f7be5
 
 Architecture: armhf
+Depends: snodec-http-server (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1515
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server-express_5.0.1-1~forky_armhf.deb
+Size: 212160
+SHA256: 32eb08696c389dd9eb48b8f4f532306070ca3a0b633f1d836e819a4f4ab09015
+
+Architecture: armhf
 Depends: snodec-http (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1816,6 +2181,19 @@ Installed-Size: 934
 Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server_5.0.0-1~forky_armhf.deb
 Size: 124394
 SHA256: 1e78eeb4643d7680e40af0062ca923aa7ffa6cc99933bacc2ba71dedf2ccf52b
+
+Architecture: armhf
+Depends: snodec-http (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 934
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http-server_5.0.1-1~forky_armhf.deb
+Size: 124398
+SHA256: 4b391a92266fabefbb751fe02204baa99b18fa15227befde8135f929ed64d032
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
@@ -1857,6 +2235,19 @@ Size: 139786
 SHA256: e98cd5fc7e9db7392949aa07f1230c0883c90150faf5020f3800bb57be7a955a
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 910
+Filename: pool/main/snodec/debian-forky-armhf/snodec-http_5.0.1-1~forky_armhf.deb
+Size: 139782
+SHA256: 9ec61e6eadebb9f7f79bc65a0a03c8ba9e2f16bac01ccdaaed2daa417807f558
+
+Architecture: armhf
 Depends: snodec-websocket-client (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1894,6 +2285,19 @@ Installed-Size: 250
 Filename: pool/main/snodec/debian-forky-armhf/snodec-jsonrpc-client-websocket_5.0.0-1~forky_armhf.deb
 Size: 8466
 SHA256: 195a77e80a12ca44c1799f3b18b044d38c6b9a0368f0108847328212ca094d87
+
+Architecture: armhf
+Depends: snodec-websocket-client (= 5.0.1-1~forky), snodec-jsonrpc (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-client-websocket
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 250
+Filename: pool/main/snodec/debian-forky-armhf/snodec-jsonrpc-client-websocket_5.0.1-1~forky_armhf.deb
+Size: 8482
+SHA256: 8b2dde7ab301c57fec40038a873597187fabeedcb03c232f70c169e42a5c8a5d
 
 Architecture: armhf
 Depends: snodec-websocket-server (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -1935,6 +2339,19 @@ Size: 8444
 SHA256: 513ae119126d98931e7743602854b7ef6c582fc380eaa03fccef4e83b3ac974a
 
 Architecture: armhf
+Depends: snodec-websocket-server (= 5.0.1-1~forky), snodec-jsonrpc (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-server-websocket
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 250
+Filename: pool/main/snodec/debian-forky-armhf/snodec-jsonrpc-server-websocket_5.0.1-1~forky_armhf.deb
+Size: 8442
+SHA256: 287ef997d0923c6e79fcd10ecfea9e9315e94880084b64350db24d71a397d200
+
+Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1972,6 +2389,19 @@ Installed-Size: 675
 Filename: pool/main/snodec/debian-forky-armhf/snodec-jsonrpc_5.0.0-1~forky_armhf.deb
 Size: 91862
 SHA256: 27747f84cface5c50447f9c3a3e99df3bb64a64dbea380d4110bc7998ecbdba7
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 675
+Filename: pool/main/snodec/debian-forky-armhf/snodec-jsonrpc_5.0.1-1~forky_armhf.deb
+Size: 91858
+SHA256: b445b8b2f07bb0a8489d1c8bbe3bbdc039e8deab8532e5765a27334259068110
 
 Architecture: armhf
 Depends: snodec-common (= 4.0.0-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2013,6 +2443,19 @@ Size: 195004
 SHA256: 43c6214788043b777791a9c9db5c3d3a19878c2c428f5d3c3ff6c33ff9f93dc7
 
 Architecture: armhf
+Depends: snodec-common (= 5.0.1-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-logger
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1251
+Filename: pool/main/snodec/debian-forky-armhf/snodec-logger_5.0.1-1~forky_armhf.deb
+Size: 195012
+SHA256: 90b992bc9315c999aa2f0480d73d6cba132d12a24600495ca57945faca1b567a
+
+Architecture: armhf
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-mcp-client (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2050,6 +2493,19 @@ Installed-Size: 1438
 Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp-client-http_5.0.0-1~forky_armhf.deb
 Size: 137960
 SHA256: 7d8f86d92ff1bf336b5027342d55d467287449d1fbe327fedb5284945eac6eea
+
+Architecture: armhf
+Depends: snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-mcp-client (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client-http
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1438
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp-client-http_5.0.1-1~forky_armhf.deb
+Size: 137952
+SHA256: 6eb9c7c1c90f06f62d42ad0c78bd594277da08e3b480ffaeb56045cb9d000a76
 
 Architecture: armhf
 Depends: snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), snodec-mcp (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2091,6 +2547,19 @@ Size: 134984
 SHA256: 1107e59fedb85dcf4b99d0ec06f95449a3d11478ca4d7667287787275d77eb82
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), snodec-jsonrpc (= 5.0.1-1~forky), snodec-mcp (= 5.0.1-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 841
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp-client_5.0.1-1~forky_armhf.deb
+Size: 134984
+SHA256: bf3ac7f051651df2f82792e26d9265a28750c913f689faa6debee51c6921e363
+
+Architecture: armhf
 Depends: snodec-http-server-express (= 4.0.0-1~forky), snodec-mcp-server (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2128,6 +2597,19 @@ Installed-Size: 839
 Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp-server-http_5.0.0-1~forky_armhf.deb
 Size: 128198
 SHA256: e667ad119b68b9ae2d02c1432ab7be4374fc43e8c8be8678203dd7eaf60bc987
+
+Architecture: armhf
+Depends: snodec-http-server-express (= 5.0.1-1~forky), snodec-mcp-server (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server-http
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 839
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp-server-http_5.0.1-1~forky_armhf.deb
+Size: 128200
+SHA256: f91a954bd7634066017ab71e1a7585eb3b072ea4051d700cbb4fe7c45d92cfd4
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), snodec-mcp (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2169,6 +2651,19 @@ Size: 282798
 SHA256: e44ee05b8df55292fa0537b5421e31bfa9ecda81f9c59980bf706b4b2024bc4c
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), snodec-jsonrpc (= 5.0.1-1~forky), snodec-mcp (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1654
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp-server_5.0.1-1~forky_armhf.deb
+Size: 282796
+SHA256: a67bad9300ed7ca8a81b2ac0b5acc431d1e350a6f349ad204183b15daab29d85
+
+Architecture: armhf
 Depends: snodec-utils (= 4.0.0-1~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2206,6 +2701,19 @@ Installed-Size: 1652
 Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp_5.0.0-1~forky_armhf.deb
 Size: 298792
 SHA256: 3792cbe7e9630168b94fc3c1d30d3fd2feff5ea045d433cf24f3b4738adf284a
+
+Architecture: armhf
+Depends: snodec-utils (= 5.0.1-1~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1652
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mcp_5.0.1-1~forky_armhf.deb
+Size: 298804
+SHA256: 64d5945faa04cde25de2165d2d3d01d76d1155372c9aa57e180e15758579adde
 
 Architecture: armhf
 Depends: snodec-websocket-client (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -2247,6 +2755,19 @@ Size: 14334
 SHA256: 965557fe8edeed1659fda9bda68faa166e1aa6ce3f0f4420f56afd9c0f9b332c
 
 Architecture: armhf
+Depends: snodec-websocket-client (= 5.0.1-1~forky), snodec-mqtt-client (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client-websocket
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 258
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt-client-websocket_5.0.1-1~forky_armhf.deb
+Size: 14336
+SHA256: 94606ca5779daba1eba4c45282f13511d6762782b5bbf0793a30f8e61583d3b6
+
+Architecture: armhf
 Depends: snodec-mqtt (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2284,6 +2805,19 @@ Installed-Size: 677
 Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt-client_5.0.0-1~forky_armhf.deb
 Size: 77878
 SHA256: 46327211f904b0265ee6b71cad3775b0dedea8ddc387c1a7361925b579eb571c
+
+Architecture: armhf
+Depends: snodec-mqtt (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 677
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt-client_5.0.1-1~forky_armhf.deb
+Size: 77882
+SHA256: 82f6f492ccd993a5f9db8e092cbb6e9b87b781407cb46ea7208c6d11aa155932
 
 Architecture: armhf
 Depends: snodec-websocket-server (= 4.0.0-1~forky), snodec-mqtt-server (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -2325,6 +2859,19 @@ Size: 14344
 SHA256: 054dd891ca8b48f27276a6db69ae9ae39ade41159f68a9e79c71d7fdb3a0c51a
 
 Architecture: armhf
+Depends: snodec-websocket-server (= 5.0.1-1~forky), snodec-mqtt-server (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server-websocket
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 258
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt-server-websocket_5.0.1-1~forky_armhf.deb
+Size: 14344
+SHA256: 3d06b1900976387d97e292ecb3523b249d8f88143ecf71952f57c49a191f854f
+
+Architecture: armhf
 Depends: snodec-mqtt (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2362,6 +2909,19 @@ Installed-Size: 905
 Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt-server_5.0.0-1~forky_armhf.deb
 Size: 142942
 SHA256: 3fb866056a8fd46c233a3c7afed6648a5253c433bc85258de6a494fcc534585a
+
+Architecture: armhf
+Depends: snodec-mqtt (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 905
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt-server_5.0.1-1~forky_armhf.deb
+Size: 142954
+SHA256: ac48941721565827151f783da0682525f63522ebb6eb49d6f21b80c93ab20951
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -2403,6 +2963,19 @@ Size: 65586
 SHA256: 52cc6646d0eec3ca1c02b0cb2afc6a8fcffcdc188ed7aa36f2a89973e6586a67
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 566
+Filename: pool/main/snodec/debian-forky-armhf/snodec-mqtt_5.0.1-1~forky_armhf.deb
+Size: 65588
+SHA256: 1349515732abd7568c5b730753e4b0c165bde57a081baeaa12c5264be3a11f7b
+
+Architecture: armhf
 Depends: snodec-net-in-phy (= 4.0.0-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2440,6 +3013,19 @@ Installed-Size: 259
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-phy-stream_5.0.0-1~forky_armhf.deb
 Size: 9190
 SHA256: 809a718205cdef3840b818a745da6f27d410b016f33e9228d97686afc3b3ff46
+
+Architecture: armhf
+Depends: snodec-net-in-phy (= 5.0.1-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 259
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-phy-stream_5.0.1-1~forky_armhf.deb
+Size: 9198
+SHA256: b44918f41c15e7c0f62fd28ea6a27ed1ca30ad0aecc30fdf65f9421f8535f541
 
 Architecture: armhf
 Depends: snodec-net-in (= 4.0.0-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
@@ -2481,6 +3067,19 @@ Size: 9628
 SHA256: 7483fb7cb2f69bbc1219bbfd8e79df01e97c7efa017ea01d45fda336417829ff
 
 Architecture: armhf
+Depends: snodec-net-in (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 249
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-phy_5.0.1-1~forky_armhf.deb
+Size: 9628
+SHA256: bf836913adfd47fdbb878fdb0fd0ef4f33ae8063d079bae97f5cbce4279e4bfd
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2518,6 +3117,19 @@ Installed-Size: 1042
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-stream-legacy_5.0.0-1~forky_armhf.deb
 Size: 96590
 SHA256: f2c2f775466619e3ecc4e65869b6b97149e0de00eed97d95f4c4af36ee7e50a3
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-legacy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-stream-legacy_5.0.1-1~forky_armhf.deb
+Size: 96594
+SHA256: 07915f56fe349875f58ea186c1dc3d17ebe3282c5208054a9e5c9ea499ec000d
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -2559,6 +3171,19 @@ Size: 136146
 SHA256: 7341b31e522ad21d8d707024d4672d267c473f869256c6ce8190afcfe19ca8a6
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-net-in-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-tls
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1429
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-stream-tls_5.0.1-1~forky_armhf.deb
+Size: 136150
+SHA256: 41a2bec488de0e2ee76a085ef2b22488ff0377c6a818ded0094a8f4d32d46eb6
+
+Architecture: armhf
 Depends: snodec-net-in-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2596,6 +3221,19 @@ Installed-Size: 459
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-stream_5.0.0-1~forky_armhf.deb
 Size: 57748
 SHA256: fc4298f38e446101c45aa93101906b6be1067af7a4c6b95247bb8d6dc8ccb2c7
+
+Architecture: armhf
+Depends: snodec-net-in-phy-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 459
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in-stream_5.0.1-1~forky_armhf.deb
+Size: 57754
+SHA256: ad1e4105ac71029fb8f5849ac0faa54569239051531cde24906ce5bbc94b96d0
 
 Architecture: armhf
 Depends: snodec-net-in6-phy (= 4.0.0-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
@@ -2637,6 +3275,19 @@ Size: 9146
 SHA256: b1d7bba059d191397ab83e341ac1798096be6526641e7a14819db0c3577ddd58
 
 Architecture: armhf
+Depends: snodec-net-in6-phy (= 5.0.1-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 259
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-phy-stream_5.0.1-1~forky_armhf.deb
+Size: 9152
+SHA256: 6086bb3c3b5df3fc582edd980761d16c98f91cfe142af1302603236abff906de
+
+Architecture: armhf
 Depends: snodec-net-in6 (= 4.0.0-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2674,6 +3325,19 @@ Installed-Size: 249
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-phy_5.0.0-1~forky_armhf.deb
 Size: 9666
 SHA256: 71030d84a8789947b692402175427809473bc151c1174ae80a38dfa5858c1bf2
+
+Architecture: armhf
+Depends: snodec-net-in6 (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 249
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-phy_5.0.1-1~forky_armhf.deb
+Size: 9674
+SHA256: 063e0ecbdd2447d29bd3610834dffe48c9e2cb5f943dafb03068d019163f5201
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2715,6 +3379,19 @@ Size: 96684
 SHA256: 797c72bba14e37b8b56251fb17b6c2d8ec3f444fa015d5a509e390ecb5e57d29
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-net-in6-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-legacy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-stream-legacy_5.0.1-1~forky_armhf.deb
+Size: 96692
+SHA256: 8c9d7d49513c9591a8de36cf1d86768c18009b989af0316aa7ffe6b56cf4fb8d
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2752,6 +3429,19 @@ Installed-Size: 1429
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-stream-tls_5.0.0-1~forky_armhf.deb
 Size: 136296
 SHA256: 653e2ab9d2c8095d632835e3b10c48cfaacaa810cf82eb66abf7d305002c5a5e
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-net-in6-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-tls
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1429
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-stream-tls_5.0.1-1~forky_armhf.deb
+Size: 136288
+SHA256: ca6b3fbd90bc2f5780eda745b424248003e2d0e0ed170f0e82f7ea12cd59287e
 
 Architecture: armhf
 Depends: snodec-net-in6-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2793,6 +3483,19 @@ Size: 58566
 SHA256: 221bbf18595860277c32cbfb24c1e54db7c35162cd62e6a63daecba37681d931
 
 Architecture: armhf
+Depends: snodec-net-in6-phy-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 459
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6-stream_5.0.1-1~forky_armhf.deb
+Size: 58572
+SHA256: b285d43678541fc3147571cd10ecae748c67892a52647a1aad220aaea40a50ca
+
+Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2830,6 +3533,19 @@ Installed-Size: 641
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6_5.0.0-1~forky_armhf.deb
 Size: 76258
 SHA256: 785f7a7d269eca3026672e703ba28ecb07732747c1028b6ed2453876b279b2dd
+
+Architecture: armhf
+Depends: snodec-net (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 641
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in6_5.0.1-1~forky_armhf.deb
+Size: 76272
+SHA256: d194da871000592076f38f6b4b614d2fe539574d77655add7c4b1490993d643b
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2871,6 +3587,19 @@ Size: 97352
 SHA256: 8cbbb955b7516a5c83a4380594d60c143098f1362210de9a4d315bf91464570a
 
 Architecture: armhf
+Depends: snodec-net (= 5.0.1-1~forky), libc6 (>= 2.38), libcares2 (>= 1.16.0), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 645
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-in_5.0.1-1~forky_armhf.deb
+Size: 97368
+SHA256: 612cbf11e934f1388f77269ef972829472925e293f35ac22ab51355fd4ec8bff
+
+Architecture: armhf
 Depends: snodec-net-l2-phy (= 4.0.0-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2908,6 +3637,19 @@ Installed-Size: 259
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-phy-stream_5.0.0-1~forky_armhf.deb
 Size: 9342
 SHA256: 68b07be627768f3d5df40ce6061a77310c23ff5b1e613ba32f790d76d2fd9c4e
+
+Architecture: armhf
+Depends: snodec-net-l2-phy (= 5.0.1-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 259
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-phy-stream_5.0.1-1~forky_armhf.deb
+Size: 9340
+SHA256: 29f08fde9a2f1dde7dba641a099f35ff51c7ed14e9acd6e4977e6ebaa6ef9ad6
 
 Architecture: armhf
 Depends: snodec-net-l2 (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
@@ -2949,6 +3691,19 @@ Size: 9202
 SHA256: 05b2b5869adcb28f86a2f11b5908bc7d91d582392dea9e8501729bc53d72a840
 
 Architecture: armhf
+Depends: snodec-net-l2 (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 249
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-phy_5.0.1-1~forky_armhf.deb
+Size: 9206
+SHA256: 5ce3786206701824e31e62365acf0b5a24c9ce04ed097516d33ea2db49a44c46
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2986,6 +3741,19 @@ Installed-Size: 1042
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-stream-legacy_5.0.0-1~forky_armhf.deb
 Size: 97386
 SHA256: 084af59116a706c28f8a1160194607359e3dcdef23c18ea22fd54f408b9498aa
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-net-l2-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-legacy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-stream-legacy_5.0.1-1~forky_armhf.deb
+Size: 97390
+SHA256: fc8e59d912ab7c9b3b0e67627c3f54786694f27a77eb545140b2848c438bab47
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -3027,6 +3795,19 @@ Size: 137284
 SHA256: d9ff5199cc1aff50936be3d9d6d49579e6b80fc79acc2ef82acb0fa72b8004dc
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-net-l2-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-tls
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1429
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-stream-tls_5.0.1-1~forky_armhf.deb
+Size: 137280
+SHA256: 6d4e1e5f6dd8cefa6948d12644deaf9c1d93d61c43b8b112b8b6dbcb8047bba2
+
+Architecture: armhf
 Depends: snodec-net-l2-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3064,6 +3845,19 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-stream_5.0.0-1~forky_armhf.deb
 Size: 37592
 SHA256: 6639793c5ff2e722394f1f530b7e3a6d5133c8afb4f7df758d4803f84d058a1d
+
+Architecture: armhf
+Depends: snodec-net-l2-phy-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2-stream_5.0.1-1~forky_armhf.deb
+Size: 37600
+SHA256: 77a17f12202af328b0d06fa4525caba9bda9e116429f50f30655fedd314df7a2
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3105,6 +3899,19 @@ Size: 106862
 SHA256: 8dd292351fd0f15da26568a36d2be318c5cd91edbae88df2b213551651aa2389
 
 Architecture: armhf
+Depends: snodec-net (= 5.0.1-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 834
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-l2_5.0.1-1~forky_armhf.deb
+Size: 106880
+SHA256: e4132703517fb330f64eb15c6bb69f3fdeff8dfb2b8c8abacdbb976b5b44e8c0
+
+Architecture: armhf
 Depends: snodec-net-rc-phy (= 4.0.0-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3142,6 +3949,19 @@ Installed-Size: 258
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-phy-stream_5.0.0-1~forky_armhf.deb
 Size: 9158
 SHA256: b9f60655b7aa5d16efde5d950152115fea6acf4118a6bd74696f91770d1750cc
+
+Architecture: armhf
+Depends: snodec-net-rc-phy (= 5.0.1-1~forky), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 258
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-phy-stream_5.0.1-1~forky_armhf.deb
+Size: 9160
+SHA256: 105db83ec0a2ce1ee68ae7a978515359548a442bb00854f91b4b51b48b5367e6
 
 Architecture: armhf
 Depends: snodec-net-rc (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
@@ -3183,6 +4003,19 @@ Size: 9178
 SHA256: c68ef0c56cf308bc88ac05e9c91dda6ad03b01437f231ea42cdff1711059e857
 
 Architecture: armhf
+Depends: snodec-net-rc (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 249
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-phy_5.0.1-1~forky_armhf.deb
+Size: 9184
+SHA256: e6ab8ff54bf91a60bea5b0c443ce84989631f3d81989fc08167d815f4c7ca519
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3220,6 +4053,19 @@ Installed-Size: 1042
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-stream-legacy_5.0.0-1~forky_armhf.deb
 Size: 97470
 SHA256: f2015bde150628f7602c32d05b7180286611cc3e833d9168e1be1ce4bdd2f823
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-net-rc-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-legacy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-stream-legacy_5.0.1-1~forky_armhf.deb
+Size: 97468
+SHA256: d0822840f191ead0802651c442cf7ec89542182a1f17e83a64b0621cc7a6324f
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -3261,6 +4107,19 @@ Size: 137340
 SHA256: 9bd0da933ca70fe3190a31bfc6dc60c0f79fded306e2af08155dabb44e0ced41
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-net-rc-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-tls
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1429
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-stream-tls_5.0.1-1~forky_armhf.deb
+Size: 137344
+SHA256: ddbb6fca815a66d14f68641843c1aff026b8035993e102ec35f991fec9b0cfff
+
+Architecture: armhf
 Depends: snodec-net-rc-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3298,6 +4157,19 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-stream_5.0.0-1~forky_armhf.deb
 Size: 37610
 SHA256: 147143959dc48b53eeaf2193c8e17f483587f5160fd81f72b506f0196f7e6764
+
+Architecture: armhf
+Depends: snodec-net-rc-phy-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 457
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc-stream_5.0.1-1~forky_armhf.deb
+Size: 37614
+SHA256: a8e09cc2534f5c2bebd4e8cdbab472aceb30bda2792b39f245d43c5ec04bd742
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3339,6 +4211,19 @@ Size: 106716
 SHA256: 7c365763406eba18c57db6c2ef5df3b505332e97163da10df82529fdc351cdf3
 
 Architecture: armhf
+Depends: snodec-net (= 5.0.1-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 834
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-rc_5.0.1-1~forky_armhf.deb
+Size: 106726
+SHA256: 8e65b49951064a6b716508451974d7929190fb9e410367d8b4986550476438e3
+
+Architecture: armhf
 Depends: snodec-net-stdio (= 4.0.0-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3376,6 +4261,19 @@ Installed-Size: 253
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-stdio-phy-stream_5.0.0-1~forky_armhf.deb
 Size: 11464
 SHA256: 680ff7aa7b5de818fcca4544cb2077d9df42ffbb115834eb7df9b43d58b2e087
+
+Architecture: armhf
+Depends: snodec-net-stdio (= 5.0.1-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-phy-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 253
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-stdio-phy-stream_5.0.1-1~forky_armhf.deb
+Size: 11474
+SHA256: 1b912f4e00cd7fc8f117e975683e53ac1b3a025c5d57abf791e735cbc7053bc7
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~forky), snodec-net-stdio-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3417,6 +4315,19 @@ Size: 61094
 SHA256: 0ae0f90def10d80e3fd67419ab8d5441fc3a0544efe928814dea9f28739652d4
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-stdio (= 5.0.1-1~forky), snodec-net-stdio-phy-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 647
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-stdio-stream_5.0.1-1~forky_armhf.deb
+Size: 61098
+SHA256: f7a5810f9b00c73ebddc5949dac9e41457171760e929f8d1a345a191bdf19aae
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3454,6 +4365,19 @@ Installed-Size: 644
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-stdio_5.0.0-1~forky_armhf.deb
 Size: 78494
 SHA256: b3eab08f4dc8985216106284bcd1fb9e716482e233d76b3ed51ae1098f165495
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-stdio (= 5.0.1-1~forky), snodec-net (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 644
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-stdio_5.0.1-1~forky_armhf.deb
+Size: 78506
+SHA256: 1503c88e956806d199d74d661808559a7aa18e1d138a7dd9fa250cfb4e32ea4f
 
 Architecture: armhf
 Depends: snodec-net-un-phy (= 4.0.0-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3495,6 +4419,19 @@ Size: 20708
 SHA256: 8b347efa6b80a853384cef8868cd405ffcf275ed86ce8e21b29c0f2d1655cb2e
 
 Architecture: armhf
+Depends: snodec-net-un-phy (= 5.0.1-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-dgram
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 247
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-dgram_5.0.1-1~forky_armhf.deb
+Size: 20710
+SHA256: 2d35381c2f7d86b8a1836030f5f56abdf562a23c924a51669e481f139f5f7ee0
+
+Architecture: armhf
 Depends: snodec-net-un-phy (= 4.0.0-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3532,6 +4469,19 @@ Installed-Size: 260
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-phy-stream_5.0.0-1~forky_armhf.deb
 Size: 25644
 SHA256: 000c2f83b7939290729bce78ddc50144f6c8082ff2a06a8bc02e3bbd9c812588
+
+Architecture: armhf
+Depends: snodec-net-un-phy (= 5.0.1-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 260
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-phy-stream_5.0.1-1~forky_armhf.deb
+Size: 25640
+SHA256: 25ee820f322629e2101982907ef0a71dde754d37e726cc1c8480e48bd340c553
 
 Architecture: armhf
 Depends: snodec-net-un (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
@@ -3573,6 +4523,19 @@ Size: 12724
 SHA256: 5c569b4d220ca8d94cd54f450df7f89e451e0a5e20ece2a4e092b987e153a729
 
 Architecture: armhf
+Depends: snodec-net-un (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 268
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-phy_5.0.1-1~forky_armhf.deb
+Size: 12728
+SHA256: 241b98861c423693cbd712c17feeaa9aead46329b1f1283096993390acf05a26
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3610,6 +4573,19 @@ Installed-Size: 1042
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-stream-legacy_5.0.0-1~forky_armhf.deb
 Size: 96446
 SHA256: 643348c569c93ce169dff935c0f6c980ad66f4ccb2c057c5059a811760857325
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-net-un-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-legacy
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-stream-legacy_5.0.1-1~forky_armhf.deb
+Size: 96452
+SHA256: fabb46b3c52e767577c075df2569d42e944fcd961a7b82ca030c31155e2636bf
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-un-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -3651,6 +4627,19 @@ Size: 136902
 SHA256: b03c4c62f27ffa372fe105055aad55ac6d525157db67bafbe5c9cfdf97e9f193
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-net-un-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-tls
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1429
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-stream-tls_5.0.1-1~forky_armhf.deb
+Size: 136900
+SHA256: a9d4aebb103329504b9ceb97a7bf837e1071305410890598116e4fa68ca8038b
+
+Architecture: armhf
 Depends: snodec-net-un-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3688,6 +4677,19 @@ Installed-Size: 455
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-stream_5.0.0-1~forky_armhf.deb
 Size: 37470
 SHA256: f4a8b3ea04c198b3ea328ca682dd2bfc0b51852eac7793c1bb37d3331edcec1f
+
+Architecture: armhf
+Depends: snodec-net-un-phy-stream (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 455
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un-stream_5.0.1-1~forky_armhf.deb
+Size: 37468
+SHA256: 23ef27ff920bb784ed5cfd21a131e1186dd4ab86af037395058e8f1ca6c009a0
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3729,6 +4731,19 @@ Size: 61542
 SHA256: 183448bfb884f69db74d0ff1df59d9dbbf6c06d6222fe0f8c4f6083d6cb5b76b
 
 Architecture: armhf
+Depends: snodec-net (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 449
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net-un_5.0.1-1~forky_armhf.deb
+Size: 61560
+SHA256: 6c82dc0c6191eb9d02ae561effd63c2f4915ea2281489940e3d3ed298782b97e
+
+Architecture: armhf
 Depends: snodec-core-socket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3766,6 +4781,19 @@ Installed-Size: 1194
 Filename: pool/main/snodec/debian-forky-armhf/snodec-net_5.0.0-1~forky_armhf.deb
 Size: 159484
 SHA256: ee1fb9f387d724cc1abe6f46bc41593599a4b550f99694e8f38e5ec1a8bc3f5c
+
+Architecture: armhf
+Depends: snodec-core-socket (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 1194
+Filename: pool/main/snodec/debian-forky-armhf/snodec-net_5.0.1-1~forky_armhf.deb
+Size: 159500
+SHA256: 897847fb69f151dc02f26f7578f793f1e27e069e0dc878026aa471df90b69b36
 
 Architecture: armhf
 Depends: snodec-logger (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3807,6 +4835,19 @@ Size: 368028
 SHA256: 361ca750239e3777d1ba8ad8299b5abe7b930f536829fca01be9c3cb2e13ae4e
 
 Architecture: armhf
+Depends: snodec-logger (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-utils
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 2121
+Filename: pool/main/snodec/debian-forky-armhf/snodec-utils_5.0.1-1~forky_armhf.deb
+Size: 368026
+SHA256: 880093aae47c637d7c977ea720dbe426c539c25668db90e755893e4f98dbea0d
+
+Architecture: armhf
 Depends: snodec-http-client (= 4.0.0-1~forky), snodec-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3844,6 +4885,19 @@ Installed-Size: 468
 Filename: pool/main/snodec/debian-forky-armhf/snodec-websocket-client_5.0.0-1~forky_armhf.deb
 Size: 58302
 SHA256: fb54200f12ef80fa148237156d46cfacd69ad93f96aa7def6671d67d6432b1df
+
+Architecture: armhf
+Depends: snodec-http-client (= 5.0.1-1~forky), snodec-websocket (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-client
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 468
+Filename: pool/main/snodec/debian-forky-armhf/snodec-websocket-client_5.0.1-1~forky_armhf.deb
+Size: 58300
+SHA256: fb7afeab4f945e658be2dd40d5d6a552fc5fa53027f25598d89e77f06218c5be
 
 Architecture: armhf
 Depends: snodec-http-server (= 4.0.0-1~forky), snodec-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3885,6 +4939,19 @@ Size: 64184
 SHA256: 691c20dad4e9bc66840621cab18cbb11a7a863128df5c859425e73e079f0afb4
 
 Architecture: armhf
+Depends: snodec-http-server (= 5.0.1-1~forky), snodec-websocket (= 5.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-server
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 473
+Filename: pool/main/snodec/debian-forky-armhf/snodec-websocket-server_5.0.1-1~forky_armhf.deb
+Size: 64184
+SHA256: e26594ff86c1d2a29a283917145aa9c674a9c01531e259a3ef931d6477496180
+
+Architecture: armhf
 Depends: snodec-utils (= 4.0.0-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3924,6 +4991,19 @@ Size: 22296
 SHA256: 5e659d0ee853361e676e462f23635068a97a18155c0f84372d2a18dba0adfba5
 
 Architecture: armhf
+Depends: snodec-utils (= 5.0.1-1~forky), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 322
+Filename: pool/main/snodec/debian-forky-armhf/snodec-websocket_5.0.1-1~forky_armhf.deb
+Size: 22296
+SHA256: 4d43bd4b7bcd16e663340dfbec0451a33963f2990d326f301cb8d6c0f193bc48
+
+Architecture: armhf
 Depends: snodec-websocket-server (= 4.0.0-1~forky), snodec-websocket-client (= 4.0.0-1~forky), snodec-websocket (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream (= 4.0.0-1~forky), snodec-net-un-phy-stream (= 4.0.0-1~forky), snodec-net-un-phy (= 4.0.0-1~forky), snodec-net-un-dgram (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-net-stdio-phy-stream (= 4.0.0-1~forky), snodec-net-stdio (= 4.0.0-1~forky), snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream (= 4.0.0-1~forky), snodec-net-rc-phy-stream (= 4.0.0-1~forky), snodec-net-rc-phy (= 4.0.0-1~forky), snodec-net-rc (= 4.0.0-1~forky), snodec-net-l2-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream (= 4.0.0-1~forky), snodec-net-l2-phy-stream (= 4.0.0-1~forky), snodec-net-l2-phy (= 4.0.0-1~forky), snodec-net-l2 (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-phy-stream (= 4.0.0-1~forky), snodec-net-in6-phy (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-phy-stream (= 4.0.0-1~forky), snodec-net-in-phy (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-mqtt-server-websocket (= 4.0.0-1~forky), snodec-mqtt-server (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mcp-server-http (= 4.0.0-1~forky), snodec-mcp-server (= 4.0.0-1~forky), snodec-mcp-client-http (= 4.0.0-1~forky), snodec-mcp-client (= 4.0.0-1~forky), snodec-mcp (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-jsonrpc-server-websocket (= 4.0.0-1~forky), snodec-jsonrpc-client-websocket (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), snodec-http-server-express-tls-un (= 4.0.0-1~forky), snodec-http-server-express-tls-rc (= 4.0.0-1~forky), snodec-http-server-express-tls-in6 (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-http-server-express-legacy-un (= 4.0.0-1~forky), snodec-http-server-express-legacy-rc (= 4.0.0-1~forky), snodec-http-server-express-legacy-in6 (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-db-mariadb (= 4.0.0-1~forky), snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-core-socket-stream-stdio (= 4.0.0-1~forky), snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-mux-select (= 4.0.0-1~forky), snodec-core-mux-poll (= 4.0.0-1~forky), snodec-core-mux-epoll (= 4.0.0-1~forky), snodec-core (= 4.0.0-1~forky), snodec-control (= 4.0.0-1~forky), snodec-common (= 4.0.0-1~forky), snodec-apps (= 4.0.0-1~forky)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3961,4 +5041,17 @@ Installed-Size: 17
 Filename: pool/main/snodec/debian-forky-armhf/snodec_5.0.0-1~forky_armhf.deb
 Size: 1338
 SHA256: 3256f0caaad54bcd9a3c4321e47d4762ec20f0e82781d4b902f7d87a8ce20ec9
+
+Architecture: armhf
+Depends: snodec-websocket-server (= 5.0.1-1~forky), snodec-websocket-client (= 5.0.1-1~forky), snodec-websocket (= 5.0.1-1~forky), snodec-utils (= 5.0.1-1~forky), snodec-net-un-stream-tls (= 5.0.1-1~forky), snodec-net-un-stream-legacy (= 5.0.1-1~forky), snodec-net-un-stream (= 5.0.1-1~forky), snodec-net-un-phy-stream (= 5.0.1-1~forky), snodec-net-un-phy (= 5.0.1-1~forky), snodec-net-un-dgram (= 5.0.1-1~forky), snodec-net-un (= 5.0.1-1~forky), snodec-net-stdio-stream (= 5.0.1-1~forky), snodec-net-stdio-phy-stream (= 5.0.1-1~forky), snodec-net-stdio (= 5.0.1-1~forky), snodec-net-rc-stream-tls (= 5.0.1-1~forky), snodec-net-rc-stream-legacy (= 5.0.1-1~forky), snodec-net-rc-stream (= 5.0.1-1~forky), snodec-net-rc-phy-stream (= 5.0.1-1~forky), snodec-net-rc-phy (= 5.0.1-1~forky), snodec-net-rc (= 5.0.1-1~forky), snodec-net-l2-stream-tls (= 5.0.1-1~forky), snodec-net-l2-stream-legacy (= 5.0.1-1~forky), snodec-net-l2-stream (= 5.0.1-1~forky), snodec-net-l2-phy-stream (= 5.0.1-1~forky), snodec-net-l2-phy (= 5.0.1-1~forky), snodec-net-l2 (= 5.0.1-1~forky), snodec-net-in6-stream-tls (= 5.0.1-1~forky), snodec-net-in6-stream-legacy (= 5.0.1-1~forky), snodec-net-in6-stream (= 5.0.1-1~forky), snodec-net-in6-phy-stream (= 5.0.1-1~forky), snodec-net-in6-phy (= 5.0.1-1~forky), snodec-net-in6 (= 5.0.1-1~forky), snodec-net-in-stream-tls (= 5.0.1-1~forky), snodec-net-in-stream-legacy (= 5.0.1-1~forky), snodec-net-in-stream (= 5.0.1-1~forky), snodec-net-in-phy-stream (= 5.0.1-1~forky), snodec-net-in-phy (= 5.0.1-1~forky), snodec-net-in (= 5.0.1-1~forky), snodec-net (= 5.0.1-1~forky), snodec-mqtt-server-websocket (= 5.0.1-1~forky), snodec-mqtt-server (= 5.0.1-1~forky), snodec-mqtt-client-websocket (= 5.0.1-1~forky), snodec-mqtt-client (= 5.0.1-1~forky), snodec-mqtt (= 5.0.1-1~forky), snodec-mcp-server-http (= 5.0.1-1~forky), snodec-mcp-server (= 5.0.1-1~forky), snodec-mcp-client-http (= 5.0.1-1~forky), snodec-mcp-client (= 5.0.1-1~forky), snodec-mcp (= 5.0.1-1~forky), snodec-logger (= 5.0.1-1~forky), snodec-jsonrpc-server-websocket (= 5.0.1-1~forky), snodec-jsonrpc-client-websocket (= 5.0.1-1~forky), snodec-jsonrpc (= 5.0.1-1~forky), snodec-http-server-express-tls-un (= 5.0.1-1~forky), snodec-http-server-express-tls-rc (= 5.0.1-1~forky), snodec-http-server-express-tls-in6 (= 5.0.1-1~forky), snodec-http-server-express-tls-in (= 5.0.1-1~forky), snodec-http-server-express-legacy-un (= 5.0.1-1~forky), snodec-http-server-express-legacy-rc (= 5.0.1-1~forky), snodec-http-server-express-legacy-in6 (= 5.0.1-1~forky), snodec-http-server-express-legacy-in (= 5.0.1-1~forky), snodec-http-server-express (= 5.0.1-1~forky), snodec-http-server (= 5.0.1-1~forky), snodec-http-client (= 5.0.1-1~forky), snodec-http (= 5.0.1-1~forky), snodec-db-mariadb (= 5.0.1-1~forky), snodec-core-socket-stream-tls (= 5.0.1-1~forky), snodec-core-socket-stream-stdio (= 5.0.1-1~forky), snodec-core-socket-stream-legacy (= 5.0.1-1~forky), snodec-core-socket-stream (= 5.0.1-1~forky), snodec-core-socket (= 5.0.1-1~forky), snodec-core-mux-select (= 5.0.1-1~forky), snodec-core-mux-poll (= 5.0.1-1~forky), snodec-core-mux-epoll (= 5.0.1-1~forky), snodec-core (= 5.0.1-1~forky), snodec-control (= 5.0.1-1~forky), snodec-common (= 5.0.1-1~forky), snodec-apps (= 5.0.1-1~forky)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec
+Priority: optional
+Section: devel
+Version: 5.0.1-1~forky
+Installed-Size: 17
+Filename: pool/main/snodec/debian-forky-armhf/snodec_5.0.1-1~forky_armhf.deb
+Size: 1338
+SHA256: 7a0be49f3e522c0ae0ba576b63e1ef4f28dbe6c6df6fbdef7dfa4300673765b3
 
