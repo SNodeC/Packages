@@ -1303,6 +1303,23 @@ Filename: snodec-apps_5.0.1-r1_mips_24kc.ipk
 Size: 6908051
 SHA256sum: 5a763849a216f4a62ecc24b978c1eae85d6d082060d66bc647afd9afe614cade
 
+Package: snodec-apps
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in-stream-legacy, snodec-net-in-stream-tls, snodec-net-in6-stream-legacy, snodec-net-in6-stream-tls, snodec-net-l2-stream-legacy, snodec-net-l2-stream-tls, snodec-net-rc-stream-legacy, snodec-net-rc-stream-tls, snodec-net-un-stream-legacy, snodec-net-un-stream-tls, snodec-http-server-express, snodec-http-client, snodec-websocket-server, snodec-websocket-client, snodec-mqtt-server, snodec-mqtt-client, snodec-db-mariadb, snodec-mcp-server-http, snodec-mcp-client-http, snodec-net-stdio-stream, snodec-jsonrpc-server-websocket, snodec-jsonrpc-client-websocket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 22906880
+Description:  This package contains all demo applications of SNode.C.
+Filename: snodec-apps_6.0.0-r1_mips_24kc.ipk
+Size: 6909305
+SHA256sum: bea1ec6f7ce05635e3c9f5fd48cb15e3ee891d23d23612560a1fc184afbcdbac
+
 Package: snodec-common
 Version: 2.1.2-r2
 Depends: libc, libstdcpp6
@@ -1483,6 +1500,26 @@ Filename: snodec-common_5.0.1-r1_mips_24kc.ipk
 Size: 1094
 SHA256sum: b023aec4872a0f1e495c5a6294e0c25cd032ef52f6fd40f46e16bba5e104cb36
 
+Package: snodec-common
+Version: 6.0.0-r1
+Depends: libc, libstdcpp6
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+Require-User: snodec:snodec
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 10240
+Description:  SNode.C is a very simple to use lightweight highly extendable event
+ driven layer-based framework for network applications in the spirit
+ of node.js written entirely in C++.
+Filename: snodec-common_6.0.0-r1_mips_24kc.ipk
+Size: 1096
+SHA256sum: e448901086f9f8e1235ea5acbe1aea050ccb5ff153254f905f392b4b2952eaf5
+
 Package: snodec-control
 Version: 2.1.2-r2
 Depends: libc, snodec-common
@@ -1635,6 +1672,23 @@ Description:  SNode.C control socket client
 Filename: snodec-control_5.0.1-r1_mips_24kc.ipk
 Size: 97529
 SHA256sum: fba434f6f015bd085320b202b3c39ab6ef85670641db836269ed25c61481940e
+
+Package: snodec-control
+Version: 6.0.0-r1
+Depends: libc, snodec-common
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  SNode.C control socket client
+Filename: snodec-control_6.0.0-r1_mips_24kc.ipk
+Size: 97530
+SHA256sum: 3849d70f85b478e33f8153288c275bd0c665641fa3fcaf14d02f3d0a585a5ad2
 
 Package: snodec-core-mux-epoll
 Version: 2.1.2-r2
@@ -1789,6 +1843,23 @@ Filename: snodec-core-mux-epoll_5.0.1-r1_mips_24kc.ipk
 Size: 12901
 SHA256sum: 2c54898ee7931d0dddc30bc427c8c01631b098cd8955c95349fc3e4f71bea83e
 
+Package: snodec-core-mux-epoll
+Version: 6.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'core-mux-epoll' of SNode.C
+Filename: snodec-core-mux-epoll_6.0.0-r1_mips_24kc.ipk
+Size: 12898
+SHA256sum: f7f6d154947ea14734296baf42bf147a123c7d744b402b455fd046b5875ba983
+
 Package: snodec-core-mux-poll
 Version: 2.1.2-r2
 Depends: libc, snodec-logger
@@ -1941,6 +2012,23 @@ Description:  This package contains the module 'core-mux-poll' of SNode.C
 Filename: snodec-core-mux-poll_5.0.1-r1_mips_24kc.ipk
 Size: 10796
 SHA256sum: a0005927fa098eedca0227dc5cac3757fc62c4df49991c6453d37b509c599d99
+
+Package: snodec-core-mux-poll
+Version: 6.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'core-mux-poll' of SNode.C
+Filename: snodec-core-mux-poll_6.0.0-r1_mips_24kc.ipk
+Size: 10795
+SHA256sum: 143f7a3c0c760b8b05ac47e666550db92c3a34be2576450bba0b79cc451de8c4
 
 Package: snodec-core-mux-select
 Version: 2.1.2-r2
@@ -2095,6 +2183,23 @@ Filename: snodec-core-mux-select_5.0.1-r1_mips_24kc.ipk
 Size: 7218
 SHA256sum: a1a1e2d3c8643af742fdbdb10977a0d58f5c6723d1743babbb6aa1b83691f890
 
+Package: snodec-core-mux-select
+Version: 6.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'core-mux-select' of SNode.C
+Filename: snodec-core-mux-select_6.0.0-r1_mips_24kc.ipk
+Size: 7212
+SHA256sum: b2169c03dc6515e2afafe10380dca5042a5c4fcaeb6c8e6d8e35009ffa443bc4
+
 Package: snodec-core-socket-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket-stream
@@ -2248,6 +2353,23 @@ Filename: snodec-core-socket-stream-legacy_5.0.1-r1_mips_24kc.ipk
 Size: 5397
 SHA256sum: aeccd389ba7841dd6d30ab0c4559f90729fd8bbdb62f596497803e846a99e5c9
 
+Package: snodec-core-socket-stream-legacy
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'core-socket-stream-legacy' of SNode.C
+Filename: snodec-core-socket-stream-legacy_6.0.0-r1_mips_24kc.ipk
+Size: 5401
+SHA256sum: ce20ac2d555c49ff837b000e2cc3087c7f4a811bc1211ec75e4906b610ace2c6
+
 Package: snodec-core-socket-stream-stdio
 Version: 4.0.0-r1
 Depends: libc, snodec-core-socket-stream
@@ -2366,6 +2488,23 @@ Description:  This package contains the module 'core-socket-stream-stdio' of SNo
 Filename: snodec-core-socket-stream-stdio_5.0.1-r1_mips_24kc.ipk
 Size: 82706
 SHA256sum: 29968f2c451d1339baae3aac05090df73dc0451b154ec0b6b859b47eca762179
+
+Package: snodec-core-socket-stream-stdio
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'core-socket-stream-stdio' of SNode.C
+Filename: snodec-core-socket-stream-stdio_6.0.0-r1_mips_24kc.ipk
+Size: 82710
+SHA256sum: 38060774dbc3fc17298a6c51809c8463bace9ea7184e1b21185b1c4c573f3445
 
 Package: snodec-core-socket-stream-tls
 Version: 2.1.2-r2
@@ -2520,6 +2659,23 @@ Filename: snodec-core-socket-stream-tls_5.0.1-r1_mips_24kc.ipk
 Size: 34145
 SHA256sum: 51ba8d11a0b7d0c0424034a04106c1fb4152c04c7ebbc729fe295311cbc9de2d
 
+Package: snodec-core-socket-stream-tls
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket-stream, libopenssl3
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 143360
+Description:  This package contains the module 'core-socket-stream-tls' of SNode.C
+Filename: snodec-core-socket-stream-tls_6.0.0-r1_mips_24kc.ipk
+Size: 34153
+SHA256sum: b930bfc1579a02c2a8e1238f5a61ad473fee55a7f4e1783365c78f17889a47d1
+
 Package: snodec-core-socket-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket
@@ -2672,6 +2828,23 @@ Description:  This package contains the module 'core-socket-stream' of SNode.C
 Filename: snodec-core-socket-stream_5.0.1-r1_mips_24kc.ipk
 Size: 94363
 SHA256sum: 042916ef0b5228596c354f38cd6bc20708aa275381e6d74f6f47f5705282dbda
+
+Package: snodec-core-socket-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'core-socket-stream' of SNode.C
+Filename: snodec-core-socket-stream_6.0.0-r1_mips_24kc.ipk
+Size: 94930
+SHA256sum: 0d67a2551072ee07753062dd4075209f437400a9db2d48ecd6235c8b43cfaa4a
 
 Package: snodec-core-socket
 Version: 2.1.2-r2
@@ -2826,6 +2999,23 @@ Filename: snodec-core-socket_5.0.1-r1_mips_24kc.ipk
 Size: 7093
 SHA256sum: 9f34864e53e24caccabbf10854a5a954a961400e778f5ce588fe30099c987e82
 
+Package: snodec-core-socket
+Version: 6.0.0-r1
+Depends: libc, snodec-core
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'core-socket' of SNode.C
+Filename: snodec-core-socket_6.0.0-r1_mips_24kc.ipk
+Size: 7095
+SHA256sum: e49de4b7a13ead88ecdd1a25c8613c1508908ce548c3e52cc4a4eeeb64c25443
+
 Package: snodec-core
 Version: 2.1.2-r2
 Depends: libc, snodec-utils, libatomic1, snodec-core-mux-epoll
@@ -2978,6 +3168,23 @@ Description:  This package contains the module 'core' of SNode.C
 Filename: snodec-core_5.0.1-r1_mips_24kc.ipk
 Size: 124732
 SHA256sum: bb971e4228a88b3e9fba15ac7b117a1f35daa69d1f2e6d3391ab6b3ed4142018
+
+Package: snodec-core
+Version: 6.0.0-r1
+Depends: libc, snodec-utils, libatomic1, snodec-core-mux-epoll
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'core' of SNode.C
+Filename: snodec-core_6.0.0-r1_mips_24kc.ipk
+Size: 124729
+SHA256sum: cc64dd0ebab9408d52df9ce439832cfec9f7a31517bbbfd158dbd131c8cb419d
 
 Package: snodec-db-mariadb
 Version: 2.1.2-r2
@@ -3132,6 +3339,23 @@ Filename: snodec-db-mariadb_5.0.1-r1_mips_24kc.ipk
 Size: 32908
 SHA256sum: 981fd27c6c00a5bb51205e14d77f2c36fe0c53c785ac4a56a884125dcace9845
 
+Package: snodec-db-mariadb
+Version: 6.0.0-r1
+Depends: libc, snodec-core, libmariadb3
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 143360
+Description:  This package contains the module 'db-mariadb' of SNode.C
+Filename: snodec-db-mariadb_6.0.0-r1_mips_24kc.ipk
+Size: 32921
+SHA256sum: 3df6e672065115c7473d82d218534c09ada089c31916e4aebd204e05671ef5a1
+
 Package: snodec-http-client
 Version: 2.1.2-r2
 Depends: libc, snodec-http
@@ -3284,6 +3508,23 @@ Description:  This package contains the module 'http-client' of SNode.C
 Filename: snodec-http-client_5.0.1-r1_mips_24kc.ipk
 Size: 141753
 SHA256sum: 8e9093729f2e3fa8a84aec9ce4b3270964df886f1b24538b7a051bf7656cfa33
+
+Package: snodec-http-client
+Version: 6.0.0-r1
+Depends: libc, snodec-http
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'http-client' of SNode.C
+Filename: snodec-http-client_6.0.0-r1_mips_24kc.ipk
+Size: 141711
+SHA256sum: 04f431445adac56ded42b7291a6498ab771de1590faebd118a240b4ba3f8deaf
 
 Package: snodec-http-server-express-legacy-in6
 Version: 2.1.2-r2
@@ -3438,6 +3679,23 @@ Filename: snodec-http-server-express-legacy-in6_5.0.1-r1_mips_24kc.ipk
 Size: 86160
 SHA256sum: ee74675d8426f6de06145a467caad3cd7376fd491145d670f3931da1d568b635
 
+Package: snodec-http-server-express-legacy-in6
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-in6-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-in6' of SNode.C
+Filename: snodec-http-server-express-legacy-in6_6.0.0-r1_mips_24kc.ipk
+Size: 86147
+SHA256sum: 3c9a70bca239a5116dc92bd13ddd2dab6b3e73aca9ba6987535773b6cb00e029
+
 Package: snodec-http-server-express-legacy-in
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server-express, snodec-net-in-stream-legacy
@@ -3590,6 +3848,23 @@ Description:  This package contains the module 'http-server-express-legacy-in' o
 Filename: snodec-http-server-express-legacy-in_5.0.1-r1_mips_24kc.ipk
 Size: 86096
 SHA256sum: cd5215bbdf0017003d14e672973c449a9893253df4ba7dcf4e011596e0c4e954
+
+Package: snodec-http-server-express-legacy-in
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-in-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-in' of SNode.C
+Filename: snodec-http-server-express-legacy-in_6.0.0-r1_mips_24kc.ipk
+Size: 86101
+SHA256sum: 34fe4591b92c95645cb5cd8fba9103eaf16c5fe90f84e6534ff8fac8917be896
 
 Package: snodec-http-server-express-legacy-rc
 Version: 2.1.2-r2
@@ -3744,6 +4019,23 @@ Filename: snodec-http-server-express-legacy-rc_5.0.1-r1_mips_24kc.ipk
 Size: 86082
 SHA256sum: 8b3837485fe1d2d3e4d62845b226d39b333fc5ef6ec376dd87548398e42f9c40
 
+Package: snodec-http-server-express-legacy-rc
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-rc-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-rc' of SNode.C
+Filename: snodec-http-server-express-legacy-rc_6.0.0-r1_mips_24kc.ipk
+Size: 86073
+SHA256sum: 5e0a5275d74a6d237a8efd9379f9cdacd6ac088f0fe257ee3f65d0ad8809cf20
+
 Package: snodec-http-server-express-legacy-un
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server-express, snodec-net-un-stream-legacy
@@ -3896,6 +4188,23 @@ Description:  This package contains the module 'http-server-express-legacy-un' o
 Filename: snodec-http-server-express-legacy-un_5.0.1-r1_mips_24kc.ipk
 Size: 86050
 SHA256sum: 1283ee5e700f72b0558b020b9065ac1e23d3178c6db0d4139e51986d1a988283
+
+Package: snodec-http-server-express-legacy-un
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-un-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-un' of SNode.C
+Filename: snodec-http-server-express-legacy-un_6.0.0-r1_mips_24kc.ipk
+Size: 86044
+SHA256sum: 5c3cedf1858a45a47a52718b848d3d3cc063901e37ebe1db37b0463777c012aa
 
 Package: snodec-http-server-express-tls-in6
 Version: 2.1.2-r2
@@ -4050,6 +4359,23 @@ Filename: snodec-http-server-express-tls-in6_5.0.1-r1_mips_24kc.ipk
 Size: 86051
 SHA256sum: 33b56cc09b6acd7aadc89c6cc3a8da2d49fe448bfba3823a459b654d53876902
 
+Package: snodec-http-server-express-tls-in6
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in6-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-in6' of SNode.C
+Filename: snodec-http-server-express-tls-in6_6.0.0-r1_mips_24kc.ipk
+Size: 86058
+SHA256sum: 7ae75c16d12b266de614ff98334cfd6eb1bc3556683c8647f9a64ac5cde6eff9
+
 Package: snodec-http-server-express-tls-in
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in-stream-tls
@@ -4202,6 +4528,23 @@ Description:  This package contains the module 'http-server-express-tls-in' of S
 Filename: snodec-http-server-express-tls-in_5.0.1-r1_mips_24kc.ipk
 Size: 86125
 SHA256sum: 78f0fdc9c010aa79d45992749c6244cd9e6bc912118a8a8bb26173ff959ec3ad
+
+Package: snodec-http-server-express-tls-in
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-in' of SNode.C
+Filename: snodec-http-server-express-tls-in_6.0.0-r1_mips_24kc.ipk
+Size: 86120
+SHA256sum: 596be3e238090ae139a959dd0b28d259033fb9afadc2d11fa3d6cfb73ef27b57
 
 Package: snodec-http-server-express-tls-rc
 Version: 2.1.2-r2
@@ -4356,6 +4699,23 @@ Filename: snodec-http-server-express-tls-rc_5.0.1-r1_mips_24kc.ipk
 Size: 86082
 SHA256sum: 96327729fb0023ede4e8bb49fd590bac0364112f22481497828791833c3420b9
 
+Package: snodec-http-server-express-tls-rc
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-rc-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-rc' of SNode.C
+Filename: snodec-http-server-express-tls-rc_6.0.0-r1_mips_24kc.ipk
+Size: 86064
+SHA256sum: 308757c9d69f8580f897ab414047406f91cc7f560f241b72f7374d8c9f813c8d
+
 Package: snodec-http-server-express-tls-un
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-un-stream-tls
@@ -4508,6 +4868,23 @@ Description:  This package contains the module 'http-server-express-tls-un' of S
 Filename: snodec-http-server-express-tls-un_5.0.1-r1_mips_24kc.ipk
 Size: 86016
 SHA256sum: a94e5393ff571a69b3c7282efd15ade487d4da7ecb5ef035913f90487a9fe28f
+
+Package: snodec-http-server-express-tls-un
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-un-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-un' of SNode.C
+Filename: snodec-http-server-express-tls-un_6.0.0-r1_mips_24kc.ipk
+Size: 86009
+SHA256sum: 8f75b899fb32f58b15ea08b0758e58652ceddfc211b875506eec2f6fe428c90f
 
 Package: snodec-http-server-express
 Version: 2.1.2-r2
@@ -4662,6 +5039,23 @@ Filename: snodec-http-server-express_5.0.1-r1_mips_24kc.ipk
 Size: 197978
 SHA256sum: ffcb8852b0cf26634f3d2b35b47ecc6a3b6b680b8d6d18f82da7e9fdee2c1ac8
 
+Package: snodec-http-server-express
+Version: 6.0.0-r1
+Depends: libc, snodec-http-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 675840
+Description:  This package contains the module 'http-server-express' of SNode.C
+Filename: snodec-http-server-express_6.0.0-r1_mips_24kc.ipk
+Size: 197982
+SHA256sum: 068b5ce6bf4f0575595cf45627b5cd97902fda9446e4b7e01cfb9d52b47ca396
+
 Package: snodec-http-server
 Version: 2.1.2-r2
 Depends: libc, snodec-http
@@ -4814,6 +5208,23 @@ Description:  This package contains the module 'http-server' of SNode.C
 Filename: snodec-http-server_5.0.1-r1_mips_24kc.ipk
 Size: 128286
 SHA256sum: a492935d38247147f83fc648bb03c4f1ee71102e57e52f1c4464fc0175ae7814
+
+Package: snodec-http-server
+Version: 6.0.0-r1
+Depends: libc, snodec-http
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'http-server' of SNode.C
+Filename: snodec-http-server_6.0.0-r1_mips_24kc.ipk
+Size: 129038
+SHA256sum: c0281eea8bd409537c8c32902f5e0ce0ab67ddac20d6452d4549c32dce9ec2b1
 
 Package: snodec-http
 Version: 2.1.2-r2
@@ -4968,6 +5379,23 @@ Filename: snodec-http_5.0.1-r1_mips_24kc.ipk
 Size: 133712
 SHA256sum: d89211ac10f3c4b0d9411ac32e2a2433883190cbb6a8fb2e6d6dd16eb8aeb49f
 
+Package: snodec-http
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket-stream, libmagic
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'http' of SNode.C
+Filename: snodec-http_6.0.0-r1_mips_24kc.ipk
+Size: 133761
+SHA256sum: ce8a9b647bbfff62b84427c325830528a9db4d80291a23b3236eda0156338162
+
 Package: snodec-jsonrpc-client-websocket
 Version: 4.0.0-r1
 Depends: libc, snodec-jsonrpc, snodec-websocket-client
@@ -5086,6 +5514,23 @@ Description:  This package contains the module 'jsonrpc-client-websocket' of SNo
 Filename: snodec-jsonrpc-client-websocket_5.0.1-r1_mips_24kc.ipk
 Size: 5023
 SHA256sum: 41330fc4252bdbd25e29ab8364c098a377b8e44ef0f9feeecf5a812b4eff076d
+
+Package: snodec-jsonrpc-client-websocket
+Version: 6.0.0-r1
+Depends: libc, snodec-jsonrpc, snodec-websocket-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'jsonrpc-client-websocket' of SNode.C
+Filename: snodec-jsonrpc-client-websocket_6.0.0-r1_mips_24kc.ipk
+Size: 5013
+SHA256sum: 7a18ee6603ba9eb45520eedefb40cbde74d193784dda803c2c5bd97767d93da8
 
 Package: snodec-jsonrpc-server-websocket
 Version: 4.0.0-r1
@@ -5206,6 +5651,23 @@ Filename: snodec-jsonrpc-server-websocket_5.0.1-r1_mips_24kc.ipk
 Size: 4991
 SHA256sum: 3b0c84a0bb23a4c126e4743f6ce22cae7c15af1138f82b02eafc02bab5fa06fa
 
+Package: snodec-jsonrpc-server-websocket
+Version: 6.0.0-r1
+Depends: libc, snodec-jsonrpc, snodec-websocket-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'jsonrpc-server-websocket' of SNode.C
+Filename: snodec-jsonrpc-server-websocket_6.0.0-r1_mips_24kc.ipk
+Size: 4993
+SHA256sum: 1fd6858de2805eff54871cf198147ee48d8b37e850809a3a4e26b18b45c43208
+
 Package: snodec-jsonrpc
 Version: 4.0.0-r1
 Depends: libc, snodec-core-socket-stream
@@ -5324,6 +5786,23 @@ Description:  This package contains the module 'jsonrpc' of SNode.C
 Filename: snodec-jsonrpc_5.0.1-r1_mips_24kc.ipk
 Size: 69460
 SHA256sum: 3f66bf0c7d22b47adba9381915713acc88d436334b66da319aa9c67e2ef66309
+
+Package: snodec-jsonrpc
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'jsonrpc' of SNode.C
+Filename: snodec-jsonrpc_6.0.0-r1_mips_24kc.ipk
+Size: 69492
+SHA256sum: aa3f4f78845bf8f60b698e80550e46546beaca8843ecd34ecabfd79b74c92cc8
 
 Package: snodec-logger
 Version: 2.1.2-r2
@@ -5478,6 +5957,23 @@ Filename: snodec-logger_5.0.1-r1_mips_24kc.ipk
 Size: 140736
 SHA256sum: eef22b2e84c614253327f10d0280ff75ddfc5259356f186ed1d1e2b972f709d3
 
+Package: snodec-logger
+Version: 6.0.0-r1
+Depends: libc, snodec-common
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'logger' of SNode.C
+Filename: snodec-logger_6.0.0-r1_mips_24kc.ipk
+Size: 140736
+SHA256sum: ff7ca16ca26df81a0fc9c1071974c577db1445101e8fc9683025dff136d9ae02
+
 Package: snodec-mcp-client-http
 Version: 4.0.0-r1
 Depends: libc, snodec-mcp-client, snodec-http-client, snodec-net-in-stream-legacy, snodec-net-in-stream-tls
@@ -5596,6 +6092,23 @@ Description:  This package contains the module 'mcp-client-http' of SNode.C
 Filename: snodec-mcp-client-http_5.0.1-r1_mips_24kc.ipk
 Size: 166882
 SHA256sum: 5ccc146a0e816790a44e7d12921c5bc0644e319f8a0e60144ab17e6e3ba1b248
+
+Package: snodec-mcp-client-http
+Version: 6.0.0-r1
+Depends: libc, snodec-mcp-client, snodec-http-client, snodec-net-in-stream-legacy, snodec-net-in-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 737280
+Description:  This package contains the module 'mcp-client-http' of SNode.C
+Filename: snodec-mcp-client-http_6.0.0-r1_mips_24kc.ipk
+Size: 166881
+SHA256sum: e9529af256c2138d1f2a719bdf93564304cc7d5d6e18a0899515a2d9b1b9b25d
 
 Package: snodec-mcp-client
 Version: 4.0.0-r1
@@ -5716,6 +6229,23 @@ Filename: snodec-mcp-client_5.0.1-r1_mips_24kc.ipk
 Size: 104228
 SHA256sum: 41e187f637fffb95f24750481950d6f73a7e4984d6d06ab831735efa6c70b3e5
 
+Package: snodec-mcp-client
+Version: 6.0.0-r1
+Depends: libc, snodec-mcp, snodec-jsonrpc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'mcp-client' of SNode.C
+Filename: snodec-mcp-client_6.0.0-r1_mips_24kc.ipk
+Size: 105075
+SHA256sum: da5118acfccd8c3dd45627d7586206ceae2d9ef99efe9ac24e7de0e41e478f07
+
 Package: snodec-mcp-server-http
 Version: 4.0.0-r1
 Depends: libc, snodec-mcp-server, snodec-http-server-express
@@ -5834,6 +6364,23 @@ Description:  This package contains the module 'mcp-server-http' of SNode.C
 Filename: snodec-mcp-server-http_5.0.1-r1_mips_24kc.ipk
 Size: 153384
 SHA256sum: cdef6645670b8729e1b7006e1b559fba29fc945f38330cb20d27a892ef5c12d8
+
+Package: snodec-mcp-server-http
+Version: 6.0.0-r1
+Depends: libc, snodec-mcp-server, snodec-http-server-express
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'mcp-server-http' of SNode.C
+Filename: snodec-mcp-server-http_6.0.0-r1_mips_24kc.ipk
+Size: 147034
+SHA256sum: 319a3b13d5845932b7c29861277f4fa9c1df3592263db80ffc3ea139d26214f3
 
 Package: snodec-mcp-server
 Version: 4.0.0-r1
@@ -5954,6 +6501,23 @@ Filename: snodec-mcp-server_5.0.1-r1_mips_24kc.ipk
 Size: 247915
 SHA256sum: fb991c6a0a3ab9fce9781056fc194d4a72ea24e66169eb99d7593b0e0b428577
 
+Package: snodec-mcp-server
+Version: 6.0.0-r1
+Depends: libc, snodec-mcp, snodec-jsonrpc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 798720
+Description:  This package contains the module 'mcp-server' of SNode.C
+Filename: snodec-mcp-server_6.0.0-r1_mips_24kc.ipk
+Size: 252533
+SHA256sum: cbcc857351c64915029608a78a620387db073495710beed3eca705ef10d505ae
+
 Package: snodec-mcp
 Version: 4.0.0-r1
 Depends: libc, snodec-utils, snodec-core, snodec-jsonrpc, libpcre2
@@ -6072,6 +6636,23 @@ Description:  This package contains the module 'mcp' of SNode.C
 Filename: snodec-mcp_5.0.1-r1_mips_24kc.ipk
 Size: 207830
 SHA256sum: 08c50863316b981ad3f4c136560b742bd6b20923f65d6bcff8c11a00c0b92bfc
+
+Package: snodec-mcp
+Version: 6.0.0-r1
+Depends: libc, snodec-utils, snodec-core, snodec-jsonrpc, libpcre2
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 819200
+Description:  This package contains the module 'mcp' of SNode.C
+Filename: snodec-mcp_6.0.0-r1_mips_24kc.ipk
+Size: 246192
+SHA256sum: b406e4f93630f4bd213fda03e03917b1254de5d8b7897bfa68d3857b86bf60e7
 
 Package: snodec-mqtt-client-websocket
 Version: 2.1.2-r2
@@ -6226,6 +6807,23 @@ Filename: snodec-mqtt-client-websocket_5.0.1-r1_mips_24kc.ipk
 Size: 9650
 SHA256sum: b453349a571666681189c6b50c210a5ea957660b43a06310434e89bdcffa2ddc
 
+Package: snodec-mqtt-client-websocket
+Version: 6.0.0-r1
+Depends: libc, snodec-mqtt-client, snodec-websocket-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'mqtt-client-websocket' of SNode.C
+Filename: snodec-mqtt-client-websocket_6.0.0-r1_mips_24kc.ipk
+Size: 9685
+SHA256sum: dbe924cdc8fef81e5397e7559310dbe13e11f0517599c8e652265ed416988885
+
 Package: snodec-mqtt-client
 Version: 2.1.2-r2
 Depends: libc, snodec-mqtt
@@ -6378,6 +6976,23 @@ Description:  This package contains the module 'mqtt-client' of SNode.C
 Filename: snodec-mqtt-client_5.0.1-r1_mips_24kc.ipk
 Size: 64777
 SHA256sum: 6de0497d469b66f51e3f967443b1f13138ac330a7c9eeee9742ce21aacb03b11
+
+Package: snodec-mqtt-client
+Version: 6.0.0-r1
+Depends: libc, snodec-mqtt
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 204800
+Description:  This package contains the module 'mqtt-client' of SNode.C
+Filename: snodec-mqtt-client_6.0.0-r1_mips_24kc.ipk
+Size: 56319
+SHA256sum: 15152947fca2444e246a328118bbfad27f971db4735d678db5fa007b8b5b51ed
 
 Package: snodec-mqtt-server-websocket
 Version: 2.1.2-r2
@@ -6532,6 +7147,23 @@ Filename: snodec-mqtt-server-websocket_5.0.1-r1_mips_24kc.ipk
 Size: 9656
 SHA256sum: 8a151b7b6b0a7b85622517122e640625383a4444c0bff148198cf885c3d49ea6
 
+Package: snodec-mqtt-server-websocket
+Version: 6.0.0-r1
+Depends: libc, snodec-mqtt-server, snodec-websocket-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'mqtt-server-websocket' of SNode.C
+Filename: snodec-mqtt-server-websocket_6.0.0-r1_mips_24kc.ipk
+Size: 9677
+SHA256sum: 4e0c387da12502f1bbf918b3db6ae0f16136c59e08719f4bacafe34a4f1047a0
+
 Package: snodec-mqtt-server
 Version: 2.1.2-r2
 Depends: libc, snodec-mqtt
@@ -6684,6 +7316,23 @@ Description:  This package contains the module 'mqtt-server' of SNode.C
 Filename: snodec-mqtt-server_5.0.1-r1_mips_24kc.ipk
 Size: 110262
 SHA256sum: 3ba83ef3003b6e80f5d481d31324f26d047e05ac321868cf332b4eea7f9bf9a8
+
+Package: snodec-mqtt-server
+Version: 6.0.0-r1
+Depends: libc, snodec-mqtt
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'mqtt-server' of SNode.C
+Filename: snodec-mqtt-server_6.0.0-r1_mips_24kc.ipk
+Size: 102479
+SHA256sum: 7f1c42beebd1f7fef7c07595a316d23f091c3ea6550211b6d8b2239df216f876
 
 Package: snodec-mqtt
 Version: 2.1.2-r2
@@ -6838,6 +7487,23 @@ Filename: snodec-mqtt_5.0.1-r1_mips_24kc.ipk
 Size: 48974
 SHA256sum: f4bb956892a511c4e285c0f7cb5ba80f7f7649456d7e7dda7343c2c9a28d8ec7
 
+Package: snodec-mqtt
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 204800
+Description:  This package contains the module 'mqtt' of SNode.C
+Filename: snodec-mqtt_6.0.0-r1_mips_24kc.ipk
+Size: 69349
+SHA256sum: c47aec27c74a66c7ef6bbc41b8c65a8f097a2299ab73205da1da35b402fa25da
+
 Package: snodec-net-in-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-phy
@@ -6990,6 +7656,23 @@ Description:  This package contains the module 'net-in-phy-stream' of SNode.C
 Filename: snodec-net-in-phy-stream_5.0.1-r1_mips_24kc.ipk
 Size: 4397
 SHA256sum: 075be737a6471ac289253a8e0147a5155bb838fb710ebbf64d277d6fc7ab65cb
+
+Package: snodec-net-in-phy-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-in-phy-stream' of SNode.C
+Filename: snodec-net-in-phy-stream_6.0.0-r1_mips_24kc.ipk
+Size: 4393
+SHA256sum: 05b2e88196e3ab03206b87e97dbb94614a68b830860095f2020a5e06f3e32637
 
 Package: snodec-net-in-phy
 Version: 2.1.2-r2
@@ -7144,6 +7827,23 @@ Filename: snodec-net-in-phy_5.0.1-r1_mips_24kc.ipk
 Size: 5621
 SHA256sum: a5655a30f3473dd0749e1f43da639697ae042c08fd5794e45a71066db418d108
 
+Package: snodec-net-in-phy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-in-phy' of SNode.C
+Filename: snodec-net-in-phy_6.0.0-r1_mips_24kc.ipk
+Size: 5616
+SHA256sum: bdecb0144fff5be4d89ccc79d5c5461b490762ad01c76b69661df5da3f08843c
+
 Package: snodec-net-in-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-legacy
@@ -7296,6 +7996,23 @@ Description:  This package contains the module 'net-in-stream-legacy' of SNode.C
 Filename: snodec-net-in-stream-legacy_5.0.1-r1_mips_24kc.ipk
 Size: 139879
 SHA256sum: 4f9b308013fa5d13291010f9bec2a77a5ba4a7cc909cb7d5087be909314e1880
+
+Package: snodec-net-in-stream-legacy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 532480
+Description:  This package contains the module 'net-in-stream-legacy' of SNode.C
+Filename: snodec-net-in-stream-legacy_6.0.0-r1_mips_24kc.ipk
+Size: 140205
+SHA256sum: 7abe2b5acd63b0e1c2a33443203696927096d8ea4dce13148ba81caa7b9e2229
 
 Package: snodec-net-in-stream-tls
 Version: 2.1.2-r2
@@ -7450,6 +8167,23 @@ Filename: snodec-net-in-stream-tls_5.0.1-r1_mips_24kc.ipk
 Size: 174986
 SHA256sum: 00fffb566dff0074feae76d5746cea91f7d080bef0fe46e97c17b1a84a0a7853
 
+Package: snodec-net-in-stream-tls
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 665600
+Description:  This package contains the module 'net-in-stream-tls' of SNode.C
+Filename: snodec-net-in-stream-tls_6.0.0-r1_mips_24kc.ipk
+Size: 175457
+SHA256sum: 00b922b99edeb7cd2f8da3b1dd4c59183548f5a51daa2f79205bc7e6b6ce7ceb
+
 Package: snodec-net-in-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-phy-stream
@@ -7602,6 +8336,23 @@ Description:  This package contains the module 'net-in-stream' of SNode.C
 Filename: snodec-net-in-stream_5.0.1-r1_mips_24kc.ipk
 Size: 80750
 SHA256sum: f37b1dc33e29c04330367893870eae16c589cf31d88f42af0ccf3dcca760e95a
+
+Package: snodec-net-in-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-in-stream' of SNode.C
+Filename: snodec-net-in-stream_6.0.0-r1_mips_24kc.ipk
+Size: 80749
+SHA256sum: 282384417c0a1d055ae9d0eef798045c21e3ea5370f1a0b756d50849deb839bf
 
 Package: snodec-net-in6-phy-stream
 Version: 2.1.2-r2
@@ -7756,6 +8507,23 @@ Filename: snodec-net-in6-phy-stream_5.0.1-r1_mips_24kc.ipk
 Size: 4398
 SHA256sum: 1d9ebeb915bef24b25d451d6690428602c4592f3834e360f7bbd46bdb04b62ad
 
+Package: snodec-net-in6-phy-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in6-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-in6-phy-stream' of SNode.C
+Filename: snodec-net-in6-phy-stream_6.0.0-r1_mips_24kc.ipk
+Size: 4398
+SHA256sum: 8efd51685da4df5349a926df8a1158a30c6f1928d2957ae7b5261bb45e41347a
+
 Package: snodec-net-in6-phy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in6
@@ -7908,6 +8676,23 @@ Description:  This package contains the module 'net-in6-phy' of SNode.C
 Filename: snodec-net-in6-phy_5.0.1-r1_mips_24kc.ipk
 Size: 5630
 SHA256sum: 06e88aa814a82fb05b5d8074213b2efa57ed2f5d1e62e7a849d748944de23eaf
+
+Package: snodec-net-in6-phy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in6
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-in6-phy' of SNode.C
+Filename: snodec-net-in6-phy_6.0.0-r1_mips_24kc.ipk
+Size: 5619
+SHA256sum: 3d3c15162d68d732934c569a914ed9dac56ef3bb22cd399d874d78237142916b
 
 Package: snodec-net-in6-stream-legacy
 Version: 2.1.2-r2
@@ -8062,6 +8847,23 @@ Filename: snodec-net-in6-stream-legacy_5.0.1-r1_mips_24kc.ipk
 Size: 139919
 SHA256sum: 65c6fa9a6b0b0988a6ae9bdceb1b16d0a0d96e54b850c03c8e597bf00db165cc
 
+Package: snodec-net-in6-stream-legacy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 532480
+Description:  This package contains the module 'net-in6-stream-legacy' of SNode.C
+Filename: snodec-net-in6-stream-legacy_6.0.0-r1_mips_24kc.ipk
+Size: 140257
+SHA256sum: f45190b0b38b66b67bf33a53e78ccfaf919f5c8a5e28db7c110c1c850553476d
+
 Package: snodec-net-in6-stream-tls
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-tls
@@ -8214,6 +9016,23 @@ Description:  This package contains the module 'net-in6-stream-tls' of SNode.C
 Filename: snodec-net-in6-stream-tls_5.0.1-r1_mips_24kc.ipk
 Size: 174981
 SHA256sum: d22db4c3a9e68852971aca966d2bc66a2385530f7fbb460bd16f0a25d1b10548
+
+Package: snodec-net-in6-stream-tls
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 665600
+Description:  This package contains the module 'net-in6-stream-tls' of SNode.C
+Filename: snodec-net-in6-stream-tls_6.0.0-r1_mips_24kc.ipk
+Size: 175428
+SHA256sum: eb28c748731ce13e43b17f711840ebe4e69055c4787cda04c819539bf7540953
 
 Package: snodec-net-in6-stream
 Version: 2.1.2-r2
@@ -8368,6 +9187,23 @@ Filename: snodec-net-in6-stream_5.0.1-r1_mips_24kc.ipk
 Size: 81104
 SHA256sum: e2c003ff273d71fc76e683e50146cf061ca70c55dca32a3f32bf76cf32a1191a
 
+Package: snodec-net-in6-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-in6-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-in6-stream' of SNode.C
+Filename: snodec-net-in6-stream_6.0.0-r1_mips_24kc.ipk
+Size: 81104
+SHA256sum: 3571e147c8f03ee212c2bd28427450fa12c69c63da13ccd26a2c61ed501610a6
+
 Package: snodec-net-in6
 Version: 2.1.2-r2
 Depends: libc, snodec-net
@@ -8520,6 +9356,23 @@ Description:  This package contains the module 'net-in6' of SNode.C
 Filename: snodec-net-in6_5.0.1-r1_mips_24kc.ipk
 Size: 92831
 SHA256sum: a04dd0bd5a1b5e3ec64df549da0c92e78aedd60e4cd29fbd4520da19bf44ce93
+
+Package: snodec-net-in6
+Version: 6.0.0-r1
+Depends: libc, snodec-net, snodec-net-in, libcares
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-in6' of SNode.C
+Filename: snodec-net-in6_6.0.0-r1_mips_24kc.ipk
+Size: 92824
+SHA256sum: e1325b7b10f9149b0e439e99ce0e98b8d6a19a2c5e6789e9a69a143bbda40ee7
 
 Package: snodec-net-in
 Version: 2.1.2-r2
@@ -8674,6 +9527,23 @@ Filename: snodec-net-in_5.0.1-r1_mips_24kc.ipk
 Size: 107740
 SHA256sum: 85216b7c27ebc22213af7480520cb53ecdeefe8b1a295de50a76fe60b8c3aa44
 
+Package: snodec-net-in
+Version: 6.0.0-r1
+Depends: libc, snodec-net, libcares
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 337920
+Description:  This package contains the module 'net-in' of SNode.C
+Filename: snodec-net-in_6.0.0-r1_mips_24kc.ipk
+Size: 107750
+SHA256sum: dad771f802bec5708013a68726a0d56dcc6ab71a365d5c13b9280f07ebbe42ac
+
 Package: snodec-net-l2-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-phy
@@ -8826,6 +9696,23 @@ Description:  This package contains the module 'net-l2-phy-stream' of SNode.C
 Filename: snodec-net-l2-phy-stream_5.0.1-r1_mips_24kc.ipk
 Size: 4493
 SHA256sum: 09a7b2166d7dc89a6e346120301bb4091d4d3bb033d01261d71d1e1f69b97026
+
+Package: snodec-net-l2-phy-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-l2-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-l2-phy-stream' of SNode.C
+Filename: snodec-net-l2-phy-stream_6.0.0-r1_mips_24kc.ipk
+Size: 4485
+SHA256sum: 1445feb3627d9f4c2d69b26989b87aab54d37192562913130b26de7407b6e3d3
 
 Package: snodec-net-l2-phy
 Version: 2.1.2-r2
@@ -8980,6 +9867,23 @@ Filename: snodec-net-l2-phy_5.0.1-r1_mips_24kc.ipk
 Size: 5432
 SHA256sum: 579cd41dffe729cb1b8f24e088e8987a609984287f6cf99cfca77d308fd9dd9a
 
+Package: snodec-net-l2-phy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-l2, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-l2-phy' of SNode.C
+Filename: snodec-net-l2-phy_6.0.0-r1_mips_24kc.ipk
+Size: 5432
+SHA256sum: ff23dff02ced532912bbef5d440ea30643f02541aa655c6731a59eedad77c231
+
 Package: snodec-net-l2-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-legacy
@@ -9132,6 +10036,23 @@ Description:  This package contains the module 'net-l2-stream-legacy' of SNode.C
 Filename: snodec-net-l2-stream-legacy_5.0.1-r1_mips_24kc.ipk
 Size: 139571
 SHA256sum: 8df8459c72362b7be97bc2abf7c0489bf88180576249a2c7ac1e201626194d4b
+
+Package: snodec-net-l2-stream-legacy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 532480
+Description:  This package contains the module 'net-l2-stream-legacy' of SNode.C
+Filename: snodec-net-l2-stream-legacy_6.0.0-r1_mips_24kc.ipk
+Size: 139821
+SHA256sum: e76624f8369ff3b965ff3b30abab7adda503d9f3eb20d89746968d9be4d077e8
 
 Package: snodec-net-l2-stream-tls
 Version: 2.1.2-r2
@@ -9286,6 +10207,23 @@ Filename: snodec-net-l2-stream-tls_5.0.1-r1_mips_24kc.ipk
 Size: 174801
 SHA256sum: 641361bfd2c8b9a19d56e52d3dc074d1fe377089995d3892bb28c55e073700c6
 
+Package: snodec-net-l2-stream-tls
+Version: 6.0.0-r1
+Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 665600
+Description:  This package contains the module 'net-l2-stream-tls' of SNode.C
+Filename: snodec-net-l2-stream-tls_6.0.0-r1_mips_24kc.ipk
+Size: 175064
+SHA256sum: 88fad3dfc2e53a90598638a7cc8fca264a19b88fdeae66d3189aa43a36e0c6bb
+
 Package: snodec-net-l2-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-phy-stream
@@ -9438,6 +10376,23 @@ Description:  This package contains the module 'net-l2-stream' of SNode.C
 Filename: snodec-net-l2-stream_5.0.1-r1_mips_24kc.ipk
 Size: 72797
 SHA256sum: 8da61f0e063c1da6f4e9701a1221e6e6da3074ec4d0361018920c00effc51d2b
+
+Package: snodec-net-l2-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-l2-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-l2-stream' of SNode.C
+Filename: snodec-net-l2-stream_6.0.0-r1_mips_24kc.ipk
+Size: 72795
+SHA256sum: d0a50f093fcfd16316ded122d446f25bc09cc6f24540236d57f6825f28ce7a1e
 
 Package: snodec-net-l2
 Version: 2.1.2-r2
@@ -9592,6 +10547,23 @@ Filename: snodec-net-l2_5.0.1-r1_mips_24kc.ipk
 Size: 120639
 SHA256sum: 2346213f722f55629fad33843a4fe878df8b211659f34767cd4470d157e5f2e6
 
+Package: snodec-net-l2
+Version: 6.0.0-r1
+Depends: libc, snodec-net, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'net-l2' of SNode.C
+Filename: snodec-net-l2_6.0.0-r1_mips_24kc.ipk
+Size: 120644
+SHA256sum: 582842d84d46f5946430db0799620093c4b9f252b98ea6dffec4f3acb895e217
+
 Package: snodec-net-rc-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-phy
@@ -9744,6 +10716,23 @@ Description:  This package contains the module 'net-rc-phy-stream' of SNode.C
 Filename: snodec-net-rc-phy-stream_5.0.1-r1_mips_24kc.ipk
 Size: 4379
 SHA256sum: e8dcb834f5876c1531a90a190d595cc6d1ee728ff908eebf1aaf3e70f362f2c5
+
+Package: snodec-net-rc-phy-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-rc-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-rc-phy-stream' of SNode.C
+Filename: snodec-net-rc-phy-stream_6.0.0-r1_mips_24kc.ipk
+Size: 4380
+SHA256sum: 881ebb9da4b880fef2414663bd32738d5646b319d81e129b404c7837fc79d0b4
 
 Package: snodec-net-rc-phy
 Version: 2.1.2-r2
@@ -9898,6 +10887,23 @@ Filename: snodec-net-rc-phy_5.0.1-r1_mips_24kc.ipk
 Size: 5437
 SHA256sum: 449cf5b665c05e34d2384d37dff9c35e6010621754e673d5338109c10a0b8eff
 
+Package: snodec-net-rc-phy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-rc, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-rc-phy' of SNode.C
+Filename: snodec-net-rc-phy_6.0.0-r1_mips_24kc.ipk
+Size: 5429
+SHA256sum: 2f849b60149dad35f5a3c2dcb4379877d6f52461e70052733f907ee39b40d85c
+
 Package: snodec-net-rc-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-legacy
@@ -10050,6 +11056,23 @@ Description:  This package contains the module 'net-rc-stream-legacy' of SNode.C
 Filename: snodec-net-rc-stream-legacy_5.0.1-r1_mips_24kc.ipk
 Size: 139414
 SHA256sum: 29882943a466ca392dc2eee9e376a69d262d82fd78b21fec1bd4c11648812ccf
+
+Package: snodec-net-rc-stream-legacy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 532480
+Description:  This package contains the module 'net-rc-stream-legacy' of SNode.C
+Filename: snodec-net-rc-stream-legacy_6.0.0-r1_mips_24kc.ipk
+Size: 139814
+SHA256sum: d042c4a802ff2cd95df37f23ee6a654863941c34c9b74db6ef42b15817ca52eb
 
 Package: snodec-net-rc-stream-tls
 Version: 2.1.2-r2
@@ -10204,6 +11227,23 @@ Filename: snodec-net-rc-stream-tls_5.0.1-r1_mips_24kc.ipk
 Size: 174954
 SHA256sum: bd59f643f334a693bcb7b016fd42c39f091f78192904db2990497514558a071e
 
+Package: snodec-net-rc-stream-tls
+Version: 6.0.0-r1
+Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 665600
+Description:  This package contains the module 'net-rc-stream-tls' of SNode.C
+Filename: snodec-net-rc-stream-tls_6.0.0-r1_mips_24kc.ipk
+Size: 175060
+SHA256sum: 5ad7749310a63fedc569f756457f6c9e83b54b4cf684a66d009e01b4b9c7c460
+
 Package: snodec-net-rc-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-phy-stream
@@ -10356,6 +11396,23 @@ Description:  This package contains the module 'net-rc-stream' of SNode.C
 Filename: snodec-net-rc-stream_5.0.1-r1_mips_24kc.ipk
 Size: 72790
 SHA256sum: ca9becc5aecdcbd11b1adce9ae96cf170e6956817f7150dc32080b50c2cb7143
+
+Package: snodec-net-rc-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-rc-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-rc-stream' of SNode.C
+Filename: snodec-net-rc-stream_6.0.0-r1_mips_24kc.ipk
+Size: 72787
+SHA256sum: 1cc575d7a654617998c65ec3575ad95a60a18c45177b22bb6de7600e163ba795
 
 Package: snodec-net-rc
 Version: 2.1.2-r2
@@ -10510,6 +11567,23 @@ Filename: snodec-net-rc_5.0.1-r1_mips_24kc.ipk
 Size: 121282
 SHA256sum: ec9254f50994dccb68c237b200a481c5ce12aa6ff4268501fb0b758a265bee18
 
+Package: snodec-net-rc
+Version: 6.0.0-r1
+Depends: libc, snodec-net, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'net-rc' of SNode.C
+Filename: snodec-net-rc_6.0.0-r1_mips_24kc.ipk
+Size: 121293
+SHA256sum: 0f479c7c017832e0d2f19a5f36f94d1c67e00d2a0af88f91f27ea6a2126c756f
+
 Package: snodec-net-stdio-phy-stream
 Version: 4.0.0-r1
 Depends: libc, snodec-net-stdio
@@ -10628,6 +11702,23 @@ Description:  This package contains the module 'net-stdio-phy-stream' of SNode.C
 Filename: snodec-net-stdio-phy-stream_5.0.1-r1_mips_24kc.ipk
 Size: 6575
 SHA256sum: 2acb537bc9898fc36e1824d8f7e6cd28868cdae6c232a5d3027928be9915c9c8
+
+Package: snodec-net-stdio-phy-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-stdio
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-stdio-phy-stream' of SNode.C
+Filename: snodec-net-stdio-phy-stream_6.0.0-r1_mips_24kc.ipk
+Size: 6574
+SHA256sum: 0596e9bf0e6249bfa99818f53a6134b5d847116c158f2395c1e6af57f8bae829
 
 Package: snodec-net-stdio-stream
 Version: 4.0.0-r1
@@ -10748,6 +11839,23 @@ Filename: snodec-net-stdio-stream_5.0.1-r1_mips_24kc.ipk
 Size: 96803
 SHA256sum: 36133c1e8c6deacbb7d9c822986a2e69625ac4290ac0314a3b96bcdef1ed10a8
 
+Package: snodec-net-stdio-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-stdio-phy-stream, snodec-core-socket-stream-stdio
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 409600
+Description:  This package contains the module 'net-stdio-stream' of SNode.C
+Filename: snodec-net-stdio-stream_6.0.0-r1_mips_24kc.ipk
+Size: 97185
+SHA256sum: a534321b43e3111ceb1e306366450d7746215677b8be1dc5ddc770a0291ae382
+
 Package: snodec-net-stdio
 Version: 4.0.0-r1
 Depends: libc, snodec-net
@@ -10866,6 +11974,23 @@ Description:  This package contains the module 'net-stdio' of SNode.C
 Filename: snodec-net-stdio_5.0.1-r1_mips_24kc.ipk
 Size: 96762
 SHA256sum: ff0ee7448e7a58eb33d2f723978dd4021bb78814d01d00e1aa6b8b2c8bd161e3
+
+Package: snodec-net-stdio
+Version: 6.0.0-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-stdio' of SNode.C
+Filename: snodec-net-stdio_6.0.0-r1_mips_24kc.ipk
+Size: 96759
+SHA256sum: 3dc991d50e9a007b06fe6448a37ab45095c5292d1fa7634c20135c73f71ab869
 
 Package: snodec-net-un-dgram
 Version: 2.1.2-r2
@@ -11020,6 +12145,23 @@ Filename: snodec-net-un-dgram_5.0.1-r1_mips_24kc.ipk
 Size: 12766
 SHA256sum: 4cef6b4e610e34aab2df3bf23b6928cf72426e39eb8a6700a1460c568ceef097
 
+Package: snodec-net-un-dgram
+Version: 6.0.0-r1
+Depends: libc, snodec-net-un-phy, snodec-net-un
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-un-dgram' of SNode.C
+Filename: snodec-net-un-dgram_6.0.0-r1_mips_24kc.ipk
+Size: 12768
+SHA256sum: 4f772844122e0dd853400dbd6f7a1a42d141a297c7148fc0907fa4d20ce69dd2
+
 Package: snodec-net-un-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-phy
@@ -11172,6 +12314,23 @@ Description:  This package contains the module 'net-un-phy-stream' of SNode.C
 Filename: snodec-net-un-phy-stream_5.0.1-r1_mips_24kc.ipk
 Size: 14783
 SHA256sum: f237022e018e0dd68c05359d695a347b741b6307819586d912d7a4aabafca192
+
+Package: snodec-net-un-phy-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-un-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-un-phy-stream' of SNode.C
+Filename: snodec-net-un-phy-stream_6.0.0-r1_mips_24kc.ipk
+Size: 14778
+SHA256sum: 45a2845bf780bd670373f426f962a03f46e9f992e27377560652692253320b1e
 
 Package: snodec-net-un-phy
 Version: 2.1.2-r2
@@ -11326,6 +12485,23 @@ Filename: snodec-net-un-phy_5.0.1-r1_mips_24kc.ipk
 Size: 5490
 SHA256sum: a3028829609f60755b7fa49e6def2dd93f93265be7d9c86534bac4d7804d8712
 
+Package: snodec-net-un-phy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-un
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'net-un-phy' of SNode.C
+Filename: snodec-net-un-phy_6.0.0-r1_mips_24kc.ipk
+Size: 5486
+SHA256sum: e1cb33a06dc1be06aba87ef7dbfe24f4aec215040f7ec733a90b459f311f698e
+
 Package: snodec-net-un-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-legacy
@@ -11478,6 +12654,23 @@ Description:  This package contains the module 'net-un-stream-legacy' of SNode.C
 Filename: snodec-net-un-stream-legacy_5.0.1-r1_mips_24kc.ipk
 Size: 139105
 SHA256sum: b93960673ed44829aa3a43a9ee4c8e58ab7a2f402b3fe9ad97d981a1b19a8b60
+
+Package: snodec-net-un-stream-legacy
+Version: 6.0.0-r1
+Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 532480
+Description:  This package contains the module 'net-un-stream-legacy' of SNode.C
+Filename: snodec-net-un-stream-legacy_6.0.0-r1_mips_24kc.ipk
+Size: 139407
+SHA256sum: 9cac91156fd895a8d5bec00d3cdb3473035b1cf0509b27a2869b8fc77146e774
 
 Package: snodec-net-un-stream-tls
 Version: 2.1.2-r2
@@ -11632,6 +12825,23 @@ Filename: snodec-net-un-stream-tls_5.0.1-r1_mips_24kc.ipk
 Size: 174442
 SHA256sum: 399bb5df4c4eb0ef1764cbaef9286f60555fc8c74ec21436fa4661ca7f63701f
 
+Package: snodec-net-un-stream-tls
+Version: 6.0.0-r1
+Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 665600
+Description:  This package contains the module 'net-un-stream-tls' of SNode.C
+Filename: snodec-net-un-stream-tls_6.0.0-r1_mips_24kc.ipk
+Size: 175011
+SHA256sum: 7588e660f4eb5065423f2a6b9746ac0b1b3192333c961fc5f45a707e799bc89e
+
 Package: snodec-net-un-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-phy-stream
@@ -11784,6 +12994,23 @@ Description:  This package contains the module 'net-un-stream' of SNode.C
 Filename: snodec-net-un-stream_5.0.1-r1_mips_24kc.ipk
 Size: 72747
 SHA256sum: 223da95c22830cc679e97fc20e0a59375d1181316867ae97c0d0b41dc8426d59
+
+Package: snodec-net-un-stream
+Version: 6.0.0-r1
+Depends: libc, snodec-net-un-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-un-stream' of SNode.C
+Filename: snodec-net-un-stream_6.0.0-r1_mips_24kc.ipk
+Size: 72729
+SHA256sum: 6dc7c2465cbe4621282d52a5336016e9c55656e150c0f79c3468341f34061e90
 
 Package: snodec-net-un
 Version: 2.1.2-r2
@@ -11938,6 +13165,23 @@ Filename: snodec-net-un_5.0.1-r1_mips_24kc.ipk
 Size: 82995
 SHA256sum: 1d6e567cfb00b01786b3296226fc261d050dff79430c622a542df8a44f039094
 
+Package: snodec-net-un
+Version: 6.0.0-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'net-un' of SNode.C
+Filename: snodec-net-un_6.0.0-r1_mips_24kc.ipk
+Size: 83005
+SHA256sum: e32d2ce29daafb02aca40d8ca17193410fc2f09bfe1d1d9aa3d3cfb86274cf3e
+
 Package: snodec-net
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket
@@ -12090,6 +13334,23 @@ Description:  This package contains the module 'net' of SNode.C
 Filename: snodec-net_5.0.1-r1_mips_24kc.ipk
 Size: 148208
 SHA256sum: 4b0f03019667c3035f65098dea0fe03b8ea3087bae2929ebe38ed9ee9d5e4a82
+
+Package: snodec-net
+Version: 6.0.0-r1
+Depends: libc, snodec-core-socket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 532480
+Description:  This package contains the module 'net' of SNode.C
+Filename: snodec-net_6.0.0-r1_mips_24kc.ipk
+Size: 148219
+SHA256sum: 4930b357fd534cb13d8cb77f0acd9a6ae1072ea7f44b49b6f556cc62ed73541a
 
 Package: snodec-utils
 Version: 2.1.2-r2
@@ -12244,6 +13505,23 @@ Filename: snodec-utils_5.0.1-r1_mips_24kc.ipk
 Size: 211690
 SHA256sum: 44f0773ea43138b57d32421973494bf313746597420816a0ea5a1fe2f50ff44b
 
+Package: snodec-utils
+Version: 6.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 604160
+Description:  This package contains the module 'utils' of SNode.C
+Filename: snodec-utils_6.0.0-r1_mips_24kc.ipk
+Size: 209652
+SHA256sum: f4b1f8889d4a6d5f4a693a6c87a1c361eb73536081c8e67fae0aaed736563e3b
+
 Package: snodec-websocket-client
 Version: 2.1.2-r2
 Depends: libc, snodec-websocket, snodec-http-client
@@ -12396,6 +13674,23 @@ Description:  This package contains the module 'websocket-client' of SNode.C
 Filename: snodec-websocket-client_5.0.1-r1_mips_24kc.ipk
 Size: 87138
 SHA256sum: d7f99a085fa1866347b872379cb5d3a9736584573a52390e90ed59484b582c8e
+
+Package: snodec-websocket-client
+Version: 6.0.0-r1
+Depends: libc, snodec-websocket, snodec-http-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'websocket-client' of SNode.C
+Filename: snodec-websocket-client_6.0.0-r1_mips_24kc.ipk
+Size: 87140
+SHA256sum: 09663411ed12f87b3b913060c6b5ad335287e537616c6a39a733e7e9c8a7ca9b
 
 Package: snodec-websocket-server
 Version: 2.1.2-r2
@@ -12550,6 +13845,23 @@ Filename: snodec-websocket-server_5.0.1-r1_mips_24kc.ipk
 Size: 91690
 SHA256sum: 6956fcd1090a8c8a809b7c2e50ad29403a30890a39aa97878d737b5ad9c2345c
 
+Package: snodec-websocket-server
+Version: 6.0.0-r1
+Depends: libc, snodec-websocket, snodec-http-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 276480
+Description:  This package contains the module 'websocket-server' of SNode.C
+Filename: snodec-websocket-server_6.0.0-r1_mips_24kc.ipk
+Size: 91702
+SHA256sum: 42419b26617d54e2413c88da4172d4269acde248dc62535572ad7d1bbd02dad4
+
 Package: snodec-websocket
 Version: 2.1.2-r2
 Depends: libc, snodec-utils
@@ -12702,6 +14014,23 @@ Description:  This package contains the module 'websocket' of SNode.C
 Filename: snodec-websocket_5.0.1-r1_mips_24kc.ipk
 Size: 11184
 SHA256sum: ecc96ce988ac5812c9966346cf9c7fb621ebfeb500aabddcf3f3942dccee8079
+
+Package: snodec-websocket
+Version: 6.0.0-r1
+Depends: libc, snodec-utils
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 71680
+Description:  This package contains the module 'websocket' of SNode.C
+Filename: snodec-websocket_6.0.0-r1_mips_24kc.ipk
+Size: 11182
+SHA256sum: e5bf6b462906624bcf7195aca564e98a29cd56585a7b8fd5df83c94b2c41f18d
 
 Package: snodec
 Version: 2.1.2-r2
@@ -12864,4 +14193,22 @@ Description:  This meta-package selects all SNode.C runtime modules, demonstrati
 Filename: snodec_5.0.1-r1_mips_24kc.ipk
 Size: 1066
 SHA256sum: 0aa12f63117fd3077596312ec790587a7014d0d577adb855412e28501d1bc3ce
+
+Package: snodec
+Version: 6.0.0-r1
+Depends: libc, snodec-apps, snodec-control, snodec-core-mux-epoll, snodec-core-mux-poll, snodec-core-mux-select, snodec-net-in-stream-legacy, snodec-net-in-stream-tls, snodec-net-in6-stream-legacy, snodec-net-in6-stream-tls, snodec-net-l2-stream-legacy, snodec-net-l2-stream-tls, snodec-net-rc-stream-legacy, snodec-net-rc-stream-tls, snodec-net-un-stream-legacy, snodec-net-un-stream-tls, snodec-net-un-dgram, snodec-http-server-express, snodec-http-server-express-legacy-in, snodec-http-server-express-legacy-in6, snodec-http-server-express-legacy-rc, snodec-http-server-express-legacy-un, snodec-http-server-express-tls-in, snodec-http-server-express-tls-in6, snodec-http-server-express-tls-rc, snodec-http-server-express-tls-un, snodec-http-client, snodec-websocket-server, snodec-websocket-client, snodec-mqtt-server-websocket, snodec-mqtt-client-websocket, snodec-db-mariadb
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: mips_24kc
+Installed-Size: 10240
+Description:  This meta-package selects all SNode.C runtime modules, demonstration
+ applications and the control tool.
+Filename: snodec_6.0.0-r1_mips_24kc.ipk
+Size: 1069
+SHA256sum: 7b929a78575e8a4bfbfccec9c9a93b68d8f358ec317011ab005793af9e5b6685
 

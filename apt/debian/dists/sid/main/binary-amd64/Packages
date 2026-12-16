@@ -1112,6 +1112,19 @@ Size: 629754
 SHA256: 728b63b0dd72e9c70bb492daf8d91053ffd0e7293fe84588992c8464ae0537bb
 
 Architecture: amd64
+Depends: snodec-http-server-express-legacy-in (= 6.0.0-1~sid), snodec-http-client (= 6.0.0-1~sid), snodec-net-in-stream-tls (= 6.0.0-1~sid), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-11~sid
+Installed-Size: 2853
+Filename: pool/main/snodec-idp/debian-sid-amd64/snodec-idp-client-dev_2.1.0-11~sid_amd64.deb
+Size: 629752
+SHA256: 0bc8e85e3e2f2b924b632d8f198d7e884058fb41b61b1f39e04002b41bdfc06a
+
+Architecture: amd64
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), libssl-dev, nlohmann-json3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1201,6 +1214,19 @@ Installed-Size: 916
 Filename: pool/main/snodec-idp/debian-sid-amd64/snodec-idp-example_2.1.0-10~sid_amd64.deb
 Size: 350350
 SHA256: 49e99bafb69a30ddfe067fd9e77a8229f8c18c0573f338faf2da1631c9c4e413
+
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~sid), snodec-core-socket (= 6.0.0-1~sid), snodec-core-socket-stream (= 6.0.0-1~sid), snodec-http (= 6.0.0-1~sid), snodec-http-client (= 6.0.0-1~sid), snodec-http-server (= 6.0.0-1~sid), snodec-http-server-express (= 6.0.0-1~sid), snodec-logger (= 6.0.0-1~sid), snodec-net (= 6.0.0-1~sid), snodec-net-in (= 6.0.0-1~sid), snodec-net-in-stream-legacy (= 6.0.0-1~sid), snodec-net-in-stream-tls (= 6.0.0-1~sid), snodec-utils (= 6.0.0-1~sid)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-11~sid
+Installed-Size: 916
+Filename: pool/main/snodec-idp/debian-sid-amd64/snodec-idp-example_2.1.0-11~sid_amd64.deb
+Size: 350344
+SHA256: 07a445ff65a022e1dfb23d4aae6d8ddf280ee9a366c476067c48e04aed9276e4
 
 Architecture: amd64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
@@ -1294,6 +1320,19 @@ Size: 727654
 SHA256: ad43da79d95697db73004cee064649f9906ed416dad8ed1c21f73fcdad64ae2d
 
 Architecture: amd64
+Depends: snodec-idp-client-dev (= 2.1.0-11~sid), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-11~sid
+Installed-Size: 2955
+Filename: pool/main/snodec-idp/debian-sid-amd64/snodec-idp-server-dev_2.1.0-11~sid_amd64.deb
+Size: 727650
+SHA256: adb956ca8be31f0102621e542385aad5aa2afd0cc4245b8feec10f635f1f6424
+
+Architecture: amd64
 Depends: snodec-idp-client-dev (= 2.1.0-4~sid), libsqlite3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1383,6 +1422,19 @@ Installed-Size: 1624
 Filename: pool/main/snodec-idp/debian-sid-amd64/snodec-idp_2.1.0-10~sid_amd64.deb
 Size: 657986
 SHA256: 180fa7fe4e2746c83745a6c99875bfb876e301a09bea470dc9f23473d934ec24
+
+Architecture: amd64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~sid), snodec-core-socket (= 6.0.0-1~sid), snodec-core-socket-stream (= 6.0.0-1~sid), snodec-http (= 6.0.0-1~sid), snodec-http-client (= 6.0.0-1~sid), snodec-http-server (= 6.0.0-1~sid), snodec-http-server-express (= 6.0.0-1~sid), snodec-logger (= 6.0.0-1~sid), snodec-net (= 6.0.0-1~sid), snodec-net-in (= 6.0.0-1~sid), snodec-net-in-stream-legacy (= 6.0.0-1~sid), snodec-net-in-stream-tls (= 6.0.0-1~sid), snodec-utils (= 6.0.0-1~sid)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-11~sid
+Installed-Size: 1624
+Filename: pool/main/snodec-idp/debian-sid-amd64/snodec-idp_2.1.0-11~sid_amd64.deb
+Size: 657980
+SHA256: 35142bfbab4d668f7bb5960dd2d3d0ff43194838fcce1c78dd1954fa94551387
 
 Architecture: amd64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
