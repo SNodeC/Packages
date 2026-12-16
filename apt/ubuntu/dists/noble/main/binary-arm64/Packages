@@ -1008,6 +1008,19 @@ Size: 612742
 SHA256: 2ed93ffe82d321583f647193b05db6fe3a3f8ed85ed388c002dd2f58da89c294
 
 Architecture: arm64
+Depends: snodec-http-server-express-legacy-in (= 6.0.0-1~noble), snodec-http-client (= 6.0.0-1~noble), snodec-net-in-stream-tls (= 6.0.0-1~noble), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-11~noble
+Installed-Size: 2918
+Filename: pool/main/snodec-idp/ubuntu-noble-arm64/snodec-idp-client-dev_2.1.0-11~noble_arm64.deb
+Size: 612750
+SHA256: 4a9ff76a36021f45f601242190a04dd55d2ac12f5841b3754ec99426116f0e91
+
+Architecture: arm64
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~noble), snodec-http-client (= 4.0.0-1~noble), snodec-net-in-stream-tls (= 4.0.0-1~noble), libssl-dev, nlohmann-json3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1097,6 +1110,19 @@ Installed-Size: 890
 Filename: pool/main/snodec-idp/ubuntu-noble-arm64/snodec-idp-example_2.1.0-10~noble_arm64.deb
 Size: 319634
 SHA256: 11efd9a0fbf2d3ddd01d7b4b254fd9f119b1c3ca3df91a7e3e82d0fbb6439378
+
+Architecture: arm64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), snodec-core (= 6.0.0-1~noble), snodec-core-socket (= 6.0.0-1~noble), snodec-core-socket-stream (= 6.0.0-1~noble), snodec-http (= 6.0.0-1~noble), snodec-http-client (= 6.0.0-1~noble), snodec-http-server (= 6.0.0-1~noble), snodec-http-server-express (= 6.0.0-1~noble), snodec-logger (= 6.0.0-1~noble), snodec-net (= 6.0.0-1~noble), snodec-net-in (= 6.0.0-1~noble), snodec-net-in-stream-legacy (= 6.0.0-1~noble), snodec-net-in-stream-tls (= 6.0.0-1~noble), snodec-utils (= 6.0.0-1~noble)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-11~noble
+Installed-Size: 890
+Filename: pool/main/snodec-idp/ubuntu-noble-arm64/snodec-idp-example_2.1.0-11~noble_arm64.deb
+Size: 319626
+SHA256: 61c5e996724017c18367f726ec53a8bdd6dec9b27058ec59d23e0dca41b06dd8
 
 Architecture: arm64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), snodec-core (= 4.0.0-1~noble), snodec-core-socket (= 4.0.0-1~noble), snodec-core-socket-stream (= 4.0.0-1~noble), snodec-http (= 4.0.0-1~noble), snodec-http-client (= 4.0.0-1~noble), snodec-http-server (= 4.0.0-1~noble), snodec-http-server-express (= 4.0.0-1~noble), snodec-logger (= 4.0.0-1~noble), snodec-net (= 4.0.0-1~noble), snodec-net-in (= 4.0.0-1~noble), snodec-net-in-stream-legacy (= 4.0.0-1~noble), snodec-net-in-stream-tls (= 4.0.0-1~noble), snodec-utils (= 4.0.0-1~noble)
@@ -1190,6 +1216,19 @@ Size: 694174
 SHA256: 3c6f44594993bcc591f8ba8d19c8172551f6bc3f5c64e4dc5d7fb8a1ba9fe291
 
 Architecture: arm64
+Depends: snodec-idp-client-dev (= 2.1.0-11~noble), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-11~noble
+Installed-Size: 2826
+Filename: pool/main/snodec-idp/ubuntu-noble-arm64/snodec-idp-server-dev_2.1.0-11~noble_arm64.deb
+Size: 694166
+SHA256: 76f0c4454ba54d591196d88c0620c2977434abb9d87f91fd3c878a0cbefe731d
+
+Architecture: arm64
 Depends: snodec-idp-client-dev (= 2.1.0-4~noble), libsqlite3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1279,6 +1318,19 @@ Installed-Size: 1490
 Filename: pool/main/snodec-idp/ubuntu-noble-arm64/snodec-idp_2.1.0-10~noble_arm64.deb
 Size: 597726
 SHA256: 34e63556623e6a8f6dc6fd8e088e0a9849c0d444241f116ebe776b77d3f668c5
+
+Architecture: arm64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), snodec-core (= 6.0.0-1~noble), snodec-core-socket (= 6.0.0-1~noble), snodec-core-socket-stream (= 6.0.0-1~noble), snodec-http (= 6.0.0-1~noble), snodec-http-client (= 6.0.0-1~noble), snodec-http-server (= 6.0.0-1~noble), snodec-http-server-express (= 6.0.0-1~noble), snodec-logger (= 6.0.0-1~noble), snodec-net (= 6.0.0-1~noble), snodec-net-in (= 6.0.0-1~noble), snodec-net-in-stream-legacy (= 6.0.0-1~noble), snodec-net-in-stream-tls (= 6.0.0-1~noble), snodec-utils (= 6.0.0-1~noble)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-11~noble
+Installed-Size: 1490
+Filename: pool/main/snodec-idp/ubuntu-noble-arm64/snodec-idp_2.1.0-11~noble_arm64.deb
+Size: 597720
+SHA256: db979cae9f7c74f8e1b35ba8007a0414db40bd565a96f3cdd047d6b813525723
 
 Architecture: arm64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), snodec-core (= 4.0.0-1~noble), snodec-core-socket (= 4.0.0-1~noble), snodec-core-socket-stream (= 4.0.0-1~noble), snodec-http (= 4.0.0-1~noble), snodec-http-client (= 4.0.0-1~noble), snodec-http-server (= 4.0.0-1~noble), snodec-http-server-express (= 4.0.0-1~noble), snodec-logger (= 4.0.0-1~noble), snodec-net (= 4.0.0-1~noble), snodec-net-in (= 4.0.0-1~noble), snodec-net-in-stream-legacy (= 4.0.0-1~noble), snodec-net-in-stream-tls (= 4.0.0-1~noble), snodec-utils (= 4.0.0-1~noble)
