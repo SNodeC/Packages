@@ -693,6 +693,19 @@ Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-idp-client-dev
 Priority: optional
 Section: devel
+Version: 2.1.0-6~trixie
+Installed-Size: 6550
+Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp-client-dev_2.1.0-6~trixie_riscv64.deb
+Size: 1296838
+SHA256: 19c59c2f48ce091a71c825c42cbef52b3c3db91e393b6e2dc2c056f7432f01e8
+
+Architecture: riscv64
+Depends: snodec-http-server-express-legacy-in (= 6.0.0-1~trixie), snodec-http-client (= 6.0.0-1~trixie), snodec-net-in-stream-tls (= 6.0.0-1~trixie), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
 Version: 2.2.0-1~trixie
 Installed-Size: 6549
 Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp-client-dev_2.2.0-1~trixie_riscv64.deb
@@ -750,6 +763,19 @@ Installed-Size: 785
 Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp-example_2.1.0-5~trixie_riscv64.deb
 Size: 321868
 SHA256: 12fd25bbb9933d52e77951625014ff8e18061f31370e50ec6800ce5e8426445e
+
+Architecture: riscv64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~trixie), snodec-core-socket (= 6.0.0-1~trixie), snodec-core-socket-stream (= 6.0.0-1~trixie), snodec-http (= 6.0.0-1~trixie), snodec-http-client (= 6.0.0-1~trixie), snodec-http-server (= 6.0.0-1~trixie), snodec-http-server-express (= 6.0.0-1~trixie), snodec-logger (= 6.0.0-1~trixie), snodec-net (= 6.0.0-1~trixie), snodec-net-in (= 6.0.0-1~trixie), snodec-net-in-stream-legacy (= 6.0.0-1~trixie), snodec-net-in-stream-tls (= 6.0.0-1~trixie), snodec-utils (= 6.0.0-1~trixie)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.1.0-6~trixie
+Installed-Size: 785
+Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp-example_2.1.0-6~trixie_riscv64.deb
+Size: 321858
+SHA256: e00afcc784ca48d8bd0da54d6531e46c9ce808870719609a60aa07bedeae9397
 
 Architecture: riscv64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~trixie), snodec-core-socket (= 6.0.0-1~trixie), snodec-core-socket-stream (= 6.0.0-1~trixie), snodec-http (= 6.0.0-1~trixie), snodec-http-client (= 6.0.0-1~trixie), snodec-http-server (= 6.0.0-1~trixie), snodec-http-server-express (= 6.0.0-1~trixie), snodec-logger (= 6.0.0-1~trixie), snodec-net (= 6.0.0-1~trixie), snodec-net-in (= 6.0.0-1~trixie), snodec-net-in-stream-legacy (= 6.0.0-1~trixie), snodec-net-in-stream-tls (= 6.0.0-1~trixie), snodec-utils (= 6.0.0-1~trixie)
@@ -817,6 +843,19 @@ Size: 1476504
 SHA256: f00a55241dcab0083d06a60bfad1ee5ce637953b9fed881388c033be452e53d4
 
 Architecture: riscv64
+Depends: snodec-idp-client-dev (= 2.1.0-6~trixie), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.1.0-6~trixie
+Installed-Size: 7134
+Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp-server-dev_2.1.0-6~trixie_riscv64.deb
+Size: 1476502
+SHA256: 3717ab3834e4758f740467613a52dd6ebf16460a0705b2a87f45d4a4a58687a7
+
+Architecture: riscv64
 Depends: snodec-idp-client-dev (= 2.2.0-1~trixie), libsqlite3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -880,6 +919,19 @@ Installed-Size: 1256
 Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp_2.1.0-5~trixie_riscv64.deb
 Size: 598342
 SHA256: 14d0d657f3760ddeaa37c4262cfa80dc1a75fb2095b4af54f3eeb38773eeaa3a
+
+Architecture: riscv64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~trixie), snodec-core-socket (= 6.0.0-1~trixie), snodec-core-socket-stream (= 6.0.0-1~trixie), snodec-http (= 6.0.0-1~trixie), snodec-http-client (= 6.0.0-1~trixie), snodec-http-server (= 6.0.0-1~trixie), snodec-http-server-express (= 6.0.0-1~trixie), snodec-logger (= 6.0.0-1~trixie), snodec-net (= 6.0.0-1~trixie), snodec-net-in (= 6.0.0-1~trixie), snodec-net-in-stream-legacy (= 6.0.0-1~trixie), snodec-net-in-stream-tls (= 6.0.0-1~trixie), snodec-utils (= 6.0.0-1~trixie)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.1.0-6~trixie
+Installed-Size: 1256
+Filename: pool/main/snodec-idp/debian-trixie-riscv64/snodec-idp_2.1.0-6~trixie_riscv64.deb
+Size: 598340
+SHA256: de34df8b68b0ab77c0b0826f65098c807800b30d2da1d310f7472cb57d760d7d
 
 Architecture: riscv64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~trixie), snodec-core-socket (= 6.0.0-1~trixie), snodec-core-socket-stream (= 6.0.0-1~trixie), snodec-http (= 6.0.0-1~trixie), snodec-http-client (= 6.0.0-1~trixie), snodec-http-server (= 6.0.0-1~trixie), snodec-http-server-express (= 6.0.0-1~trixie), snodec-logger (= 6.0.0-1~trixie), snodec-net (= 6.0.0-1~trixie), snodec-net-in (= 6.0.0-1~trixie), snodec-net-in-stream-legacy (= 6.0.0-1~trixie), snodec-net-in-stream-tls (= 6.0.0-1~trixie), snodec-utils (= 6.0.0-1~trixie)
