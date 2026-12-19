@@ -1482,6 +1482,23 @@ Filename: snodec-apps_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 6875712
 SHA256sum: b0c19984e94003bbc18cb775aa3372fd4a1e7b8157f0234c119eea3f458321de
 
+Package: snodec-apps
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in-stream-legacy, snodec-net-in-stream-tls, snodec-net-in6-stream-legacy, snodec-net-in6-stream-tls, snodec-net-l2-stream-legacy, snodec-net-l2-stream-tls, snodec-net-rc-stream-legacy, snodec-net-rc-stream-tls, snodec-net-un-stream-legacy, snodec-net-un-stream-tls, snodec-http-server-express, snodec-http-client, snodec-websocket-server, snodec-websocket-client, snodec-mqtt-server, snodec-mqtt-client, snodec-db-mariadb, snodec-mcp-server-http, snodec-mcp-client-http, snodec-net-stdio-stream, snodec-jsonrpc-server-websocket, snodec-jsonrpc-client-websocket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 23040000
+Description:  This package contains all demo applications of SNode.C.
+Filename: snodec-apps_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 7163213
+SHA256sum: 2cb52039d599c0d20e6b503281ad02c3146103c42acff2b62120c052f978f150
+
 Package: snodec-common
 Version: 2.1.2-r2
 Depends: libc, libstdcpp6
@@ -1682,6 +1699,26 @@ Filename: snodec-common_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 1105
 SHA256sum: 6f678c8beae3d1effa344e713a0d47702c5105d8d1a8a3b3b2ce58a7b425ef14
 
+Package: snodec-common
+Version: 7.0.0-r1
+Depends: libc, libstdcpp6
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+Require-User: snodec:snodec
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Description:  SNode.C is a very simple to use lightweight highly extendable event
+ driven layer-based framework for network applications in the spirit
+ of node.js written entirely in C++.
+Filename: snodec-common_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 1105
+SHA256sum: 363b4debbe6206403d2d2e6adc25c4f93baa78621ccdc87f67ca787fe3df7177
+
 Package: snodec-control
 Version: 2.1.2-r2
 Depends: libc, snodec-common
@@ -1851,6 +1888,23 @@ Description:  SNode.C control socket client
 Filename: snodec-control_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 94144
 SHA256sum: 0ffc41b52386a3a7c19fe56cb977dc45a201dd7c4e6743223dfddd050710e57b
+
+Package: snodec-control
+Version: 7.0.0-r1
+Depends: libc, snodec-common
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 276480
+Description:  SNode.C control socket client
+Filename: snodec-control_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 94144
+SHA256sum: 9d868d9080604da09d1da5afa9b59139a77cdb376d101c26c742bd39122d2828
 
 Package: snodec-core-mux-epoll
 Version: 2.1.2-r2
@@ -2022,6 +2076,23 @@ Filename: snodec-core-mux-epoll_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 14037
 SHA256sum: 2b44d69cb94cf646a041785df79012b0df1ec735af2e9891d067305d3cae4a40
 
+Package: snodec-core-mux-epoll
+Version: 7.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'core-mux-epoll' of SNode.C
+Filename: snodec-core-mux-epoll_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 13518
+SHA256sum: d127d4de6de140786d4353aa03ea2fb9fb7357a2483917604e96e3edd0bbd02c
+
 Package: snodec-core-mux-poll
 Version: 2.1.2-r2
 Depends: libc, snodec-logger
@@ -2191,6 +2262,23 @@ Description:  This package contains the module 'core-mux-poll' of SNode.C
 Filename: snodec-core-mux-poll_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 11503
 SHA256sum: ee5529a8b4363beb83ff41a0740b85cb7d85eec789538a4fadbe8dbf0ea79d17
+
+Package: snodec-core-mux-poll
+Version: 7.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'core-mux-poll' of SNode.C
+Filename: snodec-core-mux-poll_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 10491
+SHA256sum: c806731acf39d8196ae432f5a18383053b7c9ba62df17fe8b2044fec91608f4d
 
 Package: snodec-core-mux-select
 Version: 2.1.2-r2
@@ -2362,6 +2450,23 @@ Filename: snodec-core-mux-select_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 7919
 SHA256sum: 087fb70146253371cb46ae0634ee5a5e09837cda01b116e8a455112e50b2c15b
 
+Package: snodec-core-mux-select
+Version: 7.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'core-mux-select' of SNode.C
+Filename: snodec-core-mux-select_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 7934
+SHA256sum: 8ff30f76ffb7be2a724c177967f10f8e3d5af9a2bb2137bfd5b5b9eea2a93c1c
+
 Package: snodec-core-socket-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket-stream
@@ -2532,6 +2637,23 @@ Filename: snodec-core-socket-stream-legacy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5924
 SHA256sum: dda2194e2f8285781671f5adb8dcea20e9a945611289b40455cfc90ac1715b88
 
+Package: snodec-core-socket-stream-legacy
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'core-socket-stream-legacy' of SNode.C
+Filename: snodec-core-socket-stream-legacy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 6455
+SHA256sum: 6728dc239d2707b38dab8a3bbc9ee7ad46a61389b67c965b307a4676f1330517
+
 Package: snodec-core-socket-stream-stdio
 Version: 4.0.0-r1
 Depends: libc, snodec-core-socket-stream
@@ -2667,6 +2789,23 @@ Description:  This package contains the module 'core-socket-stream-stdio' of SNo
 Filename: snodec-core-socket-stream-stdio_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 90008
 SHA256sum: d8990947550663e68b404957c8a9ed48469a0fc9b2f9938d0ce1ffa5f61aedb5
+
+Package: snodec-core-socket-stream-stdio
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'core-socket-stream-stdio' of SNode.C
+Filename: snodec-core-socket-stream-stdio_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 91026
+SHA256sum: 760debd3e1d6e88c7e3c11f122eb651b87b6733ff1a62d660dba1be2cbd44562
 
 Package: snodec-core-socket-stream-tls
 Version: 2.1.2-r2
@@ -2838,6 +2977,23 @@ Filename: snodec-core-socket-stream-tls_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 36233
 SHA256sum: 9bb40a46d63b48f3754999d114eb19c905b71113736ed78dd170a92c573f6443
 
+Package: snodec-core-socket-stream-tls
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket-stream, libopenssl3
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Description:  This package contains the module 'core-socket-stream-tls' of SNode.C
+Filename: snodec-core-socket-stream-tls_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 35430
+SHA256sum: 0cd045508df7992a60c2e145bb68868dd5fe7f7a478870ab0335c468221bd70b
+
 Package: snodec-core-socket-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket
@@ -3007,6 +3163,23 @@ Description:  This package contains the module 'core-socket-stream' of SNode.C
 Filename: snodec-core-socket-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 103338
 SHA256sum: bd4b3dc4300482792447210b9c9a43f25fc5d15d750e24570fa3dca4caffcd01
+
+Package: snodec-core-socket-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'core-socket-stream' of SNode.C
+Filename: snodec-core-socket-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 105408
+SHA256sum: 3da5d8b3e3dd73e91f80f53502672415a591efecca66b0795df3dbedf3fcbc32
 
 Package: snodec-core-socket
 Version: 2.1.2-r2
@@ -3178,6 +3351,23 @@ Filename: snodec-core-socket_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 7868
 SHA256sum: ea2a6a89d18ca14a478f5c069e5bd3224f53cae481c668540eaa44edb7d18f61
 
+Package: snodec-core-socket
+Version: 7.0.0-r1
+Depends: libc, snodec-core
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'core-socket' of SNode.C
+Filename: snodec-core-socket_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 7923
+SHA256sum: ebb5395c70c29287e114de425b41aa014e4a74171cc573a762bc3874ea0d543a
+
 Package: snodec-core
 Version: 2.1.2-r2
 Depends: libc, snodec-utils, libatomic1, snodec-core-mux-epoll
@@ -3347,6 +3537,23 @@ Description:  This package contains the module 'core' of SNode.C
 Filename: snodec-core_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 131250
 SHA256sum: 93fbfce120773d12fa2485585b70f5475ca45f21b23119534d750d1d6b8fa14d
+
+Package: snodec-core
+Version: 7.0.0-r1
+Depends: libc, snodec-utils, libatomic1, snodec-core-mux-epoll
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Description:  This package contains the module 'core' of SNode.C
+Filename: snodec-core_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 135852
+SHA256sum: 82dc44dccc36d337522982e2ed1de24d0082c484e11fdfbd11fac11c8b9aa6d2
 
 Package: snodec-db-mariadb
 Version: 2.1.2-r2
@@ -3518,6 +3725,23 @@ Filename: snodec-db-mariadb_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 36015
 SHA256sum: 12e40058408669f3da447f6b0aa212e48651c27a87367273880991856b0c8138
 
+Package: snodec-db-mariadb
+Version: 7.0.0-r1
+Depends: libc, snodec-core, libmariadb3
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Description:  This package contains the module 'db-mariadb' of SNode.C
+Filename: snodec-db-mariadb_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 36253
+SHA256sum: 1aeb9d65aa7ce14d617fb778146fb23acff53d5b875d22c03b26d3b4ef4518c3
+
 Package: snodec-http-client
 Version: 2.1.2-r2
 Depends: libc, snodec-http
@@ -3687,6 +3911,23 @@ Description:  This package contains the module 'http-client' of SNode.C
 Filename: snodec-http-client_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 153948
 SHA256sum: 99dc135e5d1b18466bf0df151de3b756c1f4229b40fdf5c5cedcd2ae2d1c0736
+
+Package: snodec-http-client
+Version: 7.0.0-r1
+Depends: libc, snodec-http
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 532480
+Description:  This package contains the module 'http-client' of SNode.C
+Filename: snodec-http-client_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 153988
+SHA256sum: 24119900b56ac9739a4fa73bee22e950f0eaa253c5e74d60838a02143d1eaaa4
 
 Package: snodec-http-server-express-legacy-in6
 Version: 2.1.2-r2
@@ -3858,6 +4099,23 @@ Filename: snodec-http-server-express-legacy-in6_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93444
 SHA256sum: 168151304738c5546b807ebfb206fe749b569efa868f3410c9c8fa4a76c10240
 
+Package: snodec-http-server-express-legacy-in6
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-in6-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-in6' of SNode.C
+Filename: snodec-http-server-express-legacy-in6_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97438
+SHA256sum: 2006c977ddc67bd1137eed932e1d0a2d281660be7f0689bd239e427760f23105
+
 Package: snodec-http-server-express-legacy-in
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server-express, snodec-net-in-stream-legacy
@@ -4027,6 +4285,23 @@ Description:  This package contains the module 'http-server-express-legacy-in' o
 Filename: snodec-http-server-express-legacy-in_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93449
 SHA256sum: e07bdfb60d7e47b0d7e4b2bddfc79a07292b5594c3d7105a31be1e7d16585079
+
+Package: snodec-http-server-express-legacy-in
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-in-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-in' of SNode.C
+Filename: snodec-http-server-express-legacy-in_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97412
+SHA256sum: f107ff4f8debb3204338412561b51b8208c19967a21ca18cd2526678406f60db
 
 Package: snodec-http-server-express-legacy-rc
 Version: 2.1.2-r2
@@ -4198,6 +4473,23 @@ Filename: snodec-http-server-express-legacy-rc_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93391
 SHA256sum: 51b9f9a196adef65731b64845598b2d60339be75f61c439b5b2f80bd3720dcbd
 
+Package: snodec-http-server-express-legacy-rc
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-rc-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-rc' of SNode.C
+Filename: snodec-http-server-express-legacy-rc_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97293
+SHA256sum: 616e156b1f1bba14bc87df03e1000cae6ab2f2503a80ad0f1c1294a68c73d301
+
 Package: snodec-http-server-express-legacy-un
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server-express, snodec-net-un-stream-legacy
@@ -4367,6 +4659,23 @@ Description:  This package contains the module 'http-server-express-legacy-un' o
 Filename: snodec-http-server-express-legacy-un_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93431
 SHA256sum: 461aca3c935905bf66d0dc5b75ae1aa308d15f7a431807d3c5489df596668c2d
+
+Package: snodec-http-server-express-legacy-un
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server-express, snodec-net-un-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-legacy-un' of SNode.C
+Filename: snodec-http-server-express-legacy-un_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97302
+SHA256sum: cb5d3d81be3545912f4815cbc3ac5bfbbc37733fc133217c53fc42d54dd22fe5
 
 Package: snodec-http-server-express-tls-in6
 Version: 2.1.2-r2
@@ -4538,6 +4847,23 @@ Filename: snodec-http-server-express-tls-in6_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93324
 SHA256sum: 5b7a8a140141c6de593872eaa5e2d47b095b1b39b85df483d5910cdf34b89390
 
+Package: snodec-http-server-express-tls-in6
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in6-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-in6' of SNode.C
+Filename: snodec-http-server-express-tls-in6_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97347
+SHA256sum: 8edf603f5061dbcff28b0133e222f5d2779a7ae01e1af5e1430af7e9894bc6c3
+
 Package: snodec-http-server-express-tls-in
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in-stream-tls
@@ -4707,6 +5033,23 @@ Description:  This package contains the module 'http-server-express-tls-in' of S
 Filename: snodec-http-server-express-tls-in_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93360
 SHA256sum: 49a2607855d53dc386dc8896027b08a88752542be5b1cbc6ea3acb043416dbd9
+
+Package: snodec-http-server-express-tls-in
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-in-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-in' of SNode.C
+Filename: snodec-http-server-express-tls-in_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97355
+SHA256sum: 7b5d5495534459a97e1207ccf8c58a1ef8967c99331793990d0b49255b797869
 
 Package: snodec-http-server-express-tls-rc
 Version: 2.1.2-r2
@@ -4878,6 +5221,23 @@ Filename: snodec-http-server-express-tls-rc_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93320
 SHA256sum: 0856377599a5499b303f838fdcfd199d282efca02e710e959b8df3540bf0c801
 
+Package: snodec-http-server-express-tls-rc
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-rc-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-rc' of SNode.C
+Filename: snodec-http-server-express-tls-rc_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97286
+SHA256sum: 373ffc77eb78c8e5a019152af87435859be8e16c433ec08d6050f8ded1286470
+
 Package: snodec-http-server-express-tls-un
 Version: 2.1.2-r2
 Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-un-stream-tls
@@ -5047,6 +5407,23 @@ Description:  This package contains the module 'http-server-express-tls-un' of S
 Filename: snodec-http-server-express-tls-un_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 93365
 SHA256sum: b35be3564b4d05eacede3b5279dedeb20c3bcab918aaeb267ae9c629457522fb
+
+Package: snodec-http-server-express-tls-un
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server, snodec-http-server-express, snodec-net-un-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'http-server-express-tls-un' of SNode.C
+Filename: snodec-http-server-express-tls-un_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 97281
+SHA256sum: 7f580dea9ae75e71f40f7991eb82be1af243dedb7a7e5c4d73d1c82093e7fe3e
 
 Package: snodec-http-server-express
 Version: 2.1.2-r2
@@ -5218,6 +5595,23 @@ Filename: snodec-http-server-express_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 216539
 SHA256sum: 21612101afbcec046fd67a79732a1ed3ed38db44b921a5a082ae72643b1e457e
 
+Package: snodec-http-server-express
+Version: 7.0.0-r1
+Depends: libc, snodec-http-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 737280
+Description:  This package contains the module 'http-server-express' of SNode.C
+Filename: snodec-http-server-express_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 216535
+SHA256sum: dc548c75a1fa38fc9c75949cabdf53491f82421ed925d0bc9c2bc96d5a0d54a4
+
 Package: snodec-http-server
 Version: 2.1.2-r2
 Depends: libc, snodec-http
@@ -5387,6 +5781,23 @@ Description:  This package contains the module 'http-server' of SNode.C
 Filename: snodec-http-server_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 139627
 SHA256sum: 29ed2a725a4b27a0fb1912bc5243f1dd5ffbc6f36857161b9999e4ab16733243
+
+Package: snodec-http-server
+Version: 7.0.0-r1
+Depends: libc, snodec-http
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Description:  This package contains the module 'http-server' of SNode.C
+Filename: snodec-http-server_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 139934
+SHA256sum: 357c6016b73a2462817177f8798fcf62b8b8fcfb5f817b2153ae763f6276243a
 
 Package: snodec-http
 Version: 2.1.2-r2
@@ -5558,6 +5969,23 @@ Filename: snodec-http_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 147713
 SHA256sum: f08ec3db694b7f8035222e4d89957deb9cd9e4a8e984f49b2d7be18fed0d3512
 
+Package: snodec-http
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket-stream, libmagic
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Description:  This package contains the module 'http' of SNode.C
+Filename: snodec-http_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 147959
+SHA256sum: f1dea0f88867a4fea550d2a03bce4bbc761db522a1447a9c5eef9c021c431dee
+
 Package: snodec-jsonrpc-client-websocket
 Version: 4.0.0-r1
 Depends: libc, snodec-jsonrpc, snodec-websocket-client
@@ -5693,6 +6121,23 @@ Description:  This package contains the module 'jsonrpc-client-websocket' of SNo
 Filename: snodec-jsonrpc-client-websocket_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5325
 SHA256sum: d8a95af644b56ff0d188e7b3c162fb8dc82b0dbb338600eff27874efd60eedd1
+
+Package: snodec-jsonrpc-client-websocket
+Version: 7.0.0-r1
+Depends: libc, snodec-jsonrpc, snodec-websocket-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'jsonrpc-client-websocket' of SNode.C
+Filename: snodec-jsonrpc-client-websocket_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 5322
+SHA256sum: 70407ff1e242a06ba2f19a8639cb44a6ad45ff9e49f28b8f077bd4ecbef61e68
 
 Package: snodec-jsonrpc-server-websocket
 Version: 4.0.0-r1
@@ -5830,6 +6275,23 @@ Filename: snodec-jsonrpc-server-websocket_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5313
 SHA256sum: a0a71bf88b84329e5653cd229d5ac95a7029c3ab3dda9f27044c293e3ed07850
 
+Package: snodec-jsonrpc-server-websocket
+Version: 7.0.0-r1
+Depends: libc, snodec-jsonrpc, snodec-websocket-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'jsonrpc-server-websocket' of SNode.C
+Filename: snodec-jsonrpc-server-websocket_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 5310
+SHA256sum: d8b6133aed796ba64e7c29d42121f0c224f3de5aa61d859d8d6de4ba3d150dd7
+
 Package: snodec-jsonrpc
 Version: 4.0.0-r1
 Depends: libc, snodec-core-socket-stream
@@ -5965,6 +6427,23 @@ Description:  This package contains the module 'jsonrpc' of SNode.C
 Filename: snodec-jsonrpc_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 75089
 SHA256sum: e226f95d046939c66e193ac1d7a41f9fa03d5c31805c13a5527701fb8a4af2f5
+
+Package: snodec-jsonrpc
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 276480
+Description:  This package contains the module 'jsonrpc' of SNode.C
+Filename: snodec-jsonrpc_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 75076
+SHA256sum: affaea0f0b7846457b318db822c823814100e419b23a5d5687c82ff967f53a21
 
 Package: snodec-logger
 Version: 2.1.2-r2
@@ -6136,6 +6615,23 @@ Filename: snodec-logger_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 153372
 SHA256sum: 42a71909cf7b2a94d08a7986b9138ae2bd96c5e5593d2ba72f13467ad91656d8
 
+Package: snodec-logger
+Version: 7.0.0-r1
+Depends: libc, snodec-common
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 532480
+Description:  This package contains the module 'logger' of SNode.C
+Filename: snodec-logger_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 153387
+SHA256sum: 1ed0663478369101d7f661fa652a04cf6db7ced5b1e1f7abd6accb447b3fd012
+
 Package: snodec-mcp-client-http
 Version: 4.0.0-r1
 Depends: libc, snodec-mcp-client, snodec-http-client, snodec-net-in-stream-legacy, snodec-net-in-stream-tls
@@ -6271,6 +6767,23 @@ Description:  This package contains the module 'mcp-client-http' of SNode.C
 Filename: snodec-mcp-client-http_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 184822
 SHA256sum: 864f411a31d214c0c0e2e403bbcb2ab7cddaf9d9da3a753cc6ea19477b630248
+
+Package: snodec-mcp-client-http
+Version: 7.0.0-r1
+Depends: libc, snodec-mcp-client, snodec-http-client, snodec-net-in-stream-legacy, snodec-net-in-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 798720
+Description:  This package contains the module 'mcp-client-http' of SNode.C
+Filename: snodec-mcp-client-http_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 192367
+SHA256sum: 81afba1691ca29e5a081491f798cf35ce2498ea81571607a7f8156f03f6869c1
 
 Package: snodec-mcp-client
 Version: 4.0.0-r1
@@ -6408,6 +6921,23 @@ Filename: snodec-mcp-client_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 112580
 SHA256sum: e49f698d0ff452463240df95ea4198cd2562870cf06ad520a7f3f9f9c1d8e4f5
 
+Package: snodec-mcp-client
+Version: 7.0.0-r1
+Depends: libc, snodec-mcp, snodec-jsonrpc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 399360
+Description:  This package contains the module 'mcp-client' of SNode.C
+Filename: snodec-mcp-client_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 112535
+SHA256sum: adc48ee242f1a203d1857b2920916fac06dbc82cec6ca22a39be34f4ed07a893
+
 Package: snodec-mcp-server-http
 Version: 4.0.0-r1
 Depends: libc, snodec-mcp-server, snodec-http-server-express
@@ -6543,6 +7073,23 @@ Description:  This package contains the module 'mcp-server-http' of SNode.C
 Filename: snodec-mcp-server-http_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 159136
 SHA256sum: 7b728b8f0f816fcaea6276b65cbff71c0b50ca073601d5c9aaf548db964d31c4
+
+Package: snodec-mcp-server-http
+Version: 7.0.0-r1
+Depends: libc, snodec-mcp-server, snodec-http-server-express
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 532480
+Description:  This package contains the module 'mcp-server-http' of SNode.C
+Filename: snodec-mcp-server-http_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 159158
+SHA256sum: 174caf1d2117aa40a6370bb5ace23ef2faf2d76cf2ea9b3f0e63a7f680395d86
 
 Package: snodec-mcp-server
 Version: 4.0.0-r1
@@ -6680,6 +7227,23 @@ Filename: snodec-mcp-server_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 271964
 SHA256sum: 6634ff3bb15db8967950124d4923ded8aea7dc7e185706b27a6cfd96f025147e
 
+Package: snodec-mcp-server
+Version: 7.0.0-r1
+Depends: libc, snodec-mcp, snodec-jsonrpc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 931840
+Description:  This package contains the module 'mcp-server' of SNode.C
+Filename: snodec-mcp-server_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 271992
+SHA256sum: 98be288a4d711c65cf88e121b65f2c2e7408663ad71dbfed5d152b60738bf007
+
 Package: snodec-mcp
 Version: 4.0.0-r1
 Depends: libc, snodec-utils, snodec-core, snodec-jsonrpc, libpcre2
@@ -6815,6 +7379,23 @@ Description:  This package contains the module 'mcp' of SNode.C
 Filename: snodec-mcp_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 269401
 SHA256sum: 14cc91835ca479845a024d87b3578974638fdf626d7c3808458ee9c317be1947
+
+Package: snodec-mcp
+Version: 7.0.0-r1
+Depends: libc, snodec-utils, snodec-core, snodec-jsonrpc, libpcre2
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 880640
+Description:  This package contains the module 'mcp' of SNode.C
+Filename: snodec-mcp_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 269408
+SHA256sum: ca63bc66c2b2fb779aaf9953d4a741bb0708a383f5e018a09aeed97a0d630a06
 
 Package: snodec-mqtt-client-websocket
 Version: 2.1.2-r2
@@ -6986,6 +7567,23 @@ Filename: snodec-mqtt-client-websocket_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 10555
 SHA256sum: f1df8f1ae86c2802acaff21112071a863417501b34c7cbadf4aa512d85fc83bc
 
+Package: snodec-mqtt-client-websocket
+Version: 7.0.0-r1
+Depends: libc, snodec-mqtt-client, snodec-websocket-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'mqtt-client-websocket' of SNode.C
+Filename: snodec-mqtt-client-websocket_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 9070
+SHA256sum: c33a83f375ba52449d10ec40ab8f2abf80c65a2ca2fe4b72804f8da491a93d30
+
 Package: snodec-mqtt-client
 Version: 2.1.2-r2
 Depends: libc, snodec-mqtt
@@ -7155,6 +7753,23 @@ Description:  This package contains the module 'mqtt-client' of SNode.C
 Filename: snodec-mqtt-client_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 60620
 SHA256sum: d0bbdda4dd6ac217e90e2705032a7c8c5a9c8b7a6621e0332c720a173e8bd02f
+
+Package: snodec-mqtt-client
+Version: 7.0.0-r1
+Depends: libc, snodec-mqtt
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 204800
+Description:  This package contains the module 'mqtt-client' of SNode.C
+Filename: snodec-mqtt-client_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 60650
+SHA256sum: 413a91bd78a734520ca3f8a2b5b29f88d8b8e45d7d374683b81eb48d1f65bf6e
 
 Package: snodec-mqtt-server-websocket
 Version: 2.1.2-r2
@@ -7326,6 +7941,23 @@ Filename: snodec-mqtt-server-websocket_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 10533
 SHA256sum: cb825150b68986fdb972aa4b498afa84b56509df5008e25ea3d9e4384fbd3332
 
+Package: snodec-mqtt-server-websocket
+Version: 7.0.0-r1
+Depends: libc, snodec-mqtt-server, snodec-websocket-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'mqtt-server-websocket' of SNode.C
+Filename: snodec-mqtt-server-websocket_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 9064
+SHA256sum: 9a85d8c7a3aa55f6e14f3f58299d490e3dcdaf7a1c1b2d4b9be136aa32497343
+
 Package: snodec-mqtt-server
 Version: 2.1.2-r2
 Depends: libc, snodec-mqtt
@@ -7495,6 +8127,23 @@ Description:  This package contains the module 'mqtt-server' of SNode.C
 Filename: snodec-mqtt-server_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 111175
 SHA256sum: a2508b542800d57f2e80707eb8e98417ae98b159bb5d9a33bec65817f857ca15
+
+Package: snodec-mqtt-server
+Version: 7.0.0-r1
+Depends: libc, snodec-mqtt
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 399360
+Description:  This package contains the module 'mqtt-server' of SNode.C
+Filename: snodec-mqtt-server_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 111163
+SHA256sum: f948eccb3981d75b4cdf7bbc3bd40fc57d50b0aa442609a466225722a8510bf4
 
 Package: snodec-mqtt
 Version: 2.1.2-r2
@@ -7666,6 +8315,23 @@ Filename: snodec-mqtt_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 76321
 SHA256sum: b53fc690be5c528e99369a2d70eb735a4ed781f2ea49263d60d69a69fe17c139
 
+Package: snodec-mqtt
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 276480
+Description:  This package contains the module 'mqtt' of SNode.C
+Filename: snodec-mqtt_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 75701
+SHA256sum: 385148912bcad6a07064a854edb84246d7b0aafa1882827693b43f2ef70e1337
+
 Package: snodec-net-in-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-phy
@@ -7835,6 +8501,23 @@ Description:  This package contains the module 'net-in-phy-stream' of SNode.C
 Filename: snodec-net-in-phy-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 4938
 SHA256sum: cc5ed935f70f769226b7321d9038c2bf34434ec2ce8dd86426315b94e792ae22
+
+Package: snodec-net-in-phy-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-in-phy-stream' of SNode.C
+Filename: snodec-net-in-phy-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 4894
+SHA256sum: 0cd625dd2198968f1c85834c5b1547778743f8f24c65402b8b6832e639d8461f
 
 Package: snodec-net-in-phy
 Version: 2.1.2-r2
@@ -8006,6 +8689,23 @@ Filename: snodec-net-in-phy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 6036
 SHA256sum: b16c20f01a83194f11277158bfa9c15760b25601b882edad0c5d1302cbbb741c
 
+Package: snodec-net-in-phy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-in-phy' of SNode.C
+Filename: snodec-net-in-phy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 6038
+SHA256sum: ac2ec286b15b4f52f3ed011be67a393b3a66eeddc3e341d83e8ea33deeae544b
+
 Package: snodec-net-in-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-legacy
@@ -8175,6 +8875,23 @@ Description:  This package contains the module 'net-in-stream-legacy' of SNode.C
 Filename: snodec-net-in-stream-legacy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 151556
 SHA256sum: 0e2874072062080cb565e6da1c8299a707ca6118724a31255c512189194be270
+
+Package: snodec-net-in-stream-legacy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 593920
+Description:  This package contains the module 'net-in-stream-legacy' of SNode.C
+Filename: snodec-net-in-stream-legacy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 142595
+SHA256sum: 649c356570146d8ea247a8af74ed97698bb7707cc0e68ecaf65d851ad2f5cd70
 
 Package: snodec-net-in-stream-tls
 Version: 2.1.2-r2
@@ -8346,6 +9063,23 @@ Filename: snodec-net-in-stream-tls_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 189488
 SHA256sum: 4389be26f42af58436b304775895de3021dec6fd612b8c1bf32c9384cedfad31
 
+Package: snodec-net-in-stream-tls
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 727040
+Description:  This package contains the module 'net-in-stream-tls' of SNode.C
+Filename: snodec-net-in-stream-tls_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 179401
+SHA256sum: 6353cac3dc5822b2952ef18dd499177d81f468b8f9909a1fb5f5ec68606549a5
+
 Package: snodec-net-in-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in-phy-stream
@@ -8515,6 +9249,23 @@ Description:  This package contains the module 'net-in-stream' of SNode.C
 Filename: snodec-net-in-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 88206
 SHA256sum: e147afe7b145a416966adbc94fb31c8a57d4979f82af0c997d8ac454b1e46a67
+
+Package: snodec-net-in-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Description:  This package contains the module 'net-in-stream' of SNode.C
+Filename: snodec-net-in-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 88185
+SHA256sum: 850a10568537244dc359edd99eaf390262633af8929097baffd6793e52720e28
 
 Package: snodec-net-in6-phy-stream
 Version: 2.1.2-r2
@@ -8686,6 +9437,23 @@ Filename: snodec-net-in6-phy-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 4938
 SHA256sum: dcd8be6ab198dbb5ab7bc310c1d0711040cc2c7dcbff9d2728cfdcbb07b237ed
 
+Package: snodec-net-in6-phy-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in6-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-in6-phy-stream' of SNode.C
+Filename: snodec-net-in6-phy-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 4911
+SHA256sum: 859feb0f6bdcb6cae4f820a5ff155e82c1187549377ee25f8a0dad2f7968865a
+
 Package: snodec-net-in6-phy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in6
@@ -8855,6 +9623,23 @@ Description:  This package contains the module 'net-in6-phy' of SNode.C
 Filename: snodec-net-in6-phy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 6059
 SHA256sum: 5cf782d10d375f823a6d31f7b9c2daefeb3d23e55111946c75abd3fa5026956b
+
+Package: snodec-net-in6-phy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in6
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-in6-phy' of SNode.C
+Filename: snodec-net-in6-phy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 6068
+SHA256sum: 7bd26cf0b5d2e722652801f1a2c396eecb2b37d42eb2321cfa09f5ae40d88191
 
 Package: snodec-net-in6-stream-legacy
 Version: 2.1.2-r2
@@ -9026,6 +9811,23 @@ Filename: snodec-net-in6-stream-legacy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 151612
 SHA256sum: 41ce3c2723e7484e89e144f834e18d206f8444304c8427247e13fcc697ea9cd2
 
+Package: snodec-net-in6-stream-legacy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 593920
+Description:  This package contains the module 'net-in6-stream-legacy' of SNode.C
+Filename: snodec-net-in6-stream-legacy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 142607
+SHA256sum: 39a25a30e020cd0b7517573e196f23515e410354eec485768db08c8e3e1f9634
+
 Package: snodec-net-in6-stream-tls
 Version: 2.1.2-r2
 Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-tls
@@ -9195,6 +9997,23 @@ Description:  This package contains the module 'net-in6-stream-tls' of SNode.C
 Filename: snodec-net-in6-stream-tls_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 189516
 SHA256sum: fe50df127eeb93a01ddc16d69358b666379163aed59c0273a5b1b06cfbc2fd20
+
+Package: snodec-net-in6-stream-tls
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in6-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 727040
+Description:  This package contains the module 'net-in6-stream-tls' of SNode.C
+Filename: snodec-net-in6-stream-tls_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 179560
+SHA256sum: dc2b31c38e5575edd73743892b0f64022b8ca4db214361d58df35729433136c9
 
 Package: snodec-net-in6-stream
 Version: 2.1.2-r2
@@ -9366,6 +10185,23 @@ Filename: snodec-net-in6-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 88292
 SHA256sum: 4ffbc62f5a5c23395246648123e42db3658376e378855d774dcb17ee325e4c52
 
+Package: snodec-net-in6-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-in6-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Description:  This package contains the module 'net-in6-stream' of SNode.C
+Filename: snodec-net-in6-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 88302
+SHA256sum: 5c8840938f58203b0914eee263ba2bc9db18b63f9c6a7698083710664b3396e6
+
 Package: snodec-net-in6
 Version: 2.1.2-r2
 Depends: libc, snodec-net
@@ -9535,6 +10371,23 @@ Description:  This package contains the module 'net-in6' of SNode.C
 Filename: snodec-net-in6_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 102216
 SHA256sum: 32ee2474351300aea8505b9030a1f4a862858bbe9368d87ab619118edacfc488
+
+Package: snodec-net-in6
+Version: 7.0.0-r1
+Depends: libc, snodec-net, snodec-net-in, libcares
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'net-in6' of SNode.C
+Filename: snodec-net-in6_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 102517
+SHA256sum: 55985d98bba5fd98d0a96374652a38efcb968775d12b0117374fbd3aed5df17f
 
 Package: snodec-net-in
 Version: 2.1.2-r2
@@ -9706,6 +10559,23 @@ Filename: snodec-net-in_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 118914
 SHA256sum: 79f6154f0e95767b6e24beb613eb5dfcabdca4c28712cf2545b93c4fc24e8adb
 
+Package: snodec-net-in
+Version: 7.0.0-r1
+Depends: libc, snodec-net, libcares
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 399360
+Description:  This package contains the module 'net-in' of SNode.C
+Filename: snodec-net-in_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 119800
+SHA256sum: 120da78bca56f605b1ead6f6b829768c89b2b8f96c8738e8e33a71c08269d7c7
+
 Package: snodec-net-l2-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-phy
@@ -9875,6 +10745,23 @@ Description:  This package contains the module 'net-l2-phy-stream' of SNode.C
 Filename: snodec-net-l2-phy-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5024
 SHA256sum: 8f3c360e25ec32fc75f97cb71d1454b040cf8da86fcdbbdfb569b285a0c89a0b
+
+Package: snodec-net-l2-phy-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-l2-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-l2-phy-stream' of SNode.C
+Filename: snodec-net-l2-phy-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 5004
+SHA256sum: 3a83ec37d03a328bf1123fadba746db76731fffec194031149f07815fa368d15
 
 Package: snodec-net-l2-phy
 Version: 2.1.2-r2
@@ -10046,6 +10933,23 @@ Filename: snodec-net-l2-phy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5872
 SHA256sum: ea7353e3856dbd88d8422f9b0ac7adb0d92d21abcdd2ab01a441b2dafe557df4
 
+Package: snodec-net-l2-phy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-l2, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-l2-phy' of SNode.C
+Filename: snodec-net-l2-phy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 5883
+SHA256sum: 94caa495719fe545f82aec61455cf1818eaa13083005d20dfffbb9d97a467a0e
+
 Package: snodec-net-l2-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-legacy
@@ -10215,6 +11119,23 @@ Description:  This package contains the module 'net-l2-stream-legacy' of SNode.C
 Filename: snodec-net-l2-stream-legacy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 151588
 SHA256sum: a235b1f6a5f89dafedc5ad767ca78cd3306b0367186a4846957d9cced9b82793
+
+Package: snodec-net-l2-stream-legacy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 593920
+Description:  This package contains the module 'net-l2-stream-legacy' of SNode.C
+Filename: snodec-net-l2-stream-legacy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 142244
+SHA256sum: 40580519e68b0b8eaffd13c598ef445a621e7fdb8b0ddfb1a75a8a04912804f4
 
 Package: snodec-net-l2-stream-tls
 Version: 2.1.2-r2
@@ -10386,6 +11307,23 @@ Filename: snodec-net-l2-stream-tls_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 189179
 SHA256sum: 968938430fb9a772e569824d7c2b40aec2cf05f1b5002aac5296ea74184aea53
 
+Package: snodec-net-l2-stream-tls
+Version: 7.0.0-r1
+Depends: libc, snodec-net-l2-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 727040
+Description:  This package contains the module 'net-l2-stream-tls' of SNode.C
+Filename: snodec-net-l2-stream-tls_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 179146
+SHA256sum: 666b0911a29df3372da4076e4f61cd19d590a8b7a2296d968d3694ef555d4ef7
+
 Package: snodec-net-l2-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-l2-phy-stream
@@ -10555,6 +11493,23 @@ Description:  This package contains the module 'net-l2-stream' of SNode.C
 Filename: snodec-net-l2-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 79331
 SHA256sum: 998ff4b28868b23ad1cbaf1d8a2594a9d3127b152f36ce020040d6719f8120df
+
+Package: snodec-net-l2-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-l2-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Description:  This package contains the module 'net-l2-stream' of SNode.C
+Filename: snodec-net-l2-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 79321
+SHA256sum: f0689b4eba9418e2a84dada7d795387695da082d5de26e6beac6c5649dd3b52f
 
 Package: snodec-net-l2
 Version: 2.1.2-r2
@@ -10726,6 +11681,23 @@ Filename: snodec-net-l2_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 134220
 SHA256sum: 1d034e47c7650cdd0946e532605a81a67fa6c3b45a6054339b0abd8b14482d49
 
+Package: snodec-net-l2
+Version: 7.0.0-r1
+Depends: libc, snodec-net, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Description:  This package contains the module 'net-l2' of SNode.C
+Filename: snodec-net-l2_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 134327
+SHA256sum: 1a7687ec35d6a36645a6efd810f40fe5ec268f6ee1c0d12f96ad3189247dd422
+
 Package: snodec-net-rc-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-phy
@@ -10895,6 +11867,23 @@ Description:  This package contains the module 'net-rc-phy-stream' of SNode.C
 Filename: snodec-net-rc-phy-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 4950
 SHA256sum: 5284048bc4357e38b51cef7d366c0924ad77a64e09a4980c04ece27f927ddf29
+
+Package: snodec-net-rc-phy-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-rc-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-rc-phy-stream' of SNode.C
+Filename: snodec-net-rc-phy-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 4908
+SHA256sum: 40a949d88de8a3a2422f70ce36ccca56b5725565a3f0ed2e76ccfeac5e9acbd4
 
 Package: snodec-net-rc-phy
 Version: 2.1.2-r2
@@ -11066,6 +12055,23 @@ Filename: snodec-net-rc-phy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5863
 SHA256sum: 7271f56e4bf4ea52579ed3e5ce167fae187e900b1abc2605fc90158182369c44
 
+Package: snodec-net-rc-phy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-rc, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-rc-phy' of SNode.C
+Filename: snodec-net-rc-phy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 5869
+SHA256sum: 7809c5c093d7b5acf01bed4569ced4414325629b65cf55d1b730684d64391676
+
 Package: snodec-net-rc-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-legacy
@@ -11235,6 +12241,23 @@ Description:  This package contains the module 'net-rc-stream-legacy' of SNode.C
 Filename: snodec-net-rc-stream-legacy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 151552
 SHA256sum: 8cca779aa83a2320342eca2635f70bd3508fa7e6241f9ef69dbce6bcf7a6c83d
+
+Package: snodec-net-rc-stream-legacy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 593920
+Description:  This package contains the module 'net-rc-stream-legacy' of SNode.C
+Filename: snodec-net-rc-stream-legacy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 142122
+SHA256sum: db92d4a74c1f813d304ee119818f37f821457e4d007b4e4bb365c5916f9f77a2
 
 Package: snodec-net-rc-stream-tls
 Version: 2.1.2-r2
@@ -11406,6 +12429,23 @@ Filename: snodec-net-rc-stream-tls_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 189165
 SHA256sum: 95627daafb68aaa0f21b2873ddcc782852c72ad5496684ad2e3e6ae06ebd825a
 
+Package: snodec-net-rc-stream-tls
+Version: 7.0.0-r1
+Depends: libc, snodec-net-rc-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 727040
+Description:  This package contains the module 'net-rc-stream-tls' of SNode.C
+Filename: snodec-net-rc-stream-tls_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 179139
+SHA256sum: 870f34d83b0fb7e8ce6f44a9bbc2e265b958f755fb94aa309890cb00327e439c
+
 Package: snodec-net-rc-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-rc-phy-stream
@@ -11575,6 +12615,23 @@ Description:  This package contains the module 'net-rc-stream' of SNode.C
 Filename: snodec-net-rc-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 79350
 SHA256sum: d165f5f32c34730c3c2f87a473ac5ed334c3548a0499605d7c44c2eba51c4cdc
+
+Package: snodec-net-rc-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-rc-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Description:  This package contains the module 'net-rc-stream' of SNode.C
+Filename: snodec-net-rc-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 79321
+SHA256sum: de149c9b8e8547f879c829da607c1881a8c56c7a43bee94bd36155e1a27b5e15
 
 Package: snodec-net-rc
 Version: 2.1.2-r2
@@ -11746,6 +12803,23 @@ Filename: snodec-net-rc_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 134875
 SHA256sum: 3d835950a08c3018798a1eeb473b5f396dda336dc31c11c5d3f7e4d73004b85a
 
+Package: snodec-net-rc
+Version: 7.0.0-r1
+Depends: libc, snodec-net, bluez-libs
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Description:  This package contains the module 'net-rc' of SNode.C
+Filename: snodec-net-rc_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 134895
+SHA256sum: fc1bbac020036d7bb7c57b06f845a73ea9ea05ff1705cab2cbc85eb298a4bb13
+
 Package: snodec-net-stdio-phy-stream
 Version: 4.0.0-r1
 Depends: libc, snodec-net-stdio
@@ -11881,6 +12955,23 @@ Description:  This package contains the module 'net-stdio-phy-stream' of SNode.C
 Filename: snodec-net-stdio-phy-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 7222
 SHA256sum: 2e0dd14258cc98856b73a27c6342774b1d7aa86dc747e8bc1bdce7cd2f574333
+
+Package: snodec-net-stdio-phy-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-stdio
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-stdio-phy-stream' of SNode.C
+Filename: snodec-net-stdio-phy-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 7226
+SHA256sum: 8431ecc06100489754c3a0ec7316ac8d9282393c62203ebfe43dfa09242c899a
 
 Package: snodec-net-stdio-stream
 Version: 4.0.0-r1
@@ -12018,6 +13109,23 @@ Filename: snodec-net-stdio-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 107034
 SHA256sum: 1b5d370c4f5e9dc41ca4658584a30f513ea61d8863a005a463b41c8705d953b8
 
+Package: snodec-net-stdio-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-stdio-phy-stream, snodec-core-socket-stream-stdio
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Description:  This package contains the module 'net-stdio-stream' of SNode.C
+Filename: snodec-net-stdio-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 107760
+SHA256sum: c564cf597cd83d1b5df44bd3343d971832103d8dc3b056d6822399b4082b8994
+
 Package: snodec-net-stdio
 Version: 4.0.0-r1
 Depends: libc, snodec-net
@@ -12153,6 +13261,23 @@ Description:  This package contains the module 'net-stdio' of SNode.C
 Filename: snodec-net-stdio_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 104986
 SHA256sum: 607bc79c556998a97b1b10e8b844b0c98d4fde2269944cc8b761a538f5893bc2
+
+Package: snodec-net-stdio
+Version: 7.0.0-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'net-stdio' of SNode.C
+Filename: snodec-net-stdio_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 104609
+SHA256sum: b5e36e364f95a110d58ec95b413dd04a94f34db0e44b2f502fb737a226721c7a
 
 Package: snodec-net-un-dgram
 Version: 2.1.2-r2
@@ -12324,6 +13449,23 @@ Filename: snodec-net-un-dgram_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 13422
 SHA256sum: 4d147e6388cdcca88bc7dc0ee7b05ad09aa1a5142390a96fa55a0b947c2493bf
 
+Package: snodec-net-un-dgram
+Version: 7.0.0-r1
+Depends: libc, snodec-net-un-phy, snodec-net-un
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-un-dgram' of SNode.C
+Filename: snodec-net-un-dgram_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 13426
+SHA256sum: 02f0976907034876799fccee3afa50a993fb70e8d47204af9bb0ea9c83da2412
+
 Package: snodec-net-un-phy-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-phy
@@ -12493,6 +13635,23 @@ Description:  This package contains the module 'net-un-phy-stream' of SNode.C
 Filename: snodec-net-un-phy-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 16355
 SHA256sum: 0dc1dac4ba5282ff131965658994493cf8892c152db532b47d36f07cb0f141de
+
+Package: snodec-net-un-phy-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-un-phy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-un-phy-stream' of SNode.C
+Filename: snodec-net-un-phy-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 16351
+SHA256sum: 213fe68d36b3156f4d8d49a921268665836b1c6de8ae8136a2e50e0370b70cb8
 
 Package: snodec-net-un-phy
 Version: 2.1.2-r2
@@ -12664,6 +13823,23 @@ Filename: snodec-net-un-phy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 5914
 SHA256sum: 85bbbc36e1d923805a7104b438730981113331158fc48b99318ccca9f349d19c
 
+Package: snodec-net-un-phy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-un
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'net-un-phy' of SNode.C
+Filename: snodec-net-un-phy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 5925
+SHA256sum: 5c6b8bbf5a9a9f7e8823d9804c9b59750c3c8288975f31033deadaec2a5557aa
+
 Package: snodec-net-un-stream-legacy
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-legacy
@@ -12833,6 +14009,23 @@ Description:  This package contains the module 'net-un-stream-legacy' of SNode.C
 Filename: snodec-net-un-stream-legacy_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 151309
 SHA256sum: 91ffd44c79471a46f0ea9bd851b320aed25f6be78334cf6b508e83d3162bea3f
+
+Package: snodec-net-un-stream-legacy
+Version: 7.0.0-r1
+Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-legacy
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 593920
+Description:  This package contains the module 'net-un-stream-legacy' of SNode.C
+Filename: snodec-net-un-stream-legacy_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 141895
+SHA256sum: 66fb8bd441f64a0367c80283537de484eabd85dd88f0a08775672be25f45da1a
 
 Package: snodec-net-un-stream-tls
 Version: 2.1.2-r2
@@ -13004,6 +14197,23 @@ Filename: snodec-net-un-stream-tls_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 189003
 SHA256sum: 19816d14be00fcb6a1f4ce6a3c037f0e8451172bc918fc71259e58149d165b57
 
+Package: snodec-net-un-stream-tls
+Version: 7.0.0-r1
+Depends: libc, snodec-net-un-stream, snodec-core-socket-stream-tls
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 727040
+Description:  This package contains the module 'net-un-stream-tls' of SNode.C
+Filename: snodec-net-un-stream-tls_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 179089
+SHA256sum: eb017d5678aaa1e2cb55fc1abeea9391cf03853907085c29cc7412cf71bd83ea
+
 Package: snodec-net-un-stream
 Version: 2.1.2-r2
 Depends: libc, snodec-net-un-phy-stream
@@ -13173,6 +14383,23 @@ Description:  This package contains the module 'net-un-stream' of SNode.C
 Filename: snodec-net-un-stream_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 79287
 SHA256sum: eb7a7788392b2714968c81e6d1d639eb56d4b4637412d1ed368272ede4a9967e
+
+Package: snodec-net-un-stream
+Version: 7.0.0-r1
+Depends: libc, snodec-net-un-phy-stream
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Description:  This package contains the module 'net-un-stream' of SNode.C
+Filename: snodec-net-un-stream_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 79276
+SHA256sum: 6c9153f543ce32de0b67b384a6ef3d1356340d93e2f52b5a70c26926590ed206
 
 Package: snodec-net-un
 Version: 2.1.2-r2
@@ -13344,6 +14571,23 @@ Filename: snodec-net-un_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 91962
 SHA256sum: 67354ecff92638c1c9ef2d213127cef0c539254e997cb28ef4da5790999caf61
 
+Package: snodec-net-un
+Version: 7.0.0-r1
+Depends: libc, snodec-net
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'net-un' of SNode.C
+Filename: snodec-net-un_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 91998
+SHA256sum: a6ce14d884e4aa45fe1b7fb62548d144844adeb7e880c24f5ea9589f7d2d9b54
+
 Package: snodec-net
 Version: 2.1.2-r2
 Depends: libc, snodec-core-socket
@@ -13513,6 +14757,23 @@ Description:  This package contains the module 'net' of SNode.C
 Filename: snodec-net_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 160418
 SHA256sum: 4e7d567cb86dbee3dbd943fd9a1524ab954f9d6a5e2181c0706f9c28ffbb468d
+
+Package: snodec-net
+Version: 7.0.0-r1
+Depends: libc, snodec-core-socket
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 593920
+Description:  This package contains the module 'net' of SNode.C
+Filename: snodec-net_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 160899
+SHA256sum: f26ee8226d82f4ce367b49a8eb47a222ff63e6177af73e10b99bda289b52cfb5
 
 Package: snodec-utils
 Version: 2.1.2-r2
@@ -13684,6 +14945,23 @@ Filename: snodec-utils_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 227099
 SHA256sum: 24135a4e86a948426fc08abd0ae97dbec0400c1f24b83a3be2b79e09fd8597b2
 
+Package: snodec-utils
+Version: 7.0.0-r1
+Depends: libc, snodec-logger
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 665600
+Description:  This package contains the module 'utils' of SNode.C
+Filename: snodec-utils_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 228722
+SHA256sum: 06840ed2fd9c4d75ebdcde83539a5e44cc37ca9ff2b661cda4cb3b9b63e12d51
+
 Package: snodec-websocket-client
 Version: 2.1.2-r2
 Depends: libc, snodec-websocket, snodec-http-client
@@ -13853,6 +15131,23 @@ Description:  This package contains the module 'websocket-client' of SNode.C
 Filename: snodec-websocket-client_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 94038
 SHA256sum: bbab1e29b305515badfc1b407b653435e0132bc2651f7eb494f43d1c81281ef7
+
+Package: snodec-websocket-client
+Version: 7.0.0-r1
+Depends: libc, snodec-websocket, snodec-http-client
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'websocket-client' of SNode.C
+Filename: snodec-websocket-client_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 94021
+SHA256sum: 04a438b88af65fb69e5d02b5d124d553b88ba65251c920aa125d9b247887bd44
 
 Package: snodec-websocket-server
 Version: 2.1.2-r2
@@ -14024,6 +15319,23 @@ Filename: snodec-websocket-server_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 98944
 SHA256sum: df21ebd6295cc3cceb58265672726f924d16d4a92a6f4272d7daadbe63f7db78
 
+Package: snodec-websocket-server
+Version: 7.0.0-r1
+Depends: libc, snodec-websocket, snodec-http-server
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Description:  This package contains the module 'websocket-server' of SNode.C
+Filename: snodec-websocket-server_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 98942
+SHA256sum: cdb69873b34de16fddef4bee93e20e55bda4bbec3d11311a313a9021399da1a0
+
 Package: snodec-websocket
 Version: 2.1.2-r2
 Depends: libc, snodec-utils
@@ -14193,6 +15505,23 @@ Description:  This package contains the module 'websocket' of SNode.C
 Filename: snodec-websocket_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 12241
 SHA256sum: 0770e568ff8b98301d8b8a773a3df5c7fc5933dea89470131bd1486c4ab3becc
+
+Package: snodec-websocket
+Version: 7.0.0-r1
+Depends: libc, snodec-utils
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Description:  This package contains the module 'websocket' of SNode.C
+Filename: snodec-websocket_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 12657
+SHA256sum: 87b7873caacc530e4b92d526faf9f41bf6454275783dd3b5d9f54d5eb6a18fc1
 
 Package: snodec
 Version: 2.1.2-r2
@@ -14373,4 +15702,22 @@ Description:  This meta-package selects all SNode.C runtime modules, demonstrati
 Filename: snodec_6.0.0-r1_aarch64_cortex-a53.ipk
 Size: 1072
 SHA256sum: ed116d0120401dee40b57e12c85572c36f17e02349dc87e27d7589dcca28d549
+
+Package: snodec
+Version: 7.0.0-r1
+Depends: libc, snodec-apps, snodec-control, snodec-core-mux-epoll, snodec-core-mux-poll, snodec-core-mux-select, snodec-net-in-stream-legacy, snodec-net-in-stream-tls, snodec-net-in6-stream-legacy, snodec-net-in6-stream-tls, snodec-net-l2-stream-legacy, snodec-net-l2-stream-tls, snodec-net-rc-stream-legacy, snodec-net-rc-stream-tls, snodec-net-un-stream-legacy, snodec-net-un-stream-tls, snodec-net-un-dgram, snodec-http-server-express, snodec-http-server-express-legacy-in, snodec-http-server-express-legacy-in6, snodec-http-server-express-legacy-rc, snodec-http-server-express-legacy-un, snodec-http-server-express-tls-in, snodec-http-server-express-tls-in6, snodec-http-server-express-tls-rc, snodec-http-server-express-tls-un, snodec-http-client, snodec-websocket-server, snodec-websocket-client, snodec-mqtt-server-websocket, snodec-mqtt-client-websocket, snodec-db-mariadb
+Source: feeds/base/snode.c
+SourceName: snode.c
+License: LGPL-3.0-or-later
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1784877710
+Maintainer: Volker Christian <me@vchrist.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Description:  This meta-package selects all SNode.C runtime modules, demonstration
+ applications and the control tool.
+Filename: snodec_7.0.0-r1_aarch64_cortex-a53.ipk
+Size: 1072
+SHA256sum: 01d7da036bf2eefcec63594533ef5c590335a843c57a77e434faa5cd6d6b20a4
 
