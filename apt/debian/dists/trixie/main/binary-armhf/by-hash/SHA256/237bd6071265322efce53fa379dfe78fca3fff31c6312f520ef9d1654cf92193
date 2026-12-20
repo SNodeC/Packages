@@ -161,19 +161,6 @@ Maintainer: Volker Christian <me@vchrist.at>
 Package: core-ci
 Priority: optional
 Section: devel
-Version: 2.3.0-1~trixie
-Installed-Size: 1886
-Filename: pool/main/core-ci/debian-trixie-armhf/core-ci_2.3.0-1~trixie_armhf.deb
-Size: 1042916
-SHA256: ba257f71190f40614f2235e64997ae05cd89716b0e07f128476bdb6160aca582
-
-Architecture: armhf
-Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 5.0.1-1~trixie), snodec-http-client (= 5.0.1-1~trixie), snodec-net-in-stream-tls (= 5.0.1-1~trixie), snodec-http-server-express-tls-in (= 5.0.1-1~trixie), snodec-idp-client-dev (= 2.1.0-8~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~trixie), snodec-core-socket (= 5.0.1-1~trixie), snodec-core-socket-stream (= 5.0.1-1~trixie), snodec-db-mariadb (= 5.0.1-1~trixie), snodec-http (= 5.0.1-1~trixie), snodec-http-client (= 5.0.1-1~trixie), snodec-http-server (= 5.0.1-1~trixie), snodec-http-server-express (= 5.0.1-1~trixie), snodec-logger (= 5.0.1-1~trixie), snodec-net (= 5.0.1-1~trixie), snodec-net-in (= 5.0.1-1~trixie), snodec-net-in-stream-legacy (= 5.0.1-1~trixie), snodec-net-in-stream-tls (= 5.0.1-1~trixie), snodec-utils (= 5.0.1-1~trixie), zlib1g (>= 1:1.1.4)
-Description: SNode.C package build orchestrator
-Maintainer: Volker Christian <me@vchrist.at>
-Package: core-ci
-Priority: optional
-Section: devel
 Version: 2.3.1-1~trixie
 Installed-Size: 1887
 Filename: pool/main/core-ci/debian-trixie-armhf/core-ci_2.3.1-1~trixie_armhf.deb
@@ -1217,6 +1204,34 @@ Size: 4658498
 SHA256: 8ac34a8ae809ea41654092df0cf749ad6f070bf2577d1225455f874d34d02e5e
 
 Architecture: armhf
+Depends: snodec-db-mariadb (= 7.0.0-4~trixie), snodec-websocket-client (= 7.0.0-4~trixie), snodec-websocket-server (= 7.0.0-4~trixie), snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-net-un-stream-legacy (= 7.0.0-4~trixie), snodec-net-rc-stream-legacy (= 7.0.0-4~trixie), snodec-net-l2-stream-legacy (= 7.0.0-4~trixie), snodec-net-in6-stream-legacy (= 7.0.0-4~trixie), snodec-net-in-stream-legacy (= 7.0.0-4~trixie), snodec-net-un-stream-tls (= 7.0.0-4~trixie), snodec-net-rc-stream-tls (= 7.0.0-4~trixie), snodec-net-l2-stream-tls (= 7.0.0-4~trixie), snodec-net-in6-stream-tls (= 7.0.0-4~trixie), snodec-net-in-stream-tls (= 7.0.0-4~trixie), snodec-http-client (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), snodec-mcp-client-http (= 7.0.0-4~trixie), snodec-mcp-server-http (= 7.0.0-4~trixie), snodec-net-stdio-stream (= 7.0.0-4~trixie), snodec-jsonrpc-client-websocket (= 7.0.0-4~trixie), snodec-jsonrpc-server-websocket (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+ We install Applications
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-apps
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 12698
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-apps_7.0.0-4~trixie_armhf.deb
+Size: 4981532
+SHA256: 0e14b90eace870c01d30930a8ac6de7994fb82ed8092c0c4b12a445da6af4231
+
+Architecture: armhf
+Depends: snodec-db-mariadb (= 7.0.0-5~trixie), snodec-websocket-client (= 7.0.0-5~trixie), snodec-websocket-server (= 7.0.0-5~trixie), snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-net-un-stream-legacy (= 7.0.0-5~trixie), snodec-net-rc-stream-legacy (= 7.0.0-5~trixie), snodec-net-l2-stream-legacy (= 7.0.0-5~trixie), snodec-net-in6-stream-legacy (= 7.0.0-5~trixie), snodec-net-in-stream-legacy (= 7.0.0-5~trixie), snodec-net-un-stream-tls (= 7.0.0-5~trixie), snodec-net-rc-stream-tls (= 7.0.0-5~trixie), snodec-net-l2-stream-tls (= 7.0.0-5~trixie), snodec-net-in6-stream-tls (= 7.0.0-5~trixie), snodec-net-in-stream-tls (= 7.0.0-5~trixie), snodec-http-client (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), snodec-mcp-client-http (= 7.0.0-5~trixie), snodec-mcp-server-http (= 7.0.0-5~trixie), snodec-net-stdio-stream (= 7.0.0-5~trixie), snodec-jsonrpc-client-websocket (= 7.0.0-5~trixie), snodec-jsonrpc-server-websocket (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+ We install Applications
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-apps
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 12698
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-apps_7.0.0-5~trixie_armhf.deb
+Size: 4981558
+SHA256: 0017e3937165ff7343b576e29635746a7afcea5f6df5a25cfdd6f3cc3427eb75
+
+Architecture: armhf
 Depends: adduser
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1280,6 +1295,32 @@ Installed-Size: 12
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-common_6.0.0-1~trixie_armhf.deb
 Size: 800
 SHA256: 9a938a471d9525e7add8ceb09849fb7dc0b568ec73daff1d79ec4f633b23609c
+
+Architecture: armhf
+Depends: adduser
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-common
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 12
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-common_7.0.0-4~trixie_armhf.deb
+Size: 800
+SHA256: d8b3f42b6d4104e4e29ffe5fe6104324f601f1742906483b1bfaf53021fe57c8
+
+Architecture: armhf
+Depends: adduser
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-common
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 12
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-common_7.0.0-5~trixie_armhf.deb
+Size: 802
+SHA256: 184a889ddd552b9b86be7766dc8cf8b4db224406d9d78abb20250863e11eae87
 
 Architecture: armhf
 Depends: snodec-common (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
@@ -1347,6 +1388,32 @@ Size: 230056
 SHA256: 3bb2994ced99d5d1cc99b289468199d6d724e5b159b0eaf531c2c9fecee37c2c
 
 Architecture: armhf
+Depends: snodec-common (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-control
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 395
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-control_7.0.0-4~trixie_armhf.deb
+Size: 230056
+SHA256: cbe71596d0220e1261eb985e694c6f3961264e3c6eb994a7614a48ed44a7c215
+
+Architecture: armhf
+Depends: snodec-common (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-control
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 395
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-control_7.0.0-5~trixie_armhf.deb
+Size: 230052
+SHA256: 5907c1ad1251efdcca80b6c4d439ed9406071a5a38fcd76641e506e590c44305
+
+Architecture: armhf
 Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1410,6 +1477,32 @@ Installed-Size: 223
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-epoll_6.0.0-1~trixie_armhf.deb
 Size: 18446
 SHA256: 658c4bdf8a5d5ac6f996f1d8f3e2abffd40cbf13e546a3abed4d237bb0a6593e
+
+Architecture: armhf
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-epoll
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-epoll_7.0.0-4~trixie_armhf.deb
+Size: 16832
+SHA256: f0b95b355997b82f197cac6e86acfdc51d9902f4ef74160a912e1d9bfe0c0231
+
+Architecture: armhf
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-epoll
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-epoll_7.0.0-5~trixie_armhf.deb
+Size: 16832
+SHA256: 5ca0e925e5a1ddd1c652bab461d1ba4ed5cb403bea450f83d2ed5baf0ce2d79e
 
 Architecture: armhf
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -1480,6 +1573,32 @@ Architecture: armhf
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-poll
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-poll_7.0.0-4~trixie_armhf.deb
+Size: 10880
+SHA256: adcfc816a59740417380e97e447d0ac9bdf7735b6f8552d5e893f963d93721c3
+
+Architecture: armhf
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-poll
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-poll_7.0.0-5~trixie_armhf.deb
+Size: 10880
+SHA256: 6cf9b2347581a8bde487710484b1e60fa365c99c40bcd864516d6cd83bc00c10
+
+Architecture: armhf
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-core-mux-select
 Priority: optional
 Section: devel
@@ -1540,6 +1659,32 @@ Installed-Size: 223
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-select_6.0.0-1~trixie_armhf.deb
 Size: 8846
 SHA256: 91ddd1de9a5e2a1c5db433ecf49f0d4fd63119c7ee5cf288b10c108be97f8fb4
+
+Architecture: armhf
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-select
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-select_7.0.0-4~trixie_armhf.deb
+Size: 8854
+SHA256: ec55f706da014d78665cbe2d619aece3e68a61c2a5b8c188b83b177e8c9246c0
+
+Architecture: armhf
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-select
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-mux-select_7.0.0-5~trixie_armhf.deb
+Size: 8850
+SHA256: 30e5fc78e83e1033c121391fc04572576147e089426fdd9020fb5c29f27e67d6
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libstdc++6 (>= 13.1)
@@ -1607,6 +1752,32 @@ Size: 10110
 SHA256: e5442bb25bfcdad927eac6e9d09d15fc9b1f35c905033f18540740a1c200087a
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), libc6 (>= 2.32), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 274
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-legacy_7.0.0-4~trixie_armhf.deb
+Size: 10622
+SHA256: dda303b3950a636ca88f1dae5cb5a7c22ed18ede2ac5b1b88348a7336a8f04b0
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), libc6 (>= 2.32), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 274
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-legacy_7.0.0-5~trixie_armhf.deb
+Size: 10618
+SHA256: 6fec0f5bf471020e4b3df0f325cf38ae21031f9295a2aaa121d73587f2c7c699
+
+Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1670,6 +1841,32 @@ Installed-Size: 496
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-stdio_6.0.0-1~trixie_armhf.deb
 Size: 57520
 SHA256: f1d6e6258b57668fedb94bf03d127bd4d96be96a0bab6e58f774af1dc197dea5
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-stdio
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 495
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-stdio_7.0.0-4~trixie_armhf.deb
+Size: 56872
+SHA256: 309dda145bca27bf27cd4ae129f5855fc90a3a11daf11bf9e638174afdb9aedf
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-stdio
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 495
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-stdio_7.0.0-5~trixie_armhf.deb
+Size: 56872
+SHA256: 9d4fb8e6023785a988887ebc2244e336966dcd2c401f790c35b5292650d8a0ba
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
@@ -1737,6 +1934,32 @@ Size: 55324
 SHA256: ec0d6de8b5a5e18d2219b358d68dd6b40f58e30982862edcdd625cb42398c5e4
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 525
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-tls_7.0.0-4~trixie_armhf.deb
+Size: 52990
+SHA256: 417a9c37bc36bcad137f922f7b932c14d21c5d419e31455cfb39abb0c49f1a60
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 525
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream-tls_7.0.0-5~trixie_armhf.deb
+Size: 52990
+SHA256: a72f39bcd120ffff78acb43f3d99d51d1e7f019ed9c252859b4618b8f27df61b
+
+Architecture: armhf
 Depends: snodec-core-socket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1800,6 +2023,32 @@ Installed-Size: 798
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream_6.0.0-1~trixie_armhf.deb
 Size: 91144
 SHA256: f7ffe9303472c27e37d8aae12b58f2871206dcde335c05af9591f30feb8ba712
+
+Architecture: armhf
+Depends: snodec-core-socket (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 791
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream_7.0.0-4~trixie_armhf.deb
+Size: 91940
+SHA256: cea348647386493a6ab99dad2165a68c8cb1c137d10ea3d64d00e3c99c5e0008
+
+Architecture: armhf
+Depends: snodec-core-socket (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 791
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket-stream_7.0.0-5~trixie_armhf.deb
+Size: 91940
+SHA256: 06c3c3d64a79923a554ce9850bfa1aaf4269d8272e575898d39cb189015cd4a2
 
 Architecture: armhf
 Depends: snodec-core (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13)
@@ -1867,6 +2116,32 @@ Size: 13526
 SHA256: af99e6e6a59a854fdb621d5eee86231b041b49dded48f95a898f5ac9ffcd0578
 
 Architecture: armhf
+Depends: snodec-core (= 7.0.0-4~trixie), libc6 (>= 2.4), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 255
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket_7.0.0-4~trixie_armhf.deb
+Size: 13862
+SHA256: 35ec7cf26119059f04db1defa058c008eeeffe11abb6b7ceb639b6f9ffcbf3ae
+
+Architecture: armhf
+Depends: snodec-core (= 7.0.0-5~trixie), libc6 (>= 2.4), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 255
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core-socket_7.0.0-5~trixie_armhf.deb
+Size: 13864
+SHA256: d0a4fa7a90809d154b63dc9b8004946b87808b9de9e6f689c34686241eddd2fd
+
+Architecture: armhf
 Depends: snodec-utils (= 4.0.0-1~trixie), snodec-core-mux-epoll (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1930,6 +2205,32 @@ Installed-Size: 750
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-core_6.0.0-1~trixie_armhf.deb
 Size: 111030
 SHA256: 5179fdc8accf59c2e86ec484d8722fe6fc391e45dfadb8d231d0f2d384ae20e6
+
+Architecture: armhf
+Depends: snodec-utils (= 7.0.0-4~trixie), snodec-core-mux-epoll (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 942
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core_7.0.0-4~trixie_armhf.deb
+Size: 116398
+SHA256: 69b6590fdb38531e40e8c318cde6fc0ef68bc6259d10c6f7cf6224f6f624e69f
+
+Architecture: armhf
+Depends: snodec-utils (= 7.0.0-5~trixie), snodec-core-mux-epoll (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 942
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-core_7.0.0-5~trixie_armhf.deb
+Size: 116398
+SHA256: 7b3ba71072f9ff71ff9bce8aeda100c35eea117c451162d6afd5bc4e716cbd9a
 
 Architecture: armhf
 Depends: snodec-core (= 4.0.0-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
@@ -1997,6 +2298,32 @@ Size: 45140
 SHA256: 62cb4c88c90d4c95e8d900a4aa5af367978ed066c2e75461cce4a8f7ebaece8e
 
 Architecture: armhf
+Depends: snodec-core (= 7.0.0-4~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-db-mariadb
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 512
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-db-mariadb_7.0.0-4~trixie_armhf.deb
+Size: 45730
+SHA256: 208423d511d6e593e615ed27fc2750c75c628fe7a57525dc62aa8beedb5128b0
+
+Architecture: armhf
+Depends: snodec-core (= 7.0.0-5~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-db-mariadb
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 512
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-db-mariadb_7.0.0-5~trixie_armhf.deb
+Size: 45716
+SHA256: 4e05b87a09e476f5adcd3fddb61990f28a994039de1d2d9e63e14e3e1fafedfd
+
+Architecture: armhf
 Depends: snodec-http (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2060,6 +2387,32 @@ Installed-Size: 1223
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-client_6.0.0-1~trixie_armhf.deb
 Size: 161682
 SHA256: bc49570c97a239880684e5f7904b1761e547fef47d1fcfdfda8b87c089e23f67
+
+Architecture: armhf
+Depends: snodec-http (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-client
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-client_7.0.0-4~trixie_armhf.deb
+Size: 161604
+SHA256: 4f7b9e6d594844c59647b7bec426af99810bf96e9ddd943abde5205bf7089fb2
+
+Architecture: armhf
+Depends: snodec-http (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-client
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1223
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-client_7.0.0-5~trixie_armhf.deb
+Size: 161598
+SHA256: ba2ee276f04704d2f1b220a5bc978b78c273dab6b12f74720cf79844f4bd08b9
 
 Architecture: armhf
 Depends: snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2127,6 +2480,32 @@ Size: 46268
 SHA256: 4f90b2f468f21483da50d5e87b1accafd347b109c128c67f8c94271bcbb44564
 
 Architecture: armhf
+Depends: snodec-net-in6-stream-legacy (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in6
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-in6_7.0.0-4~trixie_armhf.deb
+Size: 50460
+SHA256: 867cee9da8f9bb7e2ac2bd3f2f296676a6ed641d8afb4489931e27cc9fe8ac71
+
+Architecture: armhf
+Depends: snodec-net-in6-stream-legacy (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in6
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-in6_7.0.0-5~trixie_armhf.deb
+Size: 50462
+SHA256: a9c640313328f418c5ca06d5e2167356956db44035edebb2c9a952192a5b8961
+
+Architecture: armhf
 Depends: snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2190,6 +2569,32 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-in_6.0.0-1~trixie_armhf.deb
 Size: 46204
 SHA256: 71b8f8709df3a3cc60a86e0bdfb09b29b028ae79726304f22a48e001722dab07
+
+Architecture: armhf
+Depends: snodec-net-in-stream-legacy (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-in_7.0.0-4~trixie_armhf.deb
+Size: 50434
+SHA256: 337fa7d0d3167f1bf4d19bc37f3a43e58af3ad276d6063aaf22a3bd5b80a2788
+
+Architecture: armhf
+Depends: snodec-net-in-stream-legacy (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-in_7.0.0-5~trixie_armhf.deb
+Size: 50434
+SHA256: d51b496ccf4cb20d2d5b5cdfd85fba539db8666ff62d0b668f9989f940da898f
 
 Architecture: armhf
 Depends: snodec-net-rc-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2257,6 +2662,32 @@ Size: 46328
 SHA256: 7c21bf8d2ed199fd83b6a087b1e103b573bc7ce8e7f4871e6cf3602d7335801e
 
 Architecture: armhf
+Depends: snodec-net-rc-stream-legacy (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-rc
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-rc_7.0.0-4~trixie_armhf.deb
+Size: 50598
+SHA256: bda2d93b1bfdd4415a0e35b5deb0d4c704737e5d2e0d26f8e8ba595278c29dc7
+
+Architecture: armhf
+Depends: snodec-net-rc-stream-legacy (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-rc
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-rc_7.0.0-5~trixie_armhf.deb
+Size: 50600
+SHA256: c203828fe6a130f88d87c8762dd17aed64f6dd6689c6d54dfa4c0365f1cb3a52
+
+Architecture: armhf
 Depends: snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2320,6 +2751,32 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-un_6.0.0-1~trixie_armhf.deb
 Size: 46280
 SHA256: 7ed03a56635adb8130f4f940f3eec8f5349c368e39d369e103efd9d561ca2b8e
+
+Architecture: armhf
+Depends: snodec-net-un-stream-legacy (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-un
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-un_7.0.0-4~trixie_armhf.deb
+Size: 50536
+SHA256: 6d9034502ee5b939e15c9ca0bcb443eb6b6d83994bdd3419e9b7d9aa23315d55
+
+Architecture: armhf
+Depends: snodec-net-un-stream-legacy (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-un
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-legacy-un_7.0.0-5~trixie_armhf.deb
+Size: 50534
+SHA256: 436f9e76325dc5138db995c4a1328b72602e7f7518106f98ce1aec9b07b5b456
 
 Architecture: armhf
 Depends: snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2387,6 +2844,32 @@ Size: 46178
 SHA256: f91adaa89611a27e844f344241ac0e024932137a9236d1b17b8a27f9bf4f25e0
 
 Architecture: armhf
+Depends: snodec-net-in6-stream-tls (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in6
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-in6_7.0.0-4~trixie_armhf.deb
+Size: 50332
+SHA256: 0ef686beb32069c1984b70647b677e303a2d7d73dbed6214c37ed15b8194ab04
+
+Architecture: armhf
+Depends: snodec-net-in6-stream-tls (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in6
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-in6_7.0.0-5~trixie_armhf.deb
+Size: 50332
+SHA256: b33932de73be7713f16717035b288b4a7b76ec37658330f48d0d6148e59148f1
+
+Architecture: armhf
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2450,6 +2933,32 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-in_6.0.0-1~trixie_armhf.deb
 Size: 46116
 SHA256: 7eabeec248a664ea8398d1819e5c18249c77c868d51995fbdc699fc3ee575a09
+
+Architecture: armhf
+Depends: snodec-net-in-stream-tls (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-in_7.0.0-4~trixie_armhf.deb
+Size: 50282
+SHA256: a5deb401b887a6bd0ef64f15ac041a9d66231a62f6cd29642b785a71c15bb9c2
+
+Architecture: armhf
+Depends: snodec-net-in-stream-tls (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-in_7.0.0-5~trixie_armhf.deb
+Size: 50278
+SHA256: 055c39d23c30852c5ec1f0bacde5f3a5cc9fcda2dc4c5a87e2e980531de96511
 
 Architecture: armhf
 Depends: snodec-net-rc-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2517,6 +3026,32 @@ Size: 46234
 SHA256: f080e81e293b3c5295424fa3dbed40914cef0b8982d4e924d248e7cae4ea891d
 
 Architecture: armhf
+Depends: snodec-net-rc-stream-tls (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-rc
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-rc_7.0.0-4~trixie_armhf.deb
+Size: 50468
+SHA256: c8e624ea78d82eb69ded415e54652e82182dba1dbb305fa5d7793658d9636957
+
+Architecture: armhf
+Depends: snodec-net-rc-stream-tls (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-rc
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-rc_7.0.0-5~trixie_armhf.deb
+Size: 50468
+SHA256: 28fb8c67828cc0eb771b2916a3967a66117f837cbea5c1d8669020730e96dd93
+
+Architecture: armhf
 Depends: snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2580,6 +3115,32 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-un_6.0.0-1~trixie_armhf.deb
 Size: 46186
 SHA256: 612bf6de41614497652d463483b43a3ada04341f349f9c19ef468f77b2a975e3
+
+Architecture: armhf
+Depends: snodec-net-un-stream-tls (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-un
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-un_7.0.0-4~trixie_armhf.deb
+Size: 50414
+SHA256: 1ce5ccfe67a75b9d48a934caa87a8c891bb630ed085001c524688848a8abc08f
+
+Architecture: armhf
+Depends: snodec-net-un-stream-tls (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-un
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 649
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express-tls-un_7.0.0-5~trixie_armhf.deb
+Size: 50406
+SHA256: 069018b20ca0c5ab2994328479dcc7d0b54527a0120b19068f96f05b47d4b3e8
 
 Architecture: armhf
 Depends: snodec-http-server (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -2647,6 +3208,32 @@ Size: 208614
 SHA256: 2437ac942ef616dea8eff9de852cbfbfb8bebee47dce3f6de5a1241beeb4c6ea
 
 Architecture: armhf
+Depends: snodec-http-server (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1516
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express_7.0.0-4~trixie_armhf.deb
+Size: 208618
+SHA256: 4124a6394126f9ab31113dc17b7002e1d3f82f3d04eda66308039ff61e6e3110
+
+Architecture: armhf
+Depends: snodec-http-server (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1516
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server-express_7.0.0-5~trixie_armhf.deb
+Size: 208612
+SHA256: 37a97573661018d2fa61ede939e1a0c1ecc69408e1c7d0d043890e4e212cd8f2
+
+Architecture: armhf
 Depends: snodec-http (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2710,6 +3297,32 @@ Installed-Size: 935
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server_6.0.0-1~trixie_armhf.deb
 Size: 129434
 SHA256: 3d947e87ed322881cd2a2dc4ead4356bc7b72a8191c479bf1d2dab33375a8ff7
+
+Architecture: armhf
+Depends: snodec-http (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 935
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server_7.0.0-4~trixie_armhf.deb
+Size: 129062
+SHA256: 1228011f13c4b5577be22d9bf47fad3b25b5241514bcaf7de875ba3f38c54fe5
+
+Architecture: armhf
+Depends: snodec-http (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 935
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http-server_7.0.0-5~trixie_armhf.deb
+Size: 129060
+SHA256: 343ba3736654b8605ab097ee20cc355d878b54f27cc3af8dda3f6559d3281f5d
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
@@ -2777,6 +3390,32 @@ Size: 135258
 SHA256: 603be928bdaf60423768f8f32db90dba6a8f63116f9c2ebd8832926b4867e04e
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 912
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http_7.0.0-4~trixie_armhf.deb
+Size: 135390
+SHA256: 2ac21795823f8a738a403df6bde92080e5124020d9ea8ba7e0473368b876761b
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 912
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-http_7.0.0-5~trixie_armhf.deb
+Size: 135384
+SHA256: ba4a677954edb87525dac9029bd2b1d261d5b2d85140bcb3f4a4a64fbb8d57f8
+
+Architecture: armhf
 Depends: snodec-websocket-client (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2840,6 +3479,32 @@ Installed-Size: 250
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc-client-websocket_6.0.0-1~trixie_armhf.deb
 Size: 8370
 SHA256: 87ef9983650aedbe86fce7ee93408d894878290c876213f3a774090e57ff4f22
+
+Architecture: armhf
+Depends: snodec-websocket-client (= 7.0.0-4~trixie), snodec-jsonrpc (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 250
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc-client-websocket_7.0.0-4~trixie_armhf.deb
+Size: 8358
+SHA256: 90878d07fdf700f38a21ffc04f4935b8e0d2feec6314c47b49d0bc3a69f19294
+
+Architecture: armhf
+Depends: snodec-websocket-client (= 7.0.0-5~trixie), snodec-jsonrpc (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 250
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc-client-websocket_7.0.0-5~trixie_armhf.deb
+Size: 8354
+SHA256: 71152fe1ea1fe569b84135677a6f0244c08199683fcc7333050d2c410e7d6fff
 
 Architecture: armhf
 Depends: snodec-websocket-server (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -2907,6 +3572,32 @@ Size: 8334
 SHA256: 9323ceb8cc47f96b03786dc9c977158bc96112b640d2099630a261b3b4aef749
 
 Architecture: armhf
+Depends: snodec-websocket-server (= 7.0.0-4~trixie), snodec-jsonrpc (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 250
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc-server-websocket_7.0.0-4~trixie_armhf.deb
+Size: 8328
+SHA256: 923153682691ca051b0939700a61572da5dac67e504e3cf1ed0e4c56f599c1a5
+
+Architecture: armhf
+Depends: snodec-websocket-server (= 7.0.0-5~trixie), snodec-jsonrpc (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 250
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc-server-websocket_7.0.0-5~trixie_armhf.deb
+Size: 8324
+SHA256: 1c8804266242319081810613a81236a251de3af9382cef4bd61c8cb65c740b22
+
+Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2970,6 +3661,32 @@ Installed-Size: 675
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc_6.0.0-1~trixie_armhf.deb
 Size: 85952
 SHA256: 7f79efcf996e22bb176e46fc8eaaed37caff8bd514f7586d848ae98f7e4392cb
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 675
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc_7.0.0-4~trixie_armhf.deb
+Size: 85992
+SHA256: 18def8925fcd0a88fee6e72e055c071a97dee38e5245d76633f0a24cebb57d42
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 675
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-jsonrpc_7.0.0-5~trixie_armhf.deb
+Size: 85990
+SHA256: c1efb5e077d6b55bfea257fc22a052bf8d28ac3ff2dac976662f220b03916f76
 
 Architecture: armhf
 Depends: snodec-common (= 4.0.0-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3037,6 +3754,32 @@ Size: 191676
 SHA256: e20b8a821f883b7a9161b4d105d5688b1b5909cec17dc2a9e67b7b1156ef3d03
 
 Architecture: armhf
+Depends: snodec-common (= 7.0.0-4~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-logger
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1251
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-logger_7.0.0-4~trixie_armhf.deb
+Size: 191682
+SHA256: 5765475df91ab97fd639f724a8404ed9c1b25f84cd7f2ba930a7aea41a182dd2
+
+Architecture: armhf
+Depends: snodec-common (= 7.0.0-5~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-logger
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1251
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-logger_7.0.0-5~trixie_armhf.deb
+Size: 191680
+SHA256: 32ba81e59e39438b4d6f6fd8ebfe277443c24ccf06e37e47ea317a20b6332f51
+
+Architecture: armhf
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-mcp-client (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3100,6 +3843,32 @@ Installed-Size: 1438
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-client-http_6.0.0-1~trixie_armhf.deb
 Size: 140344
 SHA256: 01215067d6d6a9066860a8a884173a4c5414be96bce06726967c370aba0e13a4
+
+Architecture: armhf
+Depends: snodec-net-in-stream-tls (= 7.0.0-4~trixie), snodec-net-in-stream-legacy (= 7.0.0-4~trixie), snodec-http-client (= 7.0.0-4~trixie), snodec-mcp-client (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client-http
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1631
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-client-http_7.0.0-4~trixie_armhf.deb
+Size: 149822
+SHA256: 048ba04c1a28ffb510b99bc66f67b062dd84c8b6a9d88cd4f56c894e79b734ab
+
+Architecture: armhf
+Depends: snodec-net-in-stream-tls (= 7.0.0-5~trixie), snodec-net-in-stream-legacy (= 7.0.0-5~trixie), snodec-http-client (= 7.0.0-5~trixie), snodec-mcp-client (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client-http
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1631
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-client-http_7.0.0-5~trixie_armhf.deb
+Size: 149822
+SHA256: ad362d89dbf418c329dd86a3e27e7b10612f7c9fc4214832f69ff280382b4bd1
 
 Architecture: armhf
 Depends: snodec-net-stdio-stream (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), snodec-mcp (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3167,6 +3936,32 @@ Size: 135344
 SHA256: 749f9609a934cc3d0d7856c912d49dd5f685140643420bfa4df61bb75fe2c4d3
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), snodec-jsonrpc (= 7.0.0-4~trixie), snodec-mcp (= 7.0.0-4~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 842
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-client_7.0.0-4~trixie_armhf.deb
+Size: 135348
+SHA256: bc740f0b334921659f60b085be90114ea556aaa2b99e894fd34a28814a040c93
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), snodec-jsonrpc (= 7.0.0-5~trixie), snodec-mcp (= 7.0.0-5~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 842
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-client_7.0.0-5~trixie_armhf.deb
+Size: 135344
+SHA256: fc220f0610a4d1decab9bc4060c421dfefc452e5dcb873f60093064cc2e57f5b
+
+Architecture: armhf
 Depends: snodec-http-server-express (= 4.0.0-1~trixie), snodec-mcp-server (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3230,6 +4025,32 @@ Installed-Size: 841
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-server-http_6.0.0-1~trixie_armhf.deb
 Size: 121336
 SHA256: f3f64bcdb6bec37d18b13b477b3235338a47b42d9849eb8f7ceff877c40aa24e
+
+Architecture: armhf
+Depends: snodec-http-server-express (= 7.0.0-4~trixie), snodec-mcp-server (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server-http
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 841
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-server-http_7.0.0-4~trixie_armhf.deb
+Size: 121344
+SHA256: d9d3b5fb91a0ccf3635064cd09bb4b3c14ad9d36a52521a5738703a3972ef507
+
+Architecture: armhf
+Depends: snodec-http-server-express (= 7.0.0-5~trixie), snodec-mcp-server (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server-http
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 841
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-server-http_7.0.0-5~trixie_armhf.deb
+Size: 121348
+SHA256: b65ea729cbe1e650524eb5632f5ecf8c924eed648be2654dbbc8097106dcc940
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), snodec-mcp (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -3297,6 +4118,32 @@ Size: 290802
 SHA256: 0c43ce5ff29ffabf0b1ee63c1b39fa9df644f29163e9c73e8a1d60b3dfd20046
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), snodec-jsonrpc (= 7.0.0-4~trixie), snodec-mcp (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1848
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-server_7.0.0-4~trixie_armhf.deb
+Size: 290816
+SHA256: 29370fcfc4a69692fd697f7925b3e1e1857ab10479373017c44ac4e5167adba6
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), snodec-jsonrpc (= 7.0.0-5~trixie), snodec-mcp (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1848
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp-server_7.0.0-5~trixie_armhf.deb
+Size: 290818
+SHA256: 50eabdedd253ccbe3ec0b6e5b114ef1f8021937a67b826419a2b7996792892e9
+
+Architecture: armhf
 Depends: snodec-utils (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3360,6 +4207,32 @@ Installed-Size: 2041
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp_6.0.0-1~trixie_armhf.deb
 Size: 343546
 SHA256: 1d92ceafc85d560c883bc34621ab70470a9a60b8defbfa1bbba3e5899f110427
+
+Architecture: armhf
+Depends: snodec-utils (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 2040
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp_7.0.0-4~trixie_armhf.deb
+Size: 343534
+SHA256: 38885c3678cebb729019af1e8109712847cd72b033ddddbf2436149ccd8b8790
+
+Architecture: armhf
+Depends: snodec-utils (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 2040
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mcp_7.0.0-5~trixie_armhf.deb
+Size: 343530
+SHA256: 541d1860ea99193f22231b598b748333e2eaa490f1c41ab9c8117a9c56d6e682
 
 Architecture: armhf
 Depends: snodec-websocket-client (= 4.0.0-1~trixie), snodec-mqtt-client (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -3427,6 +4300,32 @@ Size: 14090
 SHA256: 00f3a8b9f979819fcf08d34da85c20f1430f46e34bd6059e8cf5a0dfe3de9f45
 
 Architecture: armhf
+Depends: snodec-websocket-client (= 7.0.0-4~trixie), snodec-mqtt-client (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-client-websocket_7.0.0-4~trixie_armhf.deb
+Size: 12642
+SHA256: 6f2c4758ce537b3c6a264afd8f039a5950897d08181b021cc09b067218370dad
+
+Architecture: armhf
+Depends: snodec-websocket-client (= 7.0.0-5~trixie), snodec-mqtt-client (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-client-websocket_7.0.0-5~trixie_armhf.deb
+Size: 12636
+SHA256: 069ccda0bb935d7dc9035650bf54ebbb5b5cfc75fa168a99fd545149d0d5eadb
+
+Architecture: armhf
 Depends: snodec-mqtt (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3490,6 +4389,32 @@ Installed-Size: 488
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-client_6.0.0-1~trixie_armhf.deb
 Size: 67710
 SHA256: 46f9d8e2d9a1cb31edb68190ffd1a19819b9a93599cafd09347205bae7bf8b68
+
+Architecture: armhf
+Depends: snodec-mqtt (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 488
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-client_7.0.0-4~trixie_armhf.deb
+Size: 67708
+SHA256: f00e7fa1c953afc54fda629a3d8a030474ff987bbfea82739cad089543dd27fa
+
+Architecture: armhf
+Depends: snodec-mqtt (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 488
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-client_7.0.0-5~trixie_armhf.deb
+Size: 67708
+SHA256: cb12f3a35ecd2e4b8e83238d4beb4a7894a6410aed1023069980fa36d33d705f
 
 Architecture: armhf
 Depends: snodec-websocket-server (= 4.0.0-1~trixie), snodec-mqtt-server (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -3557,6 +4482,32 @@ Size: 14108
 SHA256: 4affad811467bf0ef3d76caf4680159df274c6a016bdf52e7c7e3008bf046851
 
 Architecture: armhf
+Depends: snodec-websocket-server (= 7.0.0-4~trixie), snodec-mqtt-server (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-server-websocket_7.0.0-4~trixie_armhf.deb
+Size: 12616
+SHA256: 682a77186166bb0c96198791580dc5a7a135ce76326d6d2a93f363af4456d4b1
+
+Architecture: armhf
+Depends: snodec-websocket-server (= 7.0.0-5~trixie), snodec-mqtt-server (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-server-websocket_7.0.0-5~trixie_armhf.deb
+Size: 12614
+SHA256: 30f17467086a27aa61a9673a7b3376c7cc51e8436ddc4fcd694cbbb5998367cd
+
+Architecture: armhf
 Depends: snodec-mqtt (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3620,6 +4571,32 @@ Installed-Size: 908
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-server_6.0.0-1~trixie_armhf.deb
 Size: 136562
 SHA256: a7af78ea318f19294b08ca10348e8f3e95f5ad9700ad0b82147df03d4e7aecc4
+
+Architecture: armhf
+Depends: snodec-mqtt (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 908
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-server_7.0.0-4~trixie_armhf.deb
+Size: 136568
+SHA256: 9f75dd3f929239c4e20e8c69fdcfe5442a6bd32cfd6ed2c1c9a230c5cc731e85
+
+Architecture: armhf
+Depends: snodec-mqtt (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 908
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt-server_7.0.0-5~trixie_armhf.deb
+Size: 136564
+SHA256: 42aa885640b8cc497c08ad4be3b5048bcd9e626a6a05db3f5867580510707e1a
 
 Architecture: armhf
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
@@ -3687,6 +4664,32 @@ Size: 91386
 SHA256: cb33827dc24c5191687bd06adb8c2413e438afc0b1d32bed587a339de79f5465
 
 Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 761
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt_7.0.0-4~trixie_armhf.deb
+Size: 90394
+SHA256: 595f5c063fbe688d09a4fe099baee051862692cec9df9775b7778865703e741c
+
+Architecture: armhf
+Depends: snodec-core-socket-stream (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 761
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-mqtt_7.0.0-5~trixie_armhf.deb
+Size: 90394
+SHA256: cd91e5afd37084d057b1fe92885fe36a36d31fe557b8e3b31a3e5d58ae93fdf6
+
+Architecture: armhf
 Depends: snodec-net-in-phy (= 4.0.0-1~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3750,6 +4753,32 @@ Installed-Size: 259
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-phy-stream_6.0.0-1~trixie_armhf.deb
 Size: 9164
 SHA256: e150811aa757fc47b4c8f155c38a2666d489b645afb31a4536992dc807e296ab
+
+Architecture: armhf
+Depends: snodec-net-in-phy (= 7.0.0-4~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-phy-stream_7.0.0-4~trixie_armhf.deb
+Size: 9100
+SHA256: 4453ec7d7998c70815851ee3cb542d8c892848c2c0f416fa184bf4fb3985a2f6
+
+Architecture: armhf
+Depends: snodec-net-in-phy (= 7.0.0-5~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-phy-stream_7.0.0-5~trixie_armhf.deb
+Size: 9098
+SHA256: 83bdab23cd11dfe16e7614589d4839ac17773592a990565b8dddd488329f9ff0
 
 Architecture: armhf
 Depends: snodec-net-in (= 4.0.0-1~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
@@ -3817,6 +4846,32 @@ Size: 9866
 SHA256: 56492c9fe40473dbf481234feac11979780b0772dcb27db0596df176f53b79e6
 
 Architecture: armhf
+Depends: snodec-net-in (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-phy_7.0.0-4~trixie_armhf.deb
+Size: 9876
+SHA256: 1f37f13ae1805d57afb8367c1103a9893cbec44cf54761eabe84eaa646204436
+
+Architecture: armhf
+Depends: snodec-net-in (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-phy_7.0.0-5~trixie_armhf.deb
+Size: 9876
+SHA256: 9376b73e6c55515b4bacb757e22433c0e6db25e638adcbe0c68185a5246ab74c
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3880,6 +4935,32 @@ Installed-Size: 1041
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream-legacy_6.0.0-1~trixie_armhf.deb
 Size: 99552
 SHA256: 44eeddbe6de4c9e82c5adaae4a0abe4b9196c4d0027063ab22faa547f12be299
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-net-in-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream-legacy_7.0.0-4~trixie_armhf.deb
+Size: 89078
+SHA256: 47c60bf14d31c5465b6681845ce05065490490c31104c34993b0ea1cbe79d73a
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-net-in-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream-legacy_7.0.0-5~trixie_armhf.deb
+Size: 89080
+SHA256: e35a16d2f42bddddebd9173d78de2fb2e8c2ddd5b661ce9e9544e244e9112d01
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -3947,6 +5028,32 @@ Size: 138366
 SHA256: a472ff46fb3277ea3b39468fbc6df75b71d91bfbee1bca4bdf6a4d46d3c17daa
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-net-in-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream-tls_7.0.0-4~trixie_armhf.deb
+Size: 129862
+SHA256: 85dd0478245c802c105acb40f23cbd76efabfa98563d5414219bc3922cea6c1e
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-net-in-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream-tls_7.0.0-5~trixie_armhf.deb
+Size: 129854
+SHA256: 8de1c4094a6be5932f57bda9d26c49dd221c8a77d5ca6b2e2a864e43df5f8257
+
+Architecture: armhf
 Depends: snodec-net-in-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4010,6 +5117,32 @@ Installed-Size: 459
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream_6.0.0-1~trixie_armhf.deb
 Size: 59950
 SHA256: fe956c8c2045dc9cb5ac50249db9af3c562a934a95596eff7cd50e6b498b778e
+
+Architecture: armhf
+Depends: snodec-net-in-phy-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 459
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream_7.0.0-4~trixie_armhf.deb
+Size: 59958
+SHA256: 99b6425bca92ce602e1378edaf769394fd60e7f76a4d561daa42afb687463f29
+
+Architecture: armhf
+Depends: snodec-net-in-phy-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 459
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in-stream_7.0.0-5~trixie_armhf.deb
+Size: 59954
+SHA256: 2f2536dfdf23716884597c896a3559c8307acefb85c0aec8ae83071ac955ae75
 
 Architecture: armhf
 Depends: snodec-net-in6-phy (= 4.0.0-1~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
@@ -4077,6 +5210,32 @@ Size: 9134
 SHA256: c60c68eddcf3ef7f9a5ca6f8d1dc71f9a01856e9e51dc2cc1a08e221164e4e3c
 
 Architecture: armhf
+Depends: snodec-net-in6-phy (= 7.0.0-4~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-phy-stream_7.0.0-4~trixie_armhf.deb
+Size: 9066
+SHA256: f9788897fb305286e45ae94f6a971f93df063396f943fe2a1ae161b2cc01bec3
+
+Architecture: armhf
+Depends: snodec-net-in6-phy (= 7.0.0-5~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-phy-stream_7.0.0-5~trixie_armhf.deb
+Size: 9066
+SHA256: 2c7f518c0adca491d884ddecd57f68aeb25cc61ea73736a4fa12dc7e0ab77fec
+
+Architecture: armhf
 Depends: snodec-net-in6 (= 4.0.0-1~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4140,6 +5299,32 @@ Installed-Size: 249
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-phy_6.0.0-1~trixie_armhf.deb
 Size: 9890
 SHA256: 2026af28d40d4950cad2b329e429048b55394983b56458ce3b8657ee22b3205f
+
+Architecture: armhf
+Depends: snodec-net-in6 (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-phy_7.0.0-4~trixie_armhf.deb
+Size: 9902
+SHA256: e77c52d2051f2404c5d590f9f9ecf9ba94b904ba5735b6ea99839e480eb8281e
+
+Architecture: armhf
+Depends: snodec-net-in6 (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-phy_7.0.0-5~trixie_armhf.deb
+Size: 9902
+SHA256: bde81d4a68be0304b95a6f23a2922bbf7052d938912fd733602f79d7c20d0f8e
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -4207,6 +5392,32 @@ Size: 99838
 SHA256: 9d274cb04a5fabca1e7a83db9efd82e8eceb4adbdedc003d87095450a3f22c2f
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-net-in6-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream-legacy_7.0.0-4~trixie_armhf.deb
+Size: 89164
+SHA256: c91a88642369c10a2f25e4b04e8edd41a108cc5d191b6d879a0569523e71240e
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-net-in6-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream-legacy_7.0.0-5~trixie_armhf.deb
+Size: 89164
+SHA256: 8eea768bc33d2c553c00db7c8a47f15b926779253ebfa5ede774e36f70ae2e08
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4270,6 +5481,32 @@ Installed-Size: 1428
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream-tls_6.0.0-1~trixie_armhf.deb
 Size: 138564
 SHA256: 4507011e853b52a6ac0877e9156be9e02142d0bb573ae372596b3629fcb3ce4a
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-net-in6-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream-tls_7.0.0-4~trixie_armhf.deb
+Size: 129880
+SHA256: c9f1ce3e155843f9620e0c4fc60b222190e8e3a7b0bae3c1d365b123c664dfa5
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-net-in6-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream-tls_7.0.0-5~trixie_armhf.deb
+Size: 129878
+SHA256: 70406727fd92953e6ce78da370a27364acb3ae98f91146dd676fac605ed8dfba
 
 Architecture: armhf
 Depends: snodec-net-in6-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -4337,6 +5574,32 @@ Size: 61054
 SHA256: d5cf10bf0fe641552d4ef084e36a8b74a7b8578f7c73a679806675d0dde370de
 
 Architecture: armhf
+Depends: snodec-net-in6-phy-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 459
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream_7.0.0-4~trixie_armhf.deb
+Size: 61058
+SHA256: dca3490d2300b239c4601e0fd9e88c60bd7e035083565be0dd63edd45673147d
+
+Architecture: armhf
+Depends: snodec-net-in6-phy-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 459
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6-stream_7.0.0-5~trixie_armhf.deb
+Size: 61058
+SHA256: 6fda83326069d3c5569df863dd8f2d5e89936ac15344544122d462c006d9007b
+
+Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4400,6 +5663,32 @@ Installed-Size: 641
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6_6.0.0-1~trixie_armhf.deb
 Size: 78962
 SHA256: a06ced2e93370d6c9c044606711a34653938b13bc28542efe99177bcd160d52a
+
+Architecture: armhf
+Depends: snodec-net (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 641
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6_7.0.0-4~trixie_armhf.deb
+Size: 79174
+SHA256: d594151dd5706d9fd62c8b0692d1124ec0345317c020ddab9a650e09f2930289
+
+Architecture: armhf
+Depends: snodec-net (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 641
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in6_7.0.0-5~trixie_armhf.deb
+Size: 79174
+SHA256: 720e504f871138f7bce9e68be36bb47c9d9a9948b535791531fba46a2cd072c2
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -4467,6 +5756,32 @@ Size: 101452
 SHA256: 4501e5e87bb381b0d0d2b69ced0924a40f7fcaddef0d5fcfedbdf88653a7fdc8
 
 Architecture: armhf
+Depends: snodec-net (= 7.0.0-4~trixie), libc6 (>= 2.38), libcares2 (>= 1.16.0), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 837
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in_7.0.0-4~trixie_armhf.deb
+Size: 103522
+SHA256: 0484f231f72b55e52574be32952307be9a37f636a3e273017c34336eae863625
+
+Architecture: armhf
+Depends: snodec-net (= 7.0.0-5~trixie), libc6 (>= 2.38), libcares2 (>= 1.16.0), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 837
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-in_7.0.0-5~trixie_armhf.deb
+Size: 103524
+SHA256: cd23749ce6944029dd2a80596c6491b76008491bc8caf402788c7a59fd8ddd57
+
+Architecture: armhf
 Depends: snodec-net-l2-phy (= 4.0.0-1~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4530,6 +5845,32 @@ Installed-Size: 259
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-phy-stream_6.0.0-1~trixie_armhf.deb
 Size: 9318
 SHA256: 9b4dff80acf1924f8cb0aac124ebdc62198895da1d3827d3b237eb774f49ddf0
+
+Architecture: armhf
+Depends: snodec-net-l2-phy (= 7.0.0-4~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 259
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-phy-stream_7.0.0-4~trixie_armhf.deb
+Size: 9272
+SHA256: 1f0bc14532d606050482971337ffc6040fdc8ce02daa49c68825eba71916ac91
+
+Architecture: armhf
+Depends: snodec-net-l2-phy (= 7.0.0-5~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 259
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-phy-stream_7.0.0-5~trixie_armhf.deb
+Size: 9272
+SHA256: 0e399b790f73cbfa4da36f7cf45b7d692c2d7ec1636a3a2b50409d774e1f2dd2
 
 Architecture: armhf
 Depends: snodec-net-l2 (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
@@ -4597,6 +5938,32 @@ Size: 9462
 SHA256: c89ced872abae030c4d77433b98596c75ebf3dac26b4f01fa9cc8e63a1813a2d
 
 Architecture: armhf
+Depends: snodec-net-l2 (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-phy_7.0.0-4~trixie_armhf.deb
+Size: 9466
+SHA256: 6807aaea04e69912bd479adecdcdb4691607e647780473889935c5987161169b
+
+Architecture: armhf
+Depends: snodec-net-l2 (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-phy_7.0.0-5~trixie_armhf.deb
+Size: 9468
+SHA256: 081a0279a795da53fd996472694eec094a8558811a4ccbbde2072a0ef1cf3911
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-l2-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4660,6 +6027,32 @@ Installed-Size: 1041
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream-legacy_6.0.0-1~trixie_armhf.deb
 Size: 100156
 SHA256: c0cf88f4a0ac611822404e20430342201cc3e464cd665e7d5ff3163882a5ac92
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-net-l2-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream-legacy_7.0.0-4~trixie_armhf.deb
+Size: 89868
+SHA256: 878da05e8c85821b455ab77f44eb93ffe43a7141c072172a77d4044074ff8c7c
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-net-l2-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream-legacy_7.0.0-5~trixie_armhf.deb
+Size: 89866
+SHA256: bbd72bf6ad7349d93231d9d610f9d6f07b11fb3115ac33c99868256707918d37
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-l2-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -4727,6 +6120,32 @@ Size: 139330
 SHA256: 5bfe161880351f7bd3d16914fdf7ce5f48fd20ee8f4d49ebf355553bae08d25e
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-net-l2-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream-tls_7.0.0-4~trixie_armhf.deb
+Size: 130678
+SHA256: a5b94bbeaf656e87118faaa1629a9cf080a7d057309266ba59bb40eb3b6503f5
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-net-l2-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream-tls_7.0.0-5~trixie_armhf.deb
+Size: 130676
+SHA256: ebc08e50131416659ddcd7acdbaf119eebd09d59068949b4ba5e1246d71ac516
+
+Architecture: armhf
 Depends: snodec-net-l2-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4790,6 +6209,32 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream_6.0.0-1~trixie_armhf.deb
 Size: 40272
 SHA256: 679c6a6a9a09c232aebf45a2a4a4ac8e034cc4146a438a3476ff1909c59fd306
+
+Architecture: armhf
+Depends: snodec-net-l2-phy-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 457
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream_7.0.0-4~trixie_armhf.deb
+Size: 40286
+SHA256: 566888d7471dc128ae0f2fdc65c056a0e9c9cff7076aee4dc5b15d9726f64b6e
+
+Architecture: armhf
+Depends: snodec-net-l2-phy-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 457
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2-stream_7.0.0-5~trixie_armhf.deb
+Size: 40278
+SHA256: 9d98942373d99fc0e12cc6aed7489fe382517be075996c6f4ca55daf420afddb
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -4857,6 +6302,32 @@ Size: 106156
 SHA256: 547ef1fe31eac9cf559d1ee4ae4a3f43f3b204c46189720f32261d0a1162c4b6
 
 Architecture: armhf
+Depends: snodec-net (= 7.0.0-4~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 835
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2_7.0.0-4~trixie_armhf.deb
+Size: 106208
+SHA256: b21ee69ba2d4f193f7e4baac85babf08dd1db4cce3335ba445488a566e2214d0
+
+Architecture: armhf
+Depends: snodec-net (= 7.0.0-5~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 835
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-l2_7.0.0-5~trixie_armhf.deb
+Size: 106212
+SHA256: 79f648022612c994af8e9c04d1e263982e25083a32e14247c3db8890372c5f2c
+
+Architecture: armhf
 Depends: snodec-net-rc-phy (= 4.0.0-1~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4920,6 +6391,32 @@ Installed-Size: 258
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-phy-stream_6.0.0-1~trixie_armhf.deb
 Size: 9144
 SHA256: e9987d3dbf213f8e257d5a8220f7b392ef55bfb98447c06046d94fdff974090e
+
+Architecture: armhf
+Depends: snodec-net-rc-phy (= 7.0.0-4~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-phy-stream_7.0.0-4~trixie_armhf.deb
+Size: 9080
+SHA256: 36b7774da680b3303a4cac5de7db5ed70beecff1eeb1a7f704532382f7a7dd09
+
+Architecture: armhf
+Depends: snodec-net-rc-phy (= 7.0.0-5~trixie), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 258
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-phy-stream_7.0.0-5~trixie_armhf.deb
+Size: 9082
+SHA256: 2e8d8519f2111ffe62beb9f6c8ec5168c85efc1402083995a7de8c429663bf70
 
 Architecture: armhf
 Depends: snodec-net-rc (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
@@ -4987,6 +6484,32 @@ Size: 9458
 SHA256: 0d71a7b2210defe4b82269770c5739853e41869f64d74010d90e8756784852f8
 
 Architecture: armhf
+Depends: snodec-net-rc (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-phy_7.0.0-4~trixie_armhf.deb
+Size: 9464
+SHA256: 16de748a882c99db8ca88a03b153708894711f332656facd3037c555f498ac07
+
+Architecture: armhf
+Depends: snodec-net-rc (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 249
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-phy_7.0.0-5~trixie_armhf.deb
+Size: 9464
+SHA256: 8ae8d4b947523b82f21e65316b0b36a2f8e128ade5942daa151395267da5061c
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-rc-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5050,6 +6573,32 @@ Installed-Size: 1041
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream-legacy_6.0.0-1~trixie_armhf.deb
 Size: 100040
 SHA256: c79357a65b7e3ba34074547f1dcb924874b2ff6c0017b9b1b6f8e839fb234b38
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-net-rc-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream-legacy_7.0.0-4~trixie_armhf.deb
+Size: 89756
+SHA256: b93c2158dc83f638169c61892f0dc05da347382fe64a074210140904318b86a7
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-net-rc-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream-legacy_7.0.0-5~trixie_armhf.deb
+Size: 89764
+SHA256: 7f5b91eac23cf01674222a5d80c7b05da24320783d3ad51c006e906aa80ebcf5
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-rc-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -5117,6 +6666,32 @@ Size: 139254
 SHA256: 98ab5599a7f8a1fd8246cb67748dc985542ba3997adc18b2ae781b52b65777b4
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-net-rc-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream-tls_7.0.0-4~trixie_armhf.deb
+Size: 130526
+SHA256: f48f93b6ae1243e5c14cd2fd271fd8142bd3ca93fc7deebcb1b12d463f5cce1a
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-net-rc-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream-tls_7.0.0-5~trixie_armhf.deb
+Size: 130522
+SHA256: 568298e5138119916945d8e451f996fc277dec5fa5c41239ab09300b43ec03e9
+
+Architecture: armhf
 Depends: snodec-net-rc-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5180,6 +6755,32 @@ Installed-Size: 457
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream_6.0.0-1~trixie_armhf.deb
 Size: 40278
 SHA256: 06f84a17a43a1f8691124724b94f9bd26bbf2f2fb8d57f2d91806589f9930bec
+
+Architecture: armhf
+Depends: snodec-net-rc-phy-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 457
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream_7.0.0-4~trixie_armhf.deb
+Size: 40282
+SHA256: d7bf2280602498a538d2232732690bd9be7b14a04aa0ea0389dda4828a59ff91
+
+Architecture: armhf
+Depends: snodec-net-rc-phy-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 457
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc-stream_7.0.0-5~trixie_armhf.deb
+Size: 40286
+SHA256: 8498d3f0fa2026c473051381d2b4849c85a47d55bdf5adcbfd04332ee49bed47
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -5247,6 +6848,32 @@ Size: 106376
 SHA256: 395a454939d059117cfbe0f3b91488469da09278613b1742e370a1d593f70f1f
 
 Architecture: armhf
+Depends: snodec-net (= 7.0.0-4~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 835
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc_7.0.0-4~trixie_armhf.deb
+Size: 106448
+SHA256: 4f2e784367c33035c9b70ddee575a88484ba752cbdb5e7b71bd63e08c88d4441
+
+Architecture: armhf
+Depends: snodec-net (= 7.0.0-5~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 835
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-rc_7.0.0-5~trixie_armhf.deb
+Size: 106448
+SHA256: ddead68b16e025440d4ac8591492cd3c2f6dc207bf2a66945653c8cd5e05cc9d
+
+Architecture: armhf
 Depends: snodec-net-stdio (= 4.0.0-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5310,6 +6937,32 @@ Installed-Size: 253
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio-phy-stream_6.0.0-1~trixie_armhf.deb
 Size: 11460
 SHA256: 580bd8689253f891c08c9853ec207529a778a56add8f49c9f570fc7f64454302
+
+Architecture: armhf
+Depends: snodec-net-stdio (= 7.0.0-4~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 253
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio-phy-stream_7.0.0-4~trixie_armhf.deb
+Size: 11470
+SHA256: 54fdc61db9bc173539a6358d0d52f6cb5816810110dd75ed8abe2b55b48f6cdc
+
+Architecture: armhf
+Depends: snodec-net-stdio (= 7.0.0-5~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 253
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio-phy-stream_7.0.0-5~trixie_armhf.deb
+Size: 11470
+SHA256: b115fa5fa65ef1daf1d7410328320200a20881bd811127e93b110a51ad6dbff6
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~trixie), snodec-net-stdio-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -5377,6 +7030,32 @@ Size: 60118
 SHA256: 2ef06d3010dda7b9c998f6d8879ce9ecca60baf4232208c97e31a05562427c30
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-stdio (= 7.0.0-4~trixie), snodec-net-stdio-phy-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 647
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio-stream_7.0.0-4~trixie_armhf.deb
+Size: 60628
+SHA256: 525030d1bd2d36ac09220eb6d14c2425a3d1613eca599ef0bb8689c86be11a14
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-stdio (= 7.0.0-5~trixie), snodec-net-stdio-phy-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 647
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio-stream_7.0.0-5~trixie_armhf.deb
+Size: 60620
+SHA256: c6c236c0aebfcf19ef847ae3aada897fad4a0c8184656b61c1c4b86f274b8728
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5440,6 +7119,32 @@ Installed-Size: 644
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio_6.0.0-1~trixie_armhf.deb
 Size: 78610
 SHA256: f8d9ba45b25481e975c8636f4d87e9e5d3fb2f7e9b9bf03be39b9e0257417d68
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-stdio (= 7.0.0-4~trixie), snodec-net (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 644
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio_7.0.0-4~trixie_armhf.deb
+Size: 77502
+SHA256: d51073497cc02b3835a2de36e8b14e02dfdf39b4d08247ce13f48a53c8e333ae
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-stdio (= 7.0.0-5~trixie), snodec-net (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 644
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-stdio_7.0.0-5~trixie_armhf.deb
+Size: 77512
+SHA256: a200722cf3f0b86d6ac59ca31b503d467e2d25f62754f32368d53d35022ee7e2
 
 Architecture: armhf
 Depends: snodec-net-un-phy (= 4.0.0-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
@@ -5507,6 +7212,32 @@ Size: 19638
 SHA256: 615ffcba15e104ac6aba39d67586b9d60beced3f5f83fc5c7261396e983d2a7b
 
 Architecture: armhf
+Depends: snodec-net-un-phy (= 7.0.0-4~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-dgram
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 247
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-dgram_7.0.0-4~trixie_armhf.deb
+Size: 19630
+SHA256: ad1b9208e6b2b13ddb71f8e7896ec1f9aa336e26787c8ade2c5bb3b76add3dbf
+
+Architecture: armhf
+Depends: snodec-net-un-phy (= 7.0.0-5~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-dgram
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 247
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-dgram_7.0.0-5~trixie_armhf.deb
+Size: 19630
+SHA256: c7671b96b1a946c59f13cc66869fdcb7de7885ac90d6740f6d458915ad7847ef
+
+Architecture: armhf
 Depends: snodec-net-un-phy (= 4.0.0-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5570,6 +7301,32 @@ Installed-Size: 259
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-phy-stream_6.0.0-1~trixie_armhf.deb
 Size: 23732
 SHA256: 1ddf3d9bbc1cbbed63f690c5241fda50335a394c9238c29e0373fe6b0809dce6
+
+Architecture: armhf
+Depends: snodec-net-un-phy (= 7.0.0-4~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 259
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-phy-stream_7.0.0-4~trixie_armhf.deb
+Size: 23712
+SHA256: 71f8a443df87608d6225238ea21b88d449131304e4db079c569caf524eac1ed0
+
+Architecture: armhf
+Depends: snodec-net-un-phy (= 7.0.0-5~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 259
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-phy-stream_7.0.0-5~trixie_armhf.deb
+Size: 23716
+SHA256: c902bec1ee8b48a84c41c300d7863f58c6264c1da34e37df8ac2ee6216943b37
 
 Architecture: armhf
 Depends: snodec-net-un (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
@@ -5637,6 +7394,32 @@ Size: 12978
 SHA256: c7ea6c60afc58e6a1c9bc8edab2f235cf51196f1b67f29a64c79e6999d734cc0
 
 Architecture: armhf
+Depends: snodec-net-un (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 268
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-phy_7.0.0-4~trixie_armhf.deb
+Size: 13010
+SHA256: 2a6aa5d5cfad1085159b90c77394b866b08f4d4b727d673c5e4fabd939a9014a
+
+Architecture: armhf
+Depends: snodec-net-un (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 268
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-phy_7.0.0-5~trixie_armhf.deb
+Size: 13014
+SHA256: cd1ec06f10c4facc7f1897c61371ccfd19fa9367c9609ef97498c69b92291233
+
+Architecture: armhf
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5700,6 +7483,32 @@ Installed-Size: 1041
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream-legacy_6.0.0-1~trixie_armhf.deb
 Size: 99690
 SHA256: 2394f195f1521e9748206f7bbaa4d5601349b1296565272fdaa83d0db01754ff
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-net-un-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream-legacy_7.0.0-4~trixie_armhf.deb
+Size: 89938
+SHA256: c54655501c63c4ad66e0037a7209a71942939a7971e9d34c6ce1b20efae6a457
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-net-un-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1042
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream-legacy_7.0.0-5~trixie_armhf.deb
+Size: 89934
+SHA256: 9b372153f9f250f9efabafb0970017ffbd57d1700618a1cbb5b32cd086465c04
 
 Architecture: armhf
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-un-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -5767,6 +7576,32 @@ Size: 139008
 SHA256: 8785c9224a54cf5c6e27cd8f459308c6a4e792051205180653d9f6303fd8cab4
 
 Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-net-un-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream-tls_7.0.0-4~trixie_armhf.deb
+Size: 130522
+SHA256: cfa7bb9eafee264c69ac4e1ef86ca293c062bdf0f41316a774ab48e3b63444f0
+
+Architecture: armhf
+Depends: snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-net-un-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1236
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream-tls_7.0.0-5~trixie_armhf.deb
+Size: 130522
+SHA256: 848c5b7371d92c59bcbf0c421079244df0ef817dd1886719b78803862e19e979
+
+Architecture: armhf
 Depends: snodec-net-un-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5830,6 +7665,32 @@ Installed-Size: 455
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream_6.0.0-1~trixie_armhf.deb
 Size: 40116
 SHA256: a82d81f61e0cb020c4254a6867ab4989b49ae719d8f9630a3a646c506ed61e79
+
+Architecture: armhf
+Depends: snodec-net-un-phy-stream (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 455
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream_7.0.0-4~trixie_armhf.deb
+Size: 40114
+SHA256: 9029e0fa5965d79cbf3f3d24fb692ed57eda8d579499e771e13cdde655214cd2
+
+Architecture: armhf
+Depends: snodec-net-un-phy-stream (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 455
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un-stream_7.0.0-5~trixie_armhf.deb
+Size: 40108
+SHA256: aa504f76c29697bb19dfc2a50eb50355575670be5106373911c52bd88636c338
 
 Architecture: armhf
 Depends: snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -5897,6 +7758,32 @@ Size: 64296
 SHA256: 60aabae519b85d0762fd7ec19f4352b7773715af96180b8491725fd7ab52fcc2
 
 Architecture: armhf
+Depends: snodec-net (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 449
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un_7.0.0-4~trixie_armhf.deb
+Size: 64336
+SHA256: 5c0572dac2112978de40267d522ac5839f43e2542d193b4c206075041ac7ffdf
+
+Architecture: armhf
+Depends: snodec-net (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 449
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net-un_7.0.0-5~trixie_armhf.deb
+Size: 64332
+SHA256: 8defbd508dde4aec60561dfe379708426d23199a021882f126941c998b906c0e
+
+Architecture: armhf
 Depends: snodec-core-socket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5960,6 +7847,32 @@ Installed-Size: 1194
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-net_6.0.0-1~trixie_armhf.deb
 Size: 153930
 SHA256: 47c16743660f3768f82e13228d42548d9d54a5be302765b82e707c6db9624210
+
+Architecture: armhf
+Depends: snodec-core-socket (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 1194
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net_7.0.0-4~trixie_armhf.deb
+Size: 154568
+SHA256: b64804505b3dcb2b8fd16049ccd8993ebccf5485c543dc2963deda640e8dd090
+
+Architecture: armhf
+Depends: snodec-core-socket (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 1194
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-net_7.0.0-5~trixie_armhf.deb
+Size: 154556
+SHA256: 3ff79e43c98afa96bc2a1ceffce8d88196519e6eae0511ab85092a6c560c0c9c
 
 Architecture: armhf
 Depends: snodec-logger (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -6027,6 +7940,32 @@ Size: 361872
 SHA256: 0f995d26d80780ae7c41a518b0864f6c84021275b9935de554c7c7ba35d01e5d
 
 Architecture: armhf
+Depends: snodec-logger (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-utils
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 2122
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-utils_7.0.0-4~trixie_armhf.deb
+Size: 365794
+SHA256: fa98504331e5052bea768459c4ac790ea194a07495705ef0fdf8bbfa0fd1c49e
+
+Architecture: armhf
+Depends: snodec-logger (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-utils
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 2122
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-utils_7.0.0-5~trixie_armhf.deb
+Size: 365808
+SHA256: bfa892641a958657cf40f3974b0f2d109e215a7c23e1d472660dd3a33ea7bbd4
+
+Architecture: armhf
 Depends: snodec-http-client (= 4.0.0-1~trixie), snodec-websocket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6090,6 +8029,32 @@ Installed-Size: 468
 Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket-client_6.0.0-1~trixie_armhf.deb
 Size: 59758
 SHA256: 3ce54984dea650cb22c41fd2929f90040f44b17c752de5eaeee190b683c110e4
+
+Architecture: armhf
+Depends: snodec-http-client (= 7.0.0-4~trixie), snodec-websocket (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-client
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 468
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket-client_7.0.0-4~trixie_armhf.deb
+Size: 59752
+SHA256: db9395fda6814582d48e2e14ee2c6c43d4b0414d7942d965ac09bb24fd791b43
+
+Architecture: armhf
+Depends: snodec-http-client (= 7.0.0-5~trixie), snodec-websocket (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-client
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 468
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket-client_7.0.0-5~trixie_armhf.deb
+Size: 59748
+SHA256: 0f16de94616ea3f5474e43238ec959e352164f0791ab1f0d07dc0feed096c86c
 
 Architecture: armhf
 Depends: snodec-http-server (= 4.0.0-1~trixie), snodec-websocket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
@@ -6157,6 +8122,32 @@ Size: 66374
 SHA256: 09924d208296dc174352687772518e4b9a5a40917e92ae5646cd41b8a6de7085
 
 Architecture: armhf
+Depends: snodec-http-server (= 7.0.0-4~trixie), snodec-websocket (= 7.0.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-server
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 474
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket-server_7.0.0-4~trixie_armhf.deb
+Size: 66422
+SHA256: 9c4d5fb6c8638005e0d70d1ac092f675c8b45a994c82f2f0b0ed3f1a675d9bbd
+
+Architecture: armhf
+Depends: snodec-http-server (= 7.0.0-5~trixie), snodec-websocket (= 7.0.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-server
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 474
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket-server_7.0.0-5~trixie_armhf.deb
+Size: 66422
+SHA256: ffdfb304b4a07b266bd5bdfb1ed62e8568322f77ddf38fa306e5d3c65dd620ed
+
+Architecture: armhf
 Depends: snodec-utils (= 4.0.0-1~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6222,6 +8213,32 @@ Size: 22168
 SHA256: 54e693735e675d0ee341104db98fea3bbf5faaff3ddda02560cd5d0645867a9d
 
 Architecture: armhf
+Depends: snodec-utils (= 7.0.0-4~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 322
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket_7.0.0-4~trixie_armhf.deb
+Size: 22706
+SHA256: 586fb1ac2c72432eec66977eb56227298d388a8565bab7fb3969929354f066aa
+
+Architecture: armhf
+Depends: snodec-utils (= 7.0.0-5~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 322
+Filename: pool/main/snodec/debian-trixie-armhf/snodec-websocket_7.0.0-5~trixie_armhf.deb
+Size: 22706
+SHA256: e0e74ec089c6e7b82c88ac0640badaf9156c36f836994b793a6032f1da1e0824
+
+Architecture: armhf
 Depends: snodec-websocket-server (= 4.0.0-1~trixie), snodec-websocket-client (= 4.0.0-1~trixie), snodec-websocket (= 4.0.0-1~trixie), snodec-utils (= 4.0.0-1~trixie), snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream (= 4.0.0-1~trixie), snodec-net-un-phy-stream (= 4.0.0-1~trixie), snodec-net-un-phy (= 4.0.0-1~trixie), snodec-net-un-dgram (= 4.0.0-1~trixie), snodec-net-un (= 4.0.0-1~trixie), snodec-net-stdio-stream (= 4.0.0-1~trixie), snodec-net-stdio-phy-stream (= 4.0.0-1~trixie), snodec-net-stdio (= 4.0.0-1~trixie), snodec-net-rc-stream-tls (= 4.0.0-1~trixie), snodec-net-rc-stream-legacy (= 4.0.0-1~trixie), snodec-net-rc-stream (= 4.0.0-1~trixie), snodec-net-rc-phy-stream (= 4.0.0-1~trixie), snodec-net-rc-phy (= 4.0.0-1~trixie), snodec-net-rc (= 4.0.0-1~trixie), snodec-net-l2-stream-tls (= 4.0.0-1~trixie), snodec-net-l2-stream-legacy (= 4.0.0-1~trixie), snodec-net-l2-stream (= 4.0.0-1~trixie), snodec-net-l2-phy-stream (= 4.0.0-1~trixie), snodec-net-l2-phy (= 4.0.0-1~trixie), snodec-net-l2 (= 4.0.0-1~trixie), snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), snodec-net-in6-phy-stream (= 4.0.0-1~trixie), snodec-net-in6-phy (= 4.0.0-1~trixie), snodec-net-in6 (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), snodec-net-in-phy-stream (= 4.0.0-1~trixie), snodec-net-in-phy (= 4.0.0-1~trixie), snodec-net-in (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), snodec-mqtt-server-websocket (= 4.0.0-1~trixie), snodec-mqtt-server (= 4.0.0-1~trixie), snodec-mqtt-client-websocket (= 4.0.0-1~trixie), snodec-mqtt-client (= 4.0.0-1~trixie), snodec-mqtt (= 4.0.0-1~trixie), snodec-mcp-server-http (= 4.0.0-1~trixie), snodec-mcp-server (= 4.0.0-1~trixie), snodec-mcp-client-http (= 4.0.0-1~trixie), snodec-mcp-client (= 4.0.0-1~trixie), snodec-mcp (= 4.0.0-1~trixie), snodec-logger (= 4.0.0-1~trixie), snodec-jsonrpc-server-websocket (= 4.0.0-1~trixie), snodec-jsonrpc-client-websocket (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), snodec-http-server-express-tls-un (= 4.0.0-1~trixie), snodec-http-server-express-tls-rc (= 4.0.0-1~trixie), snodec-http-server-express-tls-in6 (= 4.0.0-1~trixie), snodec-http-server-express-tls-in (= 4.0.0-1~trixie), snodec-http-server-express-legacy-un (= 4.0.0-1~trixie), snodec-http-server-express-legacy-rc (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in6 (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-http-server (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-http (= 4.0.0-1~trixie), snodec-db-mariadb (= 4.0.0-1~trixie), snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-core-socket-stream-stdio (= 4.0.0-1~trixie), snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-core-socket (= 4.0.0-1~trixie), snodec-core-mux-select (= 4.0.0-1~trixie), snodec-core-mux-poll (= 4.0.0-1~trixie), snodec-core-mux-epoll (= 4.0.0-1~trixie), snodec-core (= 4.0.0-1~trixie), snodec-control (= 4.0.0-1~trixie), snodec-common (= 4.0.0-1~trixie), snodec-apps (= 4.0.0-1~trixie)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6285,4 +8302,30 @@ Installed-Size: 17
 Filename: pool/main/snodec/debian-trixie-armhf/snodec_6.0.0-1~trixie_armhf.deb
 Size: 1342
 SHA256: 4ea48915f433fb2c3dc8e10283699cf1784a3dbe5ca45938dcb9b64785546266
+
+Architecture: armhf
+Depends: snodec-websocket-server (= 7.0.0-4~trixie), snodec-websocket-client (= 7.0.0-4~trixie), snodec-websocket (= 7.0.0-4~trixie), snodec-utils (= 7.0.0-4~trixie), snodec-net-un-stream-tls (= 7.0.0-4~trixie), snodec-net-un-stream-legacy (= 7.0.0-4~trixie), snodec-net-un-stream (= 7.0.0-4~trixie), snodec-net-un-phy-stream (= 7.0.0-4~trixie), snodec-net-un-phy (= 7.0.0-4~trixie), snodec-net-un-dgram (= 7.0.0-4~trixie), snodec-net-un (= 7.0.0-4~trixie), snodec-net-stdio-stream (= 7.0.0-4~trixie), snodec-net-stdio-phy-stream (= 7.0.0-4~trixie), snodec-net-stdio (= 7.0.0-4~trixie), snodec-net-rc-stream-tls (= 7.0.0-4~trixie), snodec-net-rc-stream-legacy (= 7.0.0-4~trixie), snodec-net-rc-stream (= 7.0.0-4~trixie), snodec-net-rc-phy-stream (= 7.0.0-4~trixie), snodec-net-rc-phy (= 7.0.0-4~trixie), snodec-net-rc (= 7.0.0-4~trixie), snodec-net-l2-stream-tls (= 7.0.0-4~trixie), snodec-net-l2-stream-legacy (= 7.0.0-4~trixie), snodec-net-l2-stream (= 7.0.0-4~trixie), snodec-net-l2-phy-stream (= 7.0.0-4~trixie), snodec-net-l2-phy (= 7.0.0-4~trixie), snodec-net-l2 (= 7.0.0-4~trixie), snodec-net-in6-stream-tls (= 7.0.0-4~trixie), snodec-net-in6-stream-legacy (= 7.0.0-4~trixie), snodec-net-in6-stream (= 7.0.0-4~trixie), snodec-net-in6-phy-stream (= 7.0.0-4~trixie), snodec-net-in6-phy (= 7.0.0-4~trixie), snodec-net-in6 (= 7.0.0-4~trixie), snodec-net-in-stream-tls (= 7.0.0-4~trixie), snodec-net-in-stream-legacy (= 7.0.0-4~trixie), snodec-net-in-stream (= 7.0.0-4~trixie), snodec-net-in-phy-stream (= 7.0.0-4~trixie), snodec-net-in-phy (= 7.0.0-4~trixie), snodec-net-in (= 7.0.0-4~trixie), snodec-net (= 7.0.0-4~trixie), snodec-mqtt-server-websocket (= 7.0.0-4~trixie), snodec-mqtt-server (= 7.0.0-4~trixie), snodec-mqtt-client-websocket (= 7.0.0-4~trixie), snodec-mqtt-client (= 7.0.0-4~trixie), snodec-mqtt (= 7.0.0-4~trixie), snodec-mcp-server-http (= 7.0.0-4~trixie), snodec-mcp-server (= 7.0.0-4~trixie), snodec-mcp-client-http (= 7.0.0-4~trixie), snodec-mcp-client (= 7.0.0-4~trixie), snodec-mcp (= 7.0.0-4~trixie), snodec-logger (= 7.0.0-4~trixie), snodec-jsonrpc-server-websocket (= 7.0.0-4~trixie), snodec-jsonrpc-client-websocket (= 7.0.0-4~trixie), snodec-jsonrpc (= 7.0.0-4~trixie), snodec-http-server-express-tls-un (= 7.0.0-4~trixie), snodec-http-server-express-tls-rc (= 7.0.0-4~trixie), snodec-http-server-express-tls-in6 (= 7.0.0-4~trixie), snodec-http-server-express-tls-in (= 7.0.0-4~trixie), snodec-http-server-express-legacy-un (= 7.0.0-4~trixie), snodec-http-server-express-legacy-rc (= 7.0.0-4~trixie), snodec-http-server-express-legacy-in6 (= 7.0.0-4~trixie), snodec-http-server-express-legacy-in (= 7.0.0-4~trixie), snodec-http-server-express (= 7.0.0-4~trixie), snodec-http-server (= 7.0.0-4~trixie), snodec-http-client (= 7.0.0-4~trixie), snodec-http (= 7.0.0-4~trixie), snodec-db-mariadb (= 7.0.0-4~trixie), snodec-core-socket-stream-tls (= 7.0.0-4~trixie), snodec-core-socket-stream-stdio (= 7.0.0-4~trixie), snodec-core-socket-stream-legacy (= 7.0.0-4~trixie), snodec-core-socket-stream (= 7.0.0-4~trixie), snodec-core-socket (= 7.0.0-4~trixie), snodec-core-mux-select (= 7.0.0-4~trixie), snodec-core-mux-poll (= 7.0.0-4~trixie), snodec-core-mux-epoll (= 7.0.0-4~trixie), snodec-core (= 7.0.0-4~trixie), snodec-control (= 7.0.0-4~trixie), snodec-common (= 7.0.0-4~trixie), snodec-apps (= 7.0.0-4~trixie)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec
+Priority: optional
+Section: devel
+Version: 7.0.0-4~trixie
+Installed-Size: 17
+Filename: pool/main/snodec/debian-trixie-armhf/snodec_7.0.0-4~trixie_armhf.deb
+Size: 1346
+SHA256: 580e14288b951b9300dc7364aab8476ad840ccc97b509854b43881a354092738
+
+Architecture: armhf
+Depends: snodec-websocket-server (= 7.0.0-5~trixie), snodec-websocket-client (= 7.0.0-5~trixie), snodec-websocket (= 7.0.0-5~trixie), snodec-utils (= 7.0.0-5~trixie), snodec-net-un-stream-tls (= 7.0.0-5~trixie), snodec-net-un-stream-legacy (= 7.0.0-5~trixie), snodec-net-un-stream (= 7.0.0-5~trixie), snodec-net-un-phy-stream (= 7.0.0-5~trixie), snodec-net-un-phy (= 7.0.0-5~trixie), snodec-net-un-dgram (= 7.0.0-5~trixie), snodec-net-un (= 7.0.0-5~trixie), snodec-net-stdio-stream (= 7.0.0-5~trixie), snodec-net-stdio-phy-stream (= 7.0.0-5~trixie), snodec-net-stdio (= 7.0.0-5~trixie), snodec-net-rc-stream-tls (= 7.0.0-5~trixie), snodec-net-rc-stream-legacy (= 7.0.0-5~trixie), snodec-net-rc-stream (= 7.0.0-5~trixie), snodec-net-rc-phy-stream (= 7.0.0-5~trixie), snodec-net-rc-phy (= 7.0.0-5~trixie), snodec-net-rc (= 7.0.0-5~trixie), snodec-net-l2-stream-tls (= 7.0.0-5~trixie), snodec-net-l2-stream-legacy (= 7.0.0-5~trixie), snodec-net-l2-stream (= 7.0.0-5~trixie), snodec-net-l2-phy-stream (= 7.0.0-5~trixie), snodec-net-l2-phy (= 7.0.0-5~trixie), snodec-net-l2 (= 7.0.0-5~trixie), snodec-net-in6-stream-tls (= 7.0.0-5~trixie), snodec-net-in6-stream-legacy (= 7.0.0-5~trixie), snodec-net-in6-stream (= 7.0.0-5~trixie), snodec-net-in6-phy-stream (= 7.0.0-5~trixie), snodec-net-in6-phy (= 7.0.0-5~trixie), snodec-net-in6 (= 7.0.0-5~trixie), snodec-net-in-stream-tls (= 7.0.0-5~trixie), snodec-net-in-stream-legacy (= 7.0.0-5~trixie), snodec-net-in-stream (= 7.0.0-5~trixie), snodec-net-in-phy-stream (= 7.0.0-5~trixie), snodec-net-in-phy (= 7.0.0-5~trixie), snodec-net-in (= 7.0.0-5~trixie), snodec-net (= 7.0.0-5~trixie), snodec-mqtt-server-websocket (= 7.0.0-5~trixie), snodec-mqtt-server (= 7.0.0-5~trixie), snodec-mqtt-client-websocket (= 7.0.0-5~trixie), snodec-mqtt-client (= 7.0.0-5~trixie), snodec-mqtt (= 7.0.0-5~trixie), snodec-mcp-server-http (= 7.0.0-5~trixie), snodec-mcp-server (= 7.0.0-5~trixie), snodec-mcp-client-http (= 7.0.0-5~trixie), snodec-mcp-client (= 7.0.0-5~trixie), snodec-mcp (= 7.0.0-5~trixie), snodec-logger (= 7.0.0-5~trixie), snodec-jsonrpc-server-websocket (= 7.0.0-5~trixie), snodec-jsonrpc-client-websocket (= 7.0.0-5~trixie), snodec-jsonrpc (= 7.0.0-5~trixie), snodec-http-server-express-tls-un (= 7.0.0-5~trixie), snodec-http-server-express-tls-rc (= 7.0.0-5~trixie), snodec-http-server-express-tls-in6 (= 7.0.0-5~trixie), snodec-http-server-express-tls-in (= 7.0.0-5~trixie), snodec-http-server-express-legacy-un (= 7.0.0-5~trixie), snodec-http-server-express-legacy-rc (= 7.0.0-5~trixie), snodec-http-server-express-legacy-in6 (= 7.0.0-5~trixie), snodec-http-server-express-legacy-in (= 7.0.0-5~trixie), snodec-http-server-express (= 7.0.0-5~trixie), snodec-http-server (= 7.0.0-5~trixie), snodec-http-client (= 7.0.0-5~trixie), snodec-http (= 7.0.0-5~trixie), snodec-db-mariadb (= 7.0.0-5~trixie), snodec-core-socket-stream-tls (= 7.0.0-5~trixie), snodec-core-socket-stream-stdio (= 7.0.0-5~trixie), snodec-core-socket-stream-legacy (= 7.0.0-5~trixie), snodec-core-socket-stream (= 7.0.0-5~trixie), snodec-core-socket (= 7.0.0-5~trixie), snodec-core-mux-select (= 7.0.0-5~trixie), snodec-core-mux-poll (= 7.0.0-5~trixie), snodec-core-mux-epoll (= 7.0.0-5~trixie), snodec-core (= 7.0.0-5~trixie), snodec-control (= 7.0.0-5~trixie), snodec-common (= 7.0.0-5~trixie), snodec-apps (= 7.0.0-5~trixie)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec
+Priority: optional
+Section: devel
+Version: 7.0.0-5~trixie
+Installed-Size: 17
+Filename: pool/main/snodec/debian-trixie-armhf/snodec_7.0.0-5~trixie_armhf.deb
+Size: 1340
+SHA256: a4d3e904a5489010d47971b17b654b4bce8fd00cf90c8e7ffe5a7a11377524bb
 
