@@ -880,6 +880,19 @@ Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-idp-client-dev
 Priority: optional
 Section: devel
+Version: 2.3.0-1~trixie
+Installed-Size: 2005
+Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp-client-dev_2.3.0-1~trixie_armhf.deb
+Size: 435958
+SHA256: 5891bb0005b005d5830e00e5bb0a6db038a9bab251d05de7632611ad6945718e
+
+Architecture: armhf
+Depends: snodec-http-server-express-legacy-in (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
 Version: 2.3.0-2~trixie
 Installed-Size: 2005
 Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp-client-dev_2.3.0-2~trixie_armhf.deb
@@ -963,6 +976,19 @@ Installed-Size: 508
 Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp-example_2.2.0-1~trixie_armhf.deb
 Size: 206128
 SHA256: d9c202822c221c18dd66f24133802d22bb8b200adeb18931eec4db019d9353b8
+
+Architecture: armhf
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.1-1~trixie), snodec-core-socket (= 7.0.1-1~trixie), snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-http (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-http-server (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), snodec-logger (= 7.0.1-1~trixie), snodec-net (= 7.0.1-1~trixie), snodec-net-in (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-utils (= 7.0.1-1~trixie)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.3.0-1~trixie
+Installed-Size: 508
+Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp-example_2.3.0-1~trixie_armhf.deb
+Size: 221334
+SHA256: 081476aaa1ed7979751622849dd0be782548c7e738ff9200bc826c127d287194
 
 Architecture: armhf
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.1-1~trixie), snodec-core-socket (= 7.0.1-1~trixie), snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-http (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-http-server (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), snodec-logger (= 7.0.1-1~trixie), snodec-net (= 7.0.1-1~trixie), snodec-net-in (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-utils (= 7.0.1-1~trixie)
@@ -1056,6 +1082,19 @@ Size: 620180
 SHA256: 790925b07a70195affb247ccbb5bc564f37ee56d88c89c9f19ce7c18f4065fc4
 
 Architecture: armhf
+Depends: snodec-idp-client-dev (= 2.3.0-1~trixie), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-1~trixie
+Installed-Size: 1914
+Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp-server-dev_2.3.0-1~trixie_armhf.deb
+Size: 620106
+SHA256: c137d49866863df415117cf1f2f0f43488f160388cd58ef91680a8cdc5f9780e
+
+Architecture: armhf
 Depends: snodec-idp-client-dev (= 2.3.0-2~trixie), libsqlite3-dev
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1145,6 +1184,19 @@ Installed-Size: 915
 Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp_2.2.0-1~trixie_armhf.deb
 Size: 464330
 SHA256: 6c010ebcd80c4c6974e083e2374c9a0766727de690a7d4956b5323f03f2ce4a3
+
+Architecture: armhf
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.1-1~trixie), snodec-core-socket (= 7.0.1-1~trixie), snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-http (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-http-server (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), snodec-logger (= 7.0.1-1~trixie), snodec-net (= 7.0.1-1~trixie), snodec-net-in (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-utils (= 7.0.1-1~trixie)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.3.0-1~trixie
+Installed-Size: 979
+Filename: pool/main/snodec-idp/debian-trixie-armhf/snodec-idp_2.3.0-1~trixie_armhf.deb
+Size: 478736
+SHA256: 935890e58ed87e6c67544bbf4c5fff048b905340bd8cf360a80c7b5291b57a88
 
 Architecture: armhf
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.1-1~trixie), snodec-core-socket (= 7.0.1-1~trixie), snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-http (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-http-server (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), snodec-logger (= 7.0.1-1~trixie), snodec-net (= 7.0.1-1~trixie), snodec-net-in (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-utils (= 7.0.1-1~trixie)
