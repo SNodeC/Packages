@@ -57,19 +57,6 @@ Maintainer: Volker Christian <me@vchrist.at>
 Package: core-ci
 Priority: optional
 Section: devel
-Version: 2.3.2-1~trixie
-Installed-Size: 2433
-Filename: pool/main/core-ci/debian-trixie-riscv64/core-ci_2.3.2-1~trixie_riscv64.deb
-Size: 1254422
-SHA256: 8f94c867066f0e5bcb99a50eab3efacfe0d66490311d5d996a0befd2cea2bd24
-
-Architecture: riscv64
-Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 5.0.1-1~trixie), snodec-http-client (= 5.0.1-1~trixie), snodec-net-in-stream-tls (= 5.0.1-1~trixie), snodec-http-server-express-tls-in (= 5.0.1-1~trixie), snodec-idp-client-dev (= 2.1.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 5.0.1-1~trixie), snodec-core-socket (= 5.0.1-1~trixie), snodec-core-socket-stream (= 5.0.1-1~trixie), snodec-db-mariadb (= 5.0.1-1~trixie), snodec-http (= 5.0.1-1~trixie), snodec-http-client (= 5.0.1-1~trixie), snodec-http-server (= 5.0.1-1~trixie), snodec-http-server-express (= 5.0.1-1~trixie), snodec-logger (= 5.0.1-1~trixie), snodec-net (= 5.0.1-1~trixie), snodec-net-in (= 5.0.1-1~trixie), snodec-net-in-stream-legacy (= 5.0.1-1~trixie), snodec-net-in-stream-tls (= 5.0.1-1~trixie), snodec-utils (= 5.0.1-1~trixie), zlib1g (>= 1:1.1.4)
-Description: SNode.C package build orchestrator
-Maintainer: Volker Christian <me@vchrist.at>
-Package: core-ci
-Priority: optional
-Section: devel
 Version: 2.3.3-1~trixie
 Installed-Size: 2465
 Filename: pool/main/core-ci/debian-trixie-riscv64/core-ci_2.3.3-1~trixie_riscv64.deb
@@ -1129,6 +1116,20 @@ Size: 9570016
 SHA256: 984b9900ba63c0d7e020033e9cee94b18179468b5d11ea3e068c538b4c548b23
 
 Architecture: riscv64
+Depends: snodec-db-mariadb (= 7.0.1-1~trixie), snodec-websocket-client (= 7.0.1-1~trixie), snodec-websocket-server (= 7.0.1-1~trixie), snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-net-un-stream-legacy (= 7.0.1-1~trixie), snodec-net-rc-stream-legacy (= 7.0.1-1~trixie), snodec-net-l2-stream-legacy (= 7.0.1-1~trixie), snodec-net-in6-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-net-un-stream-tls (= 7.0.1-1~trixie), snodec-net-rc-stream-tls (= 7.0.1-1~trixie), snodec-net-l2-stream-tls (= 7.0.1-1~trixie), snodec-net-in6-stream-tls (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), snodec-mcp-client-http (= 7.0.1-1~trixie), snodec-mcp-server-http (= 7.0.1-1~trixie), snodec-net-stdio-stream (= 7.0.1-1~trixie), snodec-jsonrpc-client-websocket (= 7.0.1-1~trixie), snodec-jsonrpc-server-websocket (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+ We install Applications
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-apps
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 20021
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-apps_7.0.1-1~trixie_riscv64.deb
+Size: 9570072
+SHA256: e2d08534fcb74fa12efd597ef6ac0557dcaab881e85665b26e974fec2c77829b
+
+Architecture: riscv64
 Depends: adduser
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1233,6 +1234,19 @@ Size: 802
 SHA256: 5559e8a7d5e90376a69aed41d5a500e49347d67e401680cd43047649e9be44ab
 
 Architecture: riscv64
+Depends: adduser
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-common
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 12
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-common_7.0.1-1~trixie_riscv64.deb
+Size: 804
+SHA256: 4c6a6fa8c15eecd6b18482cf7e8edbf419c10b2242e5275d82002a7b0b747dfa
+
+Architecture: riscv64
 Depends: snodec-common (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1335,6 +1349,19 @@ Installed-Size: 473
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-control_7.0.0-6~trixie_riscv64.deb
 Size: 270210
 SHA256: 995635df8d39f5372c2e0d65ddc0b8ebb248ac9e1ffa19d80769f4eed54266d4
+
+Architecture: riscv64
+Depends: snodec-common (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-control
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 473
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-control_7.0.1-1~trixie_riscv64.deb
+Size: 270208
+SHA256: 1561e2efdf5e3a25fd5a0613dfa0132744f06dc668b9540c205a1a15d903e2c2
 
 Architecture: riscv64
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -1444,6 +1471,19 @@ Architecture: riscv64
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-epoll
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 129
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-mux-epoll_7.0.1-1~trixie_riscv64.deb
+Size: 17698
+SHA256: c8510c11aecf47211e3660d6ff645e4ab98d37db57a12a1024b19c8214e0fd34
+
+Architecture: riscv64
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-core-mux-poll
 Priority: optional
 Section: devel
@@ -1543,6 +1583,19 @@ Installed-Size: 93
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-mux-poll_7.0.0-6~trixie_riscv64.deb
 Size: 11478
 SHA256: 756530c7ade55654e8dc779a9ac2bb62ad9e3416bf736913e23c8fe5e1ed43ba
+
+Architecture: riscv64
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-poll
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 93
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-mux-poll_7.0.1-1~trixie_riscv64.deb
+Size: 11478
+SHA256: 6bd792841d0db677ff1866f4ccbc72df2ba56ebad5885c1546195b0242dd84e4
 
 Architecture: riscv64
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -1649,6 +1702,19 @@ Size: 9294
 SHA256: cedf353a9e9b1cddcb5839bebd10df2be3452f25357173889c9be536b9e1a145
 
 Architecture: riscv64
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-select
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 81
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-mux-select_7.0.1-1~trixie_riscv64.deb
+Size: 9300
+SHA256: 83c5b350eff8ceb76c6a6d79640174417c72cb48c696d420cb36339bacec643d
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1751,6 +1817,19 @@ Installed-Size: 132
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket-stream-legacy_7.0.0-6~trixie_riscv64.deb
 Size: 10812
 SHA256: 4c3edd387aa29f9583a54a53b7797754aa4ca4bfefb55a734b2bab931438ab76
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), libc6 (>= 2.32), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 132
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket-stream-legacy_7.0.1-1~trixie_riscv64.deb
+Size: 10816
+SHA256: 55b69f8678218855c66df2b3cbb38db371a6ae573537b320225bcc37d8fca5ed
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libstdc++6 (>= 13.1)
@@ -1857,6 +1936,19 @@ Size: 122170
 SHA256: 38429d651284e2c22e06245d3fde7f5a8b92391fa73799ce0dd4c6ca8ac8b0a2
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-stdio
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 834
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket-stream-stdio_7.0.1-1~trixie_riscv64.deb
+Size: 122170
+SHA256: 90986ba940afb23b943425c588e1c8e7b68ba9363c0301a1638e3e0ae787660d
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1959,6 +2051,19 @@ Installed-Size: 468
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket-stream-tls_7.0.0-6~trixie_riscv64.deb
 Size: 57614
 SHA256: 9078b46d69270b24552c75c3fe04ee17304d01a2255fb39cc6930bea07058a7b
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 468
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket-stream-tls_7.0.1-1~trixie_riscv64.deb
+Size: 57620
+SHA256: b8fd60c17388f9b5c9462589d372907fa81d29ffdca2698c4e87acaf2eba710d
 
 Architecture: riscv64
 Depends: snodec-core-socket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2065,6 +2170,19 @@ Size: 162210
 SHA256: 149e50355ab6d7461ade980b3dd429970aaf4c2e47c43deb6dafbf11c195de3e
 
 Architecture: riscv64
+Depends: snodec-core-socket (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1130
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket-stream_7.0.1-1~trixie_riscv64.deb
+Size: 162208
+SHA256: 614ce140f6d09b461997cf6b6f096f79d45584b92689fa5ac93814feaf94d881
+
+Architecture: riscv64
 Depends: snodec-core (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2167,6 +2285,19 @@ Installed-Size: 125
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket_7.0.0-6~trixie_riscv64.deb
 Size: 14518
 SHA256: 82c94b2c5e96db9b51d6896f4ff7ffce764a60c81f9260fed0823e5fcc174760
+
+Architecture: riscv64
+Depends: snodec-core (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 125
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core-socket_7.0.1-1~trixie_riscv64.deb
+Size: 14518
+SHA256: 083b644ea41b8aced51ea07a9485bc752571bcb24c0dd973d5d69bcd958086a1
 
 Architecture: riscv64
 Depends: snodec-utils (= 4.0.0-1~trixie), snodec-core-mux-epoll (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2273,6 +2404,19 @@ Size: 194354
 SHA256: c3fe1260a9317cd9184f27fa813b7ba0cbb539afa4513478301c617193743755
 
 Architecture: riscv64
+Depends: snodec-utils (= 7.0.1-1~trixie), snodec-core-mux-epoll (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1307
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-core_7.0.1-1~trixie_riscv64.deb
+Size: 194364
+SHA256: a89190f9391e66513ac2a1485383caade9d4f4406f1d53b356bae6569f1f0332
+
+Architecture: riscv64
 Depends: snodec-core (= 4.0.0-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2375,6 +2519,19 @@ Installed-Size: 455
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-db-mariadb_7.0.0-6~trixie_riscv64.deb
 Size: 50690
 SHA256: bb2a225b5ceb3f05c6697a895dffc7a03507f931ab781bb4115877919823be14
+
+Architecture: riscv64
+Depends: snodec-core (= 7.0.1-1~trixie), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-db-mariadb
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 455
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-db-mariadb_7.0.1-1~trixie_riscv64.deb
+Size: 50702
+SHA256: a6ec292e29e0cde6fa50ba720f5162c034fd8b8eef2ca31765e14ab1551bd171
 
 Architecture: riscv64
 Depends: snodec-http (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2481,6 +2638,19 @@ Size: 241922
 SHA256: 5825950ff6f6a4f2383da641ced85e484dcace5862496aa39f5826492d072e86
 
 Architecture: riscv64
+Depends: snodec-http (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-client
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1609
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-client_7.0.1-1~trixie_riscv64.deb
+Size: 241920
+SHA256: 0e0c3fdf27b0916903862412f8f339060b30283a03b8fa9dee29e0f514164d51
+
+Architecture: riscv64
 Depends: snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2583,6 +2753,19 @@ Installed-Size: 927
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-legacy-in6_7.0.0-6~trixie_riscv64.deb
 Size: 124758
 SHA256: 5ffbc8705659c99d19a78287e9b1554144a607c43eb2278b2fc02a326283f824
+
+Architecture: riscv64
+Depends: snodec-net-in6-stream-legacy (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in6
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-legacy-in6_7.0.1-1~trixie_riscv64.deb
+Size: 124760
+SHA256: 96951a9fe92797edc1e1338bb9abce8570418d9f8634a104c458e82b40a79695
 
 Architecture: riscv64
 Depends: snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2689,6 +2872,19 @@ Size: 124744
 SHA256: fd6ca9775b4192bece624acdf29b8b20aaf5c74eddba08a1f0203d7b74af7df1
 
 Architecture: riscv64
+Depends: snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-legacy-in_7.0.1-1~trixie_riscv64.deb
+Size: 124742
+SHA256: 1c77dc193a875f2546d822ef9877659ef5766c499a65198978aff16c1f6d0144
+
+Architecture: riscv64
 Depends: snodec-net-rc-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2791,6 +2987,19 @@ Installed-Size: 927
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-legacy-rc_7.0.0-6~trixie_riscv64.deb
 Size: 124526
 SHA256: 1d427b7aacfedc499fa48564e2814f00700d54c579596ee2385c0c2a36918df4
+
+Architecture: riscv64
+Depends: snodec-net-rc-stream-legacy (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-rc
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-legacy-rc_7.0.1-1~trixie_riscv64.deb
+Size: 124534
+SHA256: 451fdf0a3fd64f83b3c9468666228fdd1ad9ad8f67303cc034f17fd37940a3b4
 
 Architecture: riscv64
 Depends: snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2897,6 +3106,19 @@ Size: 124548
 SHA256: d6d7067e52a9bee6664053a6210d6834affdef942fb42b329cd34667d9ce6bf6
 
 Architecture: riscv64
+Depends: snodec-net-un-stream-legacy (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-un
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-legacy-un_7.0.1-1~trixie_riscv64.deb
+Size: 124550
+SHA256: ad73d9c0f5a04b8598f01d3b27dd0a5c9f0f96e70b077b49f9f1266309cecfb9
+
+Architecture: riscv64
 Depends: snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2999,6 +3221,19 @@ Installed-Size: 927
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-tls-in6_7.0.0-6~trixie_riscv64.deb
 Size: 124790
 SHA256: 4cfea5b1acc0ba0b520a092737978bdf09ec50986beb12a360e1e908bcdad635
+
+Architecture: riscv64
+Depends: snodec-net-in6-stream-tls (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in6
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-tls-in6_7.0.1-1~trixie_riscv64.deb
+Size: 124786
+SHA256: a5619558c210f520aa063e3fae156893576b03bdbb18d671250e7e3091c00665
 
 Architecture: riscv64
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3105,6 +3340,19 @@ Size: 124790
 SHA256: e99e603c301c2333cd122f0257a836438941ff383632fe09b6137c71b5559781
 
 Architecture: riscv64
+Depends: snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-tls-in_7.0.1-1~trixie_riscv64.deb
+Size: 124782
+SHA256: 84c8518b11e3af349baf5aac3846cff5ef4ecbfad092eedf4298122aa556f8b2
+
+Architecture: riscv64
 Depends: snodec-net-rc-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3207,6 +3455,19 @@ Installed-Size: 927
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-tls-rc_7.0.0-6~trixie_riscv64.deb
 Size: 124570
 SHA256: d45b7af442e28841b4e62f09fc94e870dc6d420f81f8fc9be86919dfc179e80f
+
+Architecture: riscv64
+Depends: snodec-net-rc-stream-tls (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-rc
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-tls-rc_7.0.1-1~trixie_riscv64.deb
+Size: 124562
+SHA256: cf272f86dd62d8a8d12db411908c73ff6184e480d02990cdc161f4524c5ca2e8
 
 Architecture: riscv64
 Depends: snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3313,6 +3574,19 @@ Size: 124552
 SHA256: f90e3777b6c5e4b40d34232753559a600efe1995bd27e822978827e182e6f0d0
 
 Architecture: riscv64
+Depends: snodec-net-un-stream-tls (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-un
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 927
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express-tls-un_7.0.1-1~trixie_riscv64.deb
+Size: 124560
+SHA256: ab977f67503a72c65195bf2b3883f93cdb633bc05fc763bca8fe4adce48fac7c
+
+Architecture: riscv64
 Depends: snodec-http-server (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3415,6 +3689,19 @@ Installed-Size: 2215
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express_7.0.0-6~trixie_riscv64.deb
 Size: 309594
 SHA256: a35e9f3a5f9dd5965b2218e66a77145463fe7d10c0c4ec912dac31c004145805
+
+Architecture: riscv64
+Depends: snodec-http-server (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2215
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server-express_7.0.1-1~trixie_riscv64.deb
+Size: 309606
+SHA256: 651f269625eb11983aacf2f7e75793be25c3bb1be921df2322e8e9558ff3aac2
 
 Architecture: riscv64
 Depends: snodec-http (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3521,6 +3808,19 @@ Size: 209966
 SHA256: 7f5e8c536b1df731537d3d430413a04ba9646e604188e94e08569bec9a7e2075
 
 Architecture: riscv64
+Depends: snodec-http (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1404
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http-server_7.0.1-1~trixie_riscv64.deb
+Size: 209962
+SHA256: 2be79661b6253c97b822a494f8eb6c59a0814df706fcdcd2f57e18e21e6ec884
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3623,6 +3923,19 @@ Installed-Size: 1381
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http_7.0.0-6~trixie_riscv64.deb
 Size: 210336
 SHA256: e9f25df2d7519659b6d7dc90151157b960f8d1dfc4a6d839c5f06ef1a15a8472
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1381
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-http_7.0.1-1~trixie_riscv64.deb
+Size: 210340
+SHA256: 276e581247226f2c3f0daae760350a5520ed18f6deffe52d14e6f6d9f35e5e5f
 
 Architecture: riscv64
 Depends: snodec-websocket-client (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -3729,6 +4042,19 @@ Size: 8586
 SHA256: de5011773b2adfafe6632c9677f40ead8890f603937292453a3d26756fc81cc4
 
 Architecture: riscv64
+Depends: snodec-websocket-client (= 7.0.1-1~trixie), snodec-jsonrpc (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 96
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-jsonrpc-client-websocket_7.0.1-1~trixie_riscv64.deb
+Size: 8596
+SHA256: 21f21d7b4581bb059f088cc04c324395b2b8d3554ac9450b9f1e08454f4867dc
+
+Architecture: riscv64
 Depends: snodec-websocket-server (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3831,6 +4157,19 @@ Installed-Size: 96
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-jsonrpc-server-websocket_7.0.0-6~trixie_riscv64.deb
 Size: 8574
 SHA256: f8a340df2bd8971640e75077e62c36685f6e32024d85139fab681f67496277e2
+
+Architecture: riscv64
+Depends: snodec-websocket-server (= 7.0.1-1~trixie), snodec-jsonrpc (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 96
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-jsonrpc-server-websocket_7.0.1-1~trixie_riscv64.deb
+Size: 8578
+SHA256: 052b0c0548fba2917541526ebbb7b94ad46a6baaaded6480e4b92622c8e1d2bf
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3937,6 +4276,19 @@ Size: 101016
 SHA256: 491402cdd3ca3bda0f007b67e1f171d5e183a97a97a2910c8301851a97456b3d
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 689
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-jsonrpc_7.0.1-1~trixie_riscv64.deb
+Size: 101022
+SHA256: 5367bcd43b4bbb9e244c88f32302e8ba0025c2d3fa0d5c40c4f11de3e1197a4e
+
+Architecture: riscv64
 Depends: snodec-common (= 4.0.0-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 4.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4039,6 +4391,19 @@ Installed-Size: 1563
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-logger_7.0.0-6~trixie_riscv64.deb
 Size: 226620
 SHA256: b46da819965a85e39ea37f43610bc136d14fc0bce23fbe61fd46081c74389f26
+
+Architecture: riscv64
+Depends: snodec-common (= 7.0.1-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 4.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-logger
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1563
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-logger_7.0.1-1~trixie_riscv64.deb
+Size: 226624
+SHA256: 2760bb5f9eb2e84e85fd3f3312712f1190f7c271ff93f47627e73f6c591cf008
 
 Architecture: riscv64
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-mcp-client (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -4145,6 +4510,19 @@ Size: 243974
 SHA256: fb92df19c9710b713496bded8e0d7ca798dcd2feeb5a856c2d2691d6c37cda0b
 
 Architecture: riscv64
+Depends: snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-mcp-client (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client-http
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2146
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp-client-http_7.0.1-1~trixie_riscv64.deb
+Size: 243978
+SHA256: 58fc1b3c828d8f1f8073715e93ff0d4d3a3879885d25c954b02eb6f5d80afa19
+
+Architecture: riscv64
 Depends: snodec-net-stdio-stream (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), snodec-mcp (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4247,6 +4625,19 @@ Installed-Size: 1035
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp-client_7.0.0-6~trixie_riscv64.deb
 Size: 158166
 SHA256: 86472441792637e62af5522fdb00506be18445a54e5c3b5cd9053c23eab21d46
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-jsonrpc (= 7.0.1-1~trixie), snodec-mcp (= 7.0.1-1~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1035
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp-client_7.0.1-1~trixie_riscv64.deb
+Size: 158164
+SHA256: 9c76471e446e82665da879d0bb4e6a60081bdd2fc05f77b24eb9c7747b843e6b
 
 Architecture: riscv64
 Depends: snodec-http-server-express (= 4.0.0-1~trixie), snodec-mcp-server (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
@@ -4353,6 +4744,19 @@ Size: 207798
 SHA256: 23bf1e0f490df4fa6ba53bb522ae1b64a44a6c0a11333d5f09dce7137822166d
 
 Architecture: riscv64
+Depends: snodec-http-server-express (= 7.0.1-1~trixie), snodec-mcp-server (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server-http
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1323
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp-server-http_7.0.1-1~trixie_riscv64.deb
+Size: 207800
+SHA256: 9a51a76763a6e11bc0dfe91e3dca63eeaa1913efb46bc1bb3bb28d552dce5781
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), snodec-mcp (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4455,6 +4859,19 @@ Installed-Size: 2461
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp-server_7.0.0-6~trixie_riscv64.deb
 Size: 393894
 SHA256: 48f2b183e0864b26442f46cf595cb32909cb424359cfe223a087ade4b0c58f8f
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-jsonrpc (= 7.0.1-1~trixie), snodec-mcp (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2461
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp-server_7.0.1-1~trixie_riscv64.deb
+Size: 393892
+SHA256: d36463dfc6fc022afd4442e8741faa36866aff8ddf7f437354e3657e8c43e7d5
 
 Architecture: riscv64
 Depends: snodec-utils (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14)
@@ -4561,6 +4978,19 @@ Size: 407038
 SHA256: effa00578ce4becac28c6dc6986a49b216e85aec2f8c71c743a653e27387012c
 
 Architecture: riscv64
+Depends: snodec-utils (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2485
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mcp_7.0.1-1~trixie_riscv64.deb
+Size: 407044
+SHA256: dc5f4c29f5fe126a9c93faf1394f64d39531db7ad8008cc247a158345f791de2
+
+Architecture: riscv64
 Depends: snodec-websocket-client (= 4.0.0-1~trixie), snodec-mqtt-client (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4663,6 +5093,19 @@ Installed-Size: 128
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt-client-websocket_7.0.0-6~trixie_riscv64.deb
 Size: 13374
 SHA256: be12f1e4406cb77e26f3cf68202a745d2fc75b058d6a4c48b3ff8b91f77a91f5
+
+Architecture: riscv64
+Depends: snodec-websocket-client (= 7.0.1-1~trixie), snodec-mqtt-client (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 128
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt-client-websocket_7.0.1-1~trixie_riscv64.deb
+Size: 13376
+SHA256: e7dc74e8cd00f04a52430505d86582d71eed6b32db0d198433f33cb01d9fbef0
 
 Architecture: riscv64
 Depends: snodec-mqtt (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -4769,6 +5212,19 @@ Size: 77842
 SHA256: 09197ccb11968011606d5c90361ce49679632d82f036ccaf91245baf3f7fd26a
 
 Architecture: riscv64
+Depends: snodec-mqtt (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 586
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt-client_7.0.1-1~trixie_riscv64.deb
+Size: 77846
+SHA256: 855429e6ce8f2aaf4ffce12ddc3e4959ecd782ed5da349fd91d46119283eb682
+
+Architecture: riscv64
 Depends: snodec-websocket-server (= 4.0.0-1~trixie), snodec-mqtt-server (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4871,6 +5327,19 @@ Installed-Size: 128
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt-server-websocket_7.0.0-6~trixie_riscv64.deb
 Size: 13352
 SHA256: 38bb7bc12c9702d097e82191557a26cc297a834715dc3e6cd48ec94944d2fa18
+
+Architecture: riscv64
+Depends: snodec-websocket-server (= 7.0.1-1~trixie), snodec-mqtt-server (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 128
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt-server-websocket_7.0.1-1~trixie_riscv64.deb
+Size: 13360
+SHA256: 437aa23d2a5be398310555547ea6674d31fbb70f34d474fa83d3f649a1ba0a79
 
 Architecture: riscv64
 Depends: snodec-mqtt (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -4977,6 +5446,19 @@ Size: 156558
 SHA256: 2472fb57a4f2c634ec552f5b609d2ec06286e9e881638be0e0a7ea05f5cc3810
 
 Architecture: riscv64
+Depends: snodec-mqtt (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1067
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt-server_7.0.1-1~trixie_riscv64.deb
+Size: 156566
+SHA256: 3162fbc3bb062162eb5a6d966c4a1608a358ebff4476341af0441c0dc83bf927
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5079,6 +5561,19 @@ Installed-Size: 764
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt_7.0.0-6~trixie_riscv64.deb
 Size: 104416
 SHA256: 13e5e8ee5d86d45ebc6b7abe84bb1974abdc862cee5aad35086339187263b438
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 764
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-mqtt_7.0.1-1~trixie_riscv64.deb
+Size: 104430
+SHA256: 0468f22c71970498858967dc5ef716bc6c2993d643981e80458d74ccef23cef9
 
 Architecture: riscv64
 Depends: snodec-net-in-phy (= 4.0.0-1~trixie), libstdc++6 (>= 5)
@@ -5185,6 +5680,19 @@ Size: 9184
 SHA256: b39dcacdb67f2050d5b63fc5b5c1ec28733246583d35db6074ca69273885691c
 
 Architecture: riscv64
+Depends: snodec-net-in-phy (= 7.0.1-1~trixie), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 116
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-phy-stream_7.0.1-1~trixie_riscv64.deb
+Size: 9192
+SHA256: d6065b215f4688718b8d1516541bea319913d40923347a524c60ab987bf00c52
+
+Architecture: riscv64
 Depends: snodec-net-in (= 4.0.0-1~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5287,6 +5795,19 @@ Installed-Size: 95
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-phy_7.0.0-6~trixie_riscv64.deb
 Size: 10360
 SHA256: f7dd8d8170226e0599e25673c5130699ddcfe8553cde6d2f84cb6cdc341d0ea9
+
+Architecture: riscv64
+Depends: snodec-net-in (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 95
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-phy_7.0.1-1~trixie_riscv64.deb
+Size: 10358
+SHA256: 160634b49c2ab180e08502aac3292cb1e10adf9ca1256b0367f7632f141d6554
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -5393,6 +5914,19 @@ Size: 194112
 SHA256: b7df398187d5c76306bbab662c4a3f648976a666a9a963be7309aef7ee31e653
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1619
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-stream-legacy_7.0.1-1~trixie_riscv64.deb
+Size: 194120
+SHA256: 03f32ccff0e2cd7cc0d1eb23f1af2bdd87f635b688f5a4228e7ecb53fc6d471e
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5495,6 +6029,19 @@ Installed-Size: 2028
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-stream-tls_7.0.0-6~trixie_riscv64.deb
 Size: 236528
 SHA256: 414669cb95b6b2ff380eb2a503fc79259a38ace1089cec0335aaac722065918d
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-net-in-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2028
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-stream-tls_7.0.1-1~trixie_riscv64.deb
+Size: 236532
+SHA256: 9f7683c14ba0f66cdcf9f69391d6feea212c368c5f14eefd1595160366ab9e31
 
 Architecture: riscv64
 Depends: snodec-net-in-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -5601,6 +6148,19 @@ Size: 123356
 SHA256: c92bf3743bd274b17b03e90782d8410a4f9348a4a41df1d0365a15f2953a84ce
 
 Architecture: riscv64
+Depends: snodec-net-in-phy-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 832
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in-stream_7.0.1-1~trixie_riscv64.deb
+Size: 123362
+SHA256: ec3774fd768fc618620f0dc57315b44d597ed42996218e5fcf80196cc949f622
+
+Architecture: riscv64
 Depends: snodec-net-in6-phy (= 4.0.0-1~trixie), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5703,6 +6263,19 @@ Installed-Size: 116
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-phy-stream_7.0.0-6~trixie_riscv64.deb
 Size: 9152
 SHA256: 6984f09577f453da749d121b41be68cf4cdd35fa0c75fab1382034ba54ecb52f
+
+Architecture: riscv64
+Depends: snodec-net-in6-phy (= 7.0.1-1~trixie), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 116
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-phy-stream_7.0.1-1~trixie_riscv64.deb
+Size: 9152
+SHA256: 90bcbcedb260497db7b4f9a3df224d62594cdb2ef40c741bb1aabf0bd034ed71
 
 Architecture: riscv64
 Depends: snodec-net-in6 (= 4.0.0-1~trixie), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
@@ -5809,6 +6382,19 @@ Size: 10358
 SHA256: 990b05b8e1390312d8ee7d5cfd29d4dfd4dbe60907ebadb4d5312a0643fd64bc
 
 Architecture: riscv64
+Depends: snodec-net-in6 (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 95
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-phy_7.0.1-1~trixie_riscv64.deb
+Size: 10360
+SHA256: 21640064073ea2e2fc31d8f939530c498b0a8d257065cf8059194f95f503a5d2
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5911,6 +6497,19 @@ Installed-Size: 1631
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-stream-legacy_7.0.0-6~trixie_riscv64.deb
 Size: 194352
 SHA256: 8470674fa7c685a6caa0acf778a4a7ee127052201c26f82c760b180915a8f3fb
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-net-in6-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1631
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-stream-legacy_7.0.1-1~trixie_riscv64.deb
+Size: 194354
+SHA256: 9edb91c5391b6b4fcf0c59cd9e1228937fef6f8c95e9a9ee164e6eb326f05858
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -6017,6 +6616,19 @@ Size: 236746
 SHA256: bd717ce01cedd0f636ba9ed41871a2f8f04791c0f75f1488137df89141f52105
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-net-in6-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2029
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-stream-tls_7.0.1-1~trixie_riscv64.deb
+Size: 236750
+SHA256: 4aeac5a6fd4bdb835b0ca598d72d29f4b14ab132ad03604361efece1e4a43c95
+
+Architecture: riscv64
 Depends: snodec-net-in6-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6119,6 +6731,19 @@ Installed-Size: 844
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-stream_7.0.0-6~trixie_riscv64.deb
 Size: 124660
 SHA256: 83c5d8a6a18dba7cd75b9b543716c30be9475bf5a7ab1a0201fb70d391b6587c
+
+Architecture: riscv64
+Depends: snodec-net-in6-phy-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 844
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6-stream_7.0.1-1~trixie_riscv64.deb
+Size: 124666
+SHA256: 458eff6f2bf69d0156efe9290283d30f2439c2db1ca13b4224dbb27b3c926a03
 
 Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -6225,6 +6850,19 @@ Size: 140776
 SHA256: e169b9466a290a06231a15351c078c2b9425a1586c5e3c674aa5d501c5aac478
 
 Architecture: riscv64
+Depends: snodec-net (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 930
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in6_7.0.1-1~trixie_riscv64.deb
+Size: 140778
+SHA256: ec67c2170049fa9e023229acd3a80791f95e729761d6bd90e56c093e8fbc57e7
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6327,6 +6965,19 @@ Installed-Size: 1091
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in_7.0.0-6~trixie_riscv64.deb
 Size: 167168
 SHA256: 17e11a21c4f520742bc7bc5bae68367955d44822e56325b5eb4c5825b5c003ff
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.1-1~trixie), libc6 (>= 2.38), libcares2 (>= 1.16.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1091
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-in_7.0.1-1~trixie_riscv64.deb
+Size: 167170
+SHA256: d3164c5bcea89fc6ffa97cd0ce867a652159bde10c244cbfb9f527b807b90cc0
 
 Architecture: riscv64
 Depends: snodec-net-l2-phy (= 4.0.0-1~trixie), libstdc++6 (>= 5)
@@ -6433,6 +7084,19 @@ Size: 9368
 SHA256: 3f37ff156c70f1b1cf279b01f93cd9e664a9b9d0273a342ae95fe01efb25684f
 
 Architecture: riscv64
+Depends: snodec-net-l2-phy (= 7.0.1-1~trixie), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 116
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-phy-stream_7.0.1-1~trixie_riscv64.deb
+Size: 9374
+SHA256: afa9864a73156035b1fef73553cb24e0ba375fb1d5cd7ed23fe6d708639b93a5
+
+Architecture: riscv64
 Depends: snodec-net-l2 (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6535,6 +7199,19 @@ Installed-Size: 95
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-phy_7.0.0-6~trixie_riscv64.deb
 Size: 9910
 SHA256: e562d617591769eba067d883739518d54fadbcf10f7bbae84b9dd3aa40fd3e56
+
+Architecture: riscv64
+Depends: snodec-net-l2 (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 95
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-phy_7.0.1-1~trixie_riscv64.deb
+Size: 9914
+SHA256: 3e8734d0be5674f1be91b265beccd3942b5946de3672fd9c139be08710263ca6
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-l2-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -6641,6 +7318,19 @@ Size: 195184
 SHA256: 13ddcf43ad4e75234f817e5a2fc02929dd38742587074e37b4ac5d2e9b592dc3
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-net-l2-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1619
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-stream-legacy_7.0.1-1~trixie_riscv64.deb
+Size: 195188
+SHA256: c424644c71b9b16f482db94ed451f20d5728cfdb9a2a29ccd9ed16c467aaf98f
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-l2-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6743,6 +7433,19 @@ Installed-Size: 2028
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-stream-tls_7.0.0-6~trixie_riscv64.deb
 Size: 236784
 SHA256: e1791a3cc18f65bd3b85315f483233e1a48fa8d66c2c9ac03200ce9c2622bac9
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-net-l2-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2028
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-stream-tls_7.0.1-1~trixie_riscv64.deb
+Size: 236784
+SHA256: 3045b02a98c30c18a0389e09176a8968973361f80c96ae5fb92d659d8e83b6c1
 
 Architecture: riscv64
 Depends: snodec-net-l2-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -6849,6 +7552,19 @@ Size: 110604
 SHA256: 32c3c79ab8027310208515d1c0ef419b2a98e26fa06d0b6daf04bf553832dc89
 
 Architecture: riscv64
+Depends: snodec-net-l2-phy-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 759
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2-stream_7.0.1-1~trixie_riscv64.deb
+Size: 110614
+SHA256: 2ce0e533663b1131480608d171d73437df028198e506e9c3e1a631cac132087a
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6951,6 +7667,19 @@ Installed-Size: 1184
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2_7.0.0-6~trixie_riscv64.deb
 Size: 173620
 SHA256: ee24deb17db36dfbd7c961d6a71b678364fa7f92c4c7413eaa68bdb8ca73bdbf
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.1-1~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1184
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-l2_7.0.1-1~trixie_riscv64.deb
+Size: 173622
+SHA256: 730c19a1ee5ca147a76f24fb5834fbdf73e1c732f8f932320516be81b5af89ff
 
 Architecture: riscv64
 Depends: snodec-net-rc-phy (= 4.0.0-1~trixie), libstdc++6 (>= 5)
@@ -7057,6 +7786,19 @@ Size: 9168
 SHA256: 45db61b5b06ad9ac54512efc0b5b8b5415cbabf377656cfe1724d8c8495e3149
 
 Architecture: riscv64
+Depends: snodec-net-rc-phy (= 7.0.1-1~trixie), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 116
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-phy-stream_7.0.1-1~trixie_riscv64.deb
+Size: 9170
+SHA256: 6e4128ff2fd9b00eb003a3ed4ce582bd1805bd4226f0763f16c880bb6166b659
+
+Architecture: riscv64
 Depends: snodec-net-rc (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7159,6 +7901,19 @@ Installed-Size: 95
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-phy_7.0.0-6~trixie_riscv64.deb
 Size: 9906
 SHA256: ff2125d31d4492673df224896b94664fa4736e6c9eba66fb1e37fa2ada57f604
+
+Architecture: riscv64
+Depends: snodec-net-rc (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 95
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-phy_7.0.1-1~trixie_riscv64.deb
+Size: 9908
+SHA256: 25912baeffaafdd32ba4b5328a767c91b991d2ac1323fb56e045e35e424bdc0c
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-rc-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7265,6 +8020,19 @@ Size: 195080
 SHA256: 358eac9d72e208c6db85eb65a35720d81190a26f51230aa83eb45668f82ae571
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-net-rc-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1619
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-stream-legacy_7.0.1-1~trixie_riscv64.deb
+Size: 195084
+SHA256: d207d7cc367bddfbb52c7a0bf29e0aae998f185874623409db78d6842f5ff91f
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-rc-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7367,6 +8135,19 @@ Installed-Size: 2028
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-stream-tls_7.0.0-6~trixie_riscv64.deb
 Size: 236702
 SHA256: 6ce334f276ced99413edcb90b09a292c87c1cbabacef3fc6490d5f69475d23c7
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-net-rc-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2028
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-stream-tls_7.0.1-1~trixie_riscv64.deb
+Size: 236706
+SHA256: a059bd5ad41ff925722e72ec610eee72e697d60e91858b0fa7d0ea5decde1517
 
 Architecture: riscv64
 Depends: snodec-net-rc-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7473,6 +8254,19 @@ Size: 110646
 SHA256: 4f7e155a40d80e30171990309e3f36a226eca1a81a44d28d7054149b0b1b196d
 
 Architecture: riscv64
+Depends: snodec-net-rc-phy-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 759
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc-stream_7.0.1-1~trixie_riscv64.deb
+Size: 110652
+SHA256: 3da0bc445f6041431417960fdf81779ce7f2e3b1428599070dc52cb50d2855d5
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7575,6 +8369,19 @@ Installed-Size: 1184
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc_7.0.0-6~trixie_riscv64.deb
 Size: 173774
 SHA256: d8b0f27741888a61cf4a8790537250b5e3a97e41f60da3783bdfb1fb7f76999e
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.1-1~trixie), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1184
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-rc_7.0.1-1~trixie_riscv64.deb
+Size: 173786
+SHA256: 34a878b503a78b2f06899dc5a99e5265ad17192bd1f970f18835e5e08204c3eb
 
 Architecture: riscv64
 Depends: snodec-net-stdio (= 4.0.0-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
@@ -7681,6 +8488,19 @@ Size: 12000
 SHA256: 2d3b6d0b38a6b9019e191259cd845d503a451ffb7d65c31c46dbfd91007f6e16
 
 Architecture: riscv64
+Depends: snodec-net-stdio (= 7.0.1-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 111
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-stdio-phy-stream_7.0.1-1~trixie_riscv64.deb
+Size: 11998
+SHA256: a0a6376108d85c37cd9c1a1fbd1183192d1dc9a59e8f9cb23ac85b4659426861
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~trixie), snodec-net-stdio-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7783,6 +8603,19 @@ Installed-Size: 1177
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-stdio-stream_7.0.0-6~trixie_riscv64.deb
 Size: 146226
 SHA256: 30d832e7a9e78e44154b5a58a927bf4f5cc4c016d8be665e4e8fd8674e5104f5
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-stdio (= 7.0.1-1~trixie), snodec-net-stdio-phy-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1177
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-stdio-stream_7.0.1-1~trixie_riscv64.deb
+Size: 146236
+SHA256: daa361ed26943a2d0ce4016af79356b7143bd593a137c66cd053b7f7e1b33b40
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7889,6 +8722,19 @@ Size: 146202
 SHA256: ca003a8cea117187b78290cdb6e41d428db20539b70faafe28ca073325d0a896
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-stdio (= 7.0.1-1~trixie), snodec-net (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 933
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-stdio_7.0.1-1~trixie_riscv64.deb
+Size: 146210
+SHA256: bd38c5cf7768aed1ce0d08ce7ccbe65cdc6806d511f5041af52b185352efd0fe
+
+Architecture: riscv64
 Depends: snodec-net-un-phy (= 4.0.0-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7991,6 +8837,19 @@ Installed-Size: 153
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-dgram_7.0.0-6~trixie_riscv64.deb
 Size: 20562
 SHA256: bc0853a5103e7bc4c702c1c1dc20cbc2da4533bb7906f4994e934a8968e736b8
+
+Architecture: riscv64
+Depends: snodec-net-un-phy (= 7.0.1-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-dgram
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 153
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-dgram_7.0.1-1~trixie_riscv64.deb
+Size: 20562
+SHA256: 2976dcdb5ffdc0e9474983a33d7cdb85bf985224e5492fe3615bab6ede177bba
 
 Architecture: riscv64
 Depends: snodec-net-un-phy (= 4.0.0-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
@@ -8097,6 +8956,19 @@ Size: 25312
 SHA256: 6324c583882db3350b09bcca6466d14574eae4f8889b07b0f184f8364f451fe3
 
 Architecture: riscv64
+Depends: snodec-net-un-phy (= 7.0.1-1~trixie), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 237
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-phy-stream_7.0.1-1~trixie_riscv64.deb
+Size: 25318
+SHA256: a73485aa9aa6b2ff87424c354e96f5dcb17b58cd10bf64a56bb07a0d88399c72
+
+Architecture: riscv64
 Depends: snodec-net-un (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8199,6 +9071,19 @@ Installed-Size: 114
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-phy_7.0.0-6~trixie_riscv64.deb
 Size: 13396
 SHA256: 4c8bccbc305a40f3088ab4621dfaf1f2650d86c23459b8e9a9209b17e690093e
+
+Architecture: riscv64
+Depends: snodec-net-un (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 114
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-phy_7.0.1-1~trixie_riscv64.deb
+Size: 13400
+SHA256: 6beb7ec7352a2bb53c35cf028c8bc6240cef2480585f481311166f7fa8613659
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -8305,6 +9190,19 @@ Size: 195146
 SHA256: 160412c30e0281739d0f954768566d27cb0a6f66ed6a600278f13e9e0dce7771
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-net-un-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1619
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-stream-legacy_7.0.1-1~trixie_riscv64.deb
+Size: 195150
+SHA256: 0587f6e1db6de1adf55336f3b78904f3487d26836530469e201f5f813401b66d
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-net-un-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8407,6 +9305,19 @@ Installed-Size: 2028
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-stream-tls_7.0.0-6~trixie_riscv64.deb
 Size: 238282
 SHA256: d857cf996d92791f1b2bf54515cf62508269a58912875567665f8df4dee011a3
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-net-un-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2028
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-stream-tls_7.0.1-1~trixie_riscv64.deb
+Size: 238292
+SHA256: 4a2643d0df55648940696df3671b0297c3f10bcd382c8d18099ef67a8cacefea
 
 Architecture: riscv64
 Depends: snodec-net-un-phy-stream (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -8513,6 +9424,19 @@ Size: 110406
 SHA256: e39bd361ff6a4cdc7ec5d3e65812035608e6245dd6d06c5d8ee3a85fe48e15ef
 
 Architecture: riscv64
+Depends: snodec-net-un-phy-stream (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 757
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un-stream_7.0.1-1~trixie_riscv64.deb
+Size: 110414
+SHA256: 5ed419b00e270595466f37ce846e4b948b0ea179b4840da509994819903ed354
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8615,6 +9539,19 @@ Installed-Size: 822
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un_7.0.0-6~trixie_riscv64.deb
 Size: 123256
 SHA256: 77110354fdfdf6060d07a9e7c4d7b2703da87b7aef2a2fae6b9adbbeafef64fc
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 822
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net-un_7.0.1-1~trixie_riscv64.deb
+Size: 123258
+SHA256: 32bc45541b103ace5f939cd69560e310afae8e752cd8127011054678083ea3a0
 
 Architecture: riscv64
 Depends: snodec-core-socket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -8721,6 +9658,19 @@ Size: 248382
 SHA256: 3aa1e4b850ccf0b20e82b77ba75759e2a7855cbb51a328290b1ac21d3e88b4c2
 
 Architecture: riscv64
+Depends: snodec-core-socket (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 1878
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-net_7.0.1-1~trixie_riscv64.deb
+Size: 248388
+SHA256: 36599292585ee53c6629614b292b944ae72fdd2072ffac2236b14cb6d5d6dfb3
+
+Architecture: riscv64
 Depends: snodec-logger (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8823,6 +9773,19 @@ Installed-Size: 2410
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-utils_7.0.0-6~trixie_riscv64.deb
 Size: 419834
 SHA256: 610ee84622b73f6e71b0686e1497dc5fae712b1004a071d16da725aa88731ab0
+
+Architecture: riscv64
+Depends: snodec-logger (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-utils
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 2410
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-utils_7.0.1-1~trixie_riscv64.deb
+Size: 419838
+SHA256: 93d900666409a2b654685ea97f43fbfdb4c7d0ab7dcfdd06b1bf40e1fe364ea2
 
 Architecture: riscv64
 Depends: snodec-http-client (= 4.0.0-1~trixie), snodec-websocket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -8929,6 +9892,19 @@ Size: 132726
 SHA256: b00e6c793e60034df6229555af12f5bb482e71393d7e9421ce660492a3e65947
 
 Architecture: riscv64
+Depends: snodec-http-client (= 7.0.1-1~trixie), snodec-websocket (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-client
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 891
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-websocket-client_7.0.1-1~trixie_riscv64.deb
+Size: 132732
+SHA256: 9d9e469e5efbce592645f4b184659e502fc8ce360268ff76fafa897ccb028cb2
+
+Architecture: riscv64
 Depends: snodec-http-server (= 4.0.0-1~trixie), snodec-websocket (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -9031,6 +10007,19 @@ Installed-Size: 944
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec-websocket-server_7.0.0-6~trixie_riscv64.deb
 Size: 141460
 SHA256: f6cf1c4390005d1d3e1d248cd8f36c9ff5c7bb7e56cf5e15e3d712b193766097
+
+Architecture: riscv64
+Depends: snodec-http-server (= 7.0.1-1~trixie), snodec-websocket (= 7.0.1-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-server
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 944
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-websocket-server_7.0.1-1~trixie_riscv64.deb
+Size: 141462
+SHA256: cdb5f3a07555b2d8cc0773fc81f7f437141f271d8eb23cc16076e2cf7cb7d2e4
 
 Architecture: riscv64
 Depends: snodec-utils (= 4.0.0-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 5.2)
@@ -9137,6 +10126,19 @@ Size: 23990
 SHA256: aa3e62fe61be9c2a06d4fc75a863d3de321c070b664ac6da3b69c476cacbf46a
 
 Architecture: riscv64
+Depends: snodec-utils (= 7.0.1-1~trixie), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 205
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec-websocket_7.0.1-1~trixie_riscv64.deb
+Size: 23992
+SHA256: 31fea7d334c1b1f818da5f2dc280aa6c4ca15ccf1df51f05ecb798bb0ffedf15
+
+Architecture: riscv64
 Depends: snodec-websocket-server (= 4.0.0-1~trixie), snodec-websocket-client (= 4.0.0-1~trixie), snodec-websocket (= 4.0.0-1~trixie), snodec-utils (= 4.0.0-1~trixie), snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream (= 4.0.0-1~trixie), snodec-net-un-phy-stream (= 4.0.0-1~trixie), snodec-net-un-phy (= 4.0.0-1~trixie), snodec-net-un-dgram (= 4.0.0-1~trixie), snodec-net-un (= 4.0.0-1~trixie), snodec-net-stdio-stream (= 4.0.0-1~trixie), snodec-net-stdio-phy-stream (= 4.0.0-1~trixie), snodec-net-stdio (= 4.0.0-1~trixie), snodec-net-rc-stream-tls (= 4.0.0-1~trixie), snodec-net-rc-stream-legacy (= 4.0.0-1~trixie), snodec-net-rc-stream (= 4.0.0-1~trixie), snodec-net-rc-phy-stream (= 4.0.0-1~trixie), snodec-net-rc-phy (= 4.0.0-1~trixie), snodec-net-rc (= 4.0.0-1~trixie), snodec-net-l2-stream-tls (= 4.0.0-1~trixie), snodec-net-l2-stream-legacy (= 4.0.0-1~trixie), snodec-net-l2-stream (= 4.0.0-1~trixie), snodec-net-l2-phy-stream (= 4.0.0-1~trixie), snodec-net-l2-phy (= 4.0.0-1~trixie), snodec-net-l2 (= 4.0.0-1~trixie), snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), snodec-net-in6-phy-stream (= 4.0.0-1~trixie), snodec-net-in6-phy (= 4.0.0-1~trixie), snodec-net-in6 (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), snodec-net-in-phy-stream (= 4.0.0-1~trixie), snodec-net-in-phy (= 4.0.0-1~trixie), snodec-net-in (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), snodec-mqtt-server-websocket (= 4.0.0-1~trixie), snodec-mqtt-server (= 4.0.0-1~trixie), snodec-mqtt-client-websocket (= 4.0.0-1~trixie), snodec-mqtt-client (= 4.0.0-1~trixie), snodec-mqtt (= 4.0.0-1~trixie), snodec-mcp-server-http (= 4.0.0-1~trixie), snodec-mcp-server (= 4.0.0-1~trixie), snodec-mcp-client-http (= 4.0.0-1~trixie), snodec-mcp-client (= 4.0.0-1~trixie), snodec-mcp (= 4.0.0-1~trixie), snodec-logger (= 4.0.0-1~trixie), snodec-jsonrpc-server-websocket (= 4.0.0-1~trixie), snodec-jsonrpc-client-websocket (= 4.0.0-1~trixie), snodec-jsonrpc (= 4.0.0-1~trixie), snodec-http-server-express-tls-un (= 4.0.0-1~trixie), snodec-http-server-express-tls-rc (= 4.0.0-1~trixie), snodec-http-server-express-tls-in6 (= 4.0.0-1~trixie), snodec-http-server-express-tls-in (= 4.0.0-1~trixie), snodec-http-server-express-legacy-un (= 4.0.0-1~trixie), snodec-http-server-express-legacy-rc (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in6 (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-http-server (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-http (= 4.0.0-1~trixie), snodec-db-mariadb (= 4.0.0-1~trixie), snodec-core-socket-stream-tls (= 4.0.0-1~trixie), snodec-core-socket-stream-stdio (= 4.0.0-1~trixie), snodec-core-socket-stream-legacy (= 4.0.0-1~trixie), snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-core-socket (= 4.0.0-1~trixie), snodec-core-mux-select (= 4.0.0-1~trixie), snodec-core-mux-poll (= 4.0.0-1~trixie), snodec-core-mux-epoll (= 4.0.0-1~trixie), snodec-core (= 4.0.0-1~trixie), snodec-control (= 4.0.0-1~trixie), snodec-common (= 4.0.0-1~trixie), snodec-apps (= 4.0.0-1~trixie)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -9239,4 +10241,17 @@ Installed-Size: 17
 Filename: pool/main/snodec/debian-trixie-riscv64/snodec_7.0.0-6~trixie_riscv64.deb
 Size: 1346
 SHA256: 54a90eb168cc758cbf9905bf417143305855559cc62a49499d177c5acdbd3092
+
+Architecture: riscv64
+Depends: snodec-websocket-server (= 7.0.1-1~trixie), snodec-websocket-client (= 7.0.1-1~trixie), snodec-websocket (= 7.0.1-1~trixie), snodec-utils (= 7.0.1-1~trixie), snodec-net-un-stream-tls (= 7.0.1-1~trixie), snodec-net-un-stream-legacy (= 7.0.1-1~trixie), snodec-net-un-stream (= 7.0.1-1~trixie), snodec-net-un-phy-stream (= 7.0.1-1~trixie), snodec-net-un-phy (= 7.0.1-1~trixie), snodec-net-un-dgram (= 7.0.1-1~trixie), snodec-net-un (= 7.0.1-1~trixie), snodec-net-stdio-stream (= 7.0.1-1~trixie), snodec-net-stdio-phy-stream (= 7.0.1-1~trixie), snodec-net-stdio (= 7.0.1-1~trixie), snodec-net-rc-stream-tls (= 7.0.1-1~trixie), snodec-net-rc-stream-legacy (= 7.0.1-1~trixie), snodec-net-rc-stream (= 7.0.1-1~trixie), snodec-net-rc-phy-stream (= 7.0.1-1~trixie), snodec-net-rc-phy (= 7.0.1-1~trixie), snodec-net-rc (= 7.0.1-1~trixie), snodec-net-l2-stream-tls (= 7.0.1-1~trixie), snodec-net-l2-stream-legacy (= 7.0.1-1~trixie), snodec-net-l2-stream (= 7.0.1-1~trixie), snodec-net-l2-phy-stream (= 7.0.1-1~trixie), snodec-net-l2-phy (= 7.0.1-1~trixie), snodec-net-l2 (= 7.0.1-1~trixie), snodec-net-in6-stream-tls (= 7.0.1-1~trixie), snodec-net-in6-stream-legacy (= 7.0.1-1~trixie), snodec-net-in6-stream (= 7.0.1-1~trixie), snodec-net-in6-phy-stream (= 7.0.1-1~trixie), snodec-net-in6-phy (= 7.0.1-1~trixie), snodec-net-in6 (= 7.0.1-1~trixie), snodec-net-in-stream-tls (= 7.0.1-1~trixie), snodec-net-in-stream-legacy (= 7.0.1-1~trixie), snodec-net-in-stream (= 7.0.1-1~trixie), snodec-net-in-phy-stream (= 7.0.1-1~trixie), snodec-net-in-phy (= 7.0.1-1~trixie), snodec-net-in (= 7.0.1-1~trixie), snodec-net (= 7.0.1-1~trixie), snodec-mqtt-server-websocket (= 7.0.1-1~trixie), snodec-mqtt-server (= 7.0.1-1~trixie), snodec-mqtt-client-websocket (= 7.0.1-1~trixie), snodec-mqtt-client (= 7.0.1-1~trixie), snodec-mqtt (= 7.0.1-1~trixie), snodec-mcp-server-http (= 7.0.1-1~trixie), snodec-mcp-server (= 7.0.1-1~trixie), snodec-mcp-client-http (= 7.0.1-1~trixie), snodec-mcp-client (= 7.0.1-1~trixie), snodec-mcp (= 7.0.1-1~trixie), snodec-logger (= 7.0.1-1~trixie), snodec-jsonrpc-server-websocket (= 7.0.1-1~trixie), snodec-jsonrpc-client-websocket (= 7.0.1-1~trixie), snodec-jsonrpc (= 7.0.1-1~trixie), snodec-http-server-express-tls-un (= 7.0.1-1~trixie), snodec-http-server-express-tls-rc (= 7.0.1-1~trixie), snodec-http-server-express-tls-in6 (= 7.0.1-1~trixie), snodec-http-server-express-tls-in (= 7.0.1-1~trixie), snodec-http-server-express-legacy-un (= 7.0.1-1~trixie), snodec-http-server-express-legacy-rc (= 7.0.1-1~trixie), snodec-http-server-express-legacy-in6 (= 7.0.1-1~trixie), snodec-http-server-express-legacy-in (= 7.0.1-1~trixie), snodec-http-server-express (= 7.0.1-1~trixie), snodec-http-server (= 7.0.1-1~trixie), snodec-http-client (= 7.0.1-1~trixie), snodec-http (= 7.0.1-1~trixie), snodec-db-mariadb (= 7.0.1-1~trixie), snodec-core-socket-stream-tls (= 7.0.1-1~trixie), snodec-core-socket-stream-stdio (= 7.0.1-1~trixie), snodec-core-socket-stream-legacy (= 7.0.1-1~trixie), snodec-core-socket-stream (= 7.0.1-1~trixie), snodec-core-socket (= 7.0.1-1~trixie), snodec-core-mux-select (= 7.0.1-1~trixie), snodec-core-mux-poll (= 7.0.1-1~trixie), snodec-core-mux-epoll (= 7.0.1-1~trixie), snodec-core (= 7.0.1-1~trixie), snodec-control (= 7.0.1-1~trixie), snodec-common (= 7.0.1-1~trixie), snodec-apps (= 7.0.1-1~trixie)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec
+Priority: optional
+Section: devel
+Version: 7.0.1-1~trixie
+Installed-Size: 17
+Filename: pool/main/snodec/debian-trixie-riscv64/snodec_7.0.1-1~trixie_riscv64.deb
+Size: 1346
+SHA256: e93c37c3834123182f1662f0bd744498f347588926593eca473268396c038417
 
