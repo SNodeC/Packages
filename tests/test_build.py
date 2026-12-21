@@ -121,6 +121,7 @@ class BuildTests(unittest.TestCase):
         work = unit("fixture", repository="owner/fixture", target=target("debian-trixie-amd64"), contract="Y",
                     closure=[unit("lib", repository="owner/lib", bindings=[])])
         self.assertEqual(build.check_request(work), work)
+        self.assertEqual(build.check_request(dict(work, contract="Y-check-1"))["contract"], "Y-check-1")
         with patch.dict(os.environ, RUNNER_ARCH="ARM64"), self.assertRaisesRegex(ValueError, "runner"):
             build.check_request(work)
         with patch.dict(os.environ, BUILD_TARGET="another-target"), self.assertRaisesRegex(ValueError, "target"):
@@ -307,4 +308,98 @@ class BuildTests(unittest.TestCase):
                                 ("mid", "ci/package/build.sh", ["lib"]), ("app", "ci/package/build.sh", ["mid"]),
                                 "validate output"])
         self.assertEqual(list(Path("artifact").glob("*.apk")), [Path("artifact/app.apk")])
+        return None
+
+    def test_check_files_manifest_and_native_split_validation(self):
+        for name in ("debian-trixie-amd64", "fedora-43-x86_64", "openwrt-24.10-x86_64", "openwrt-25.12-x86_64"):
+            env = target(name)
+            family = env["family"]
+            request = unit("lib", target=env, contract="Y-check-1", closure=[], repository="owner/lib")
+
+            def fetch(url, path):
+                self.assertIn(request["ci_commit"], url)
+                write_json(path, dict(schema=2, package="lib", depends_on=[], build={
+                    family: "ci/build", "openwrt_register": "ci/register", "openwrt": "ci/build"}))
+                return None
+
+            def hook(item, destination, action, dependencies):
+                self.assertEqual(item["commit"], request["commit"])
+                if action == "ci/build":
+                    if fault == "hook":
+                        raise ValueError("hook failure")
+                    output = Path("work/output/lib")
+                    output.mkdir()
+                    package = output / ("lib." + family)
+                    if fault == "symlink":
+                        package.symlink_to("../../lib.json")
+                    elif fault == "directory":
+                        package.mkdir()
+                    else:
+                        package.write_bytes(b"fixture")
+                    if fault == "extra":
+                        (output / "extra").write_text("extra")
+                    if fault == "split":
+                        (output / ("duplicate." + family)).write_bytes(b"second")
+                return None
+
+            def metadata(*args, **kwargs):
+                return dict(name="lib", version="wrong" if fault == "version" else build.version(request, env),
+                            arch="wrong" if fault == "arch" else env["arch"])
+
+            def write(path, data):
+                if fault == "inventory" and path.name == "inventory.json":
+                    data = []
+                if fault == "manifest" and path.name == "manifest.json":
+                    data["files"] = {}
+                write_json(path, data)
+                return None
+
+            for fault in ("", "hook", "extra", "directory", "symlink", "version", "arch", "split", "manifest", "inventory", "checksum"):
+                directory = Path(name + "-" + fault)
+                directory.mkdir()
+                with self.subTest(target=name, fault=fault), chdir(directory), patch("build.fetch", side_effect=fetch), \
+                        patch("build.run"), patch("build.base_setup"), patch("build.openwrt_setup"), patch("build.install"), \
+                        patch("build.checkout"), patch("build.exact_dependencies"), patch("build.openwrt_install"), \
+                        patch("build.builder"), patch("build.hook", side_effect=hook), patch("build.subprocess.run"), \
+                        patch("build.metadata", side_effect=metadata), patch("build.write_json", side_effect=write):
+                    if fault == "checksum":
+                        with patch("build.shutil.copyfile", side_effect=lambda src,dst: dst.write_bytes(b"corrupt")), \
+                                self.assertRaisesRegex(ValueError, "digest mismatch"):
+                            build.build(request)
+                    elif fault:
+                        with self.assertRaises(ValueError):
+                            build.build(request)
+                    else:
+                        build.build(request)
+                        inventory = json.loads(Path("artifact/inventory.json").read_text())
+                        self.assertEqual(inventory[0]["version"], build.version(request, env))
+                        self.assertEqual(inventory[0]["sha256"], digest(Path("artifact/lib." + family)))
+                    self.assertFalse(Path("feed").exists())
+        return None
+
+    def test_signed_check_proof_requires_upload_and_success(self):
+        import runpy
+        from common import signature
+        from urllib.parse import parse_qs
+
+        Path("artifact").mkdir()
+        write_json(Path("artifact/manifest.json"), {"timings": {}})
+        write_json(Path("artifact/inventory.json"), [{"name": "lib"}])
+        for contract, status, artifact in (("Y", "success", "5"), ("Y-check-1", "success", "5"),
+                                           ("Y-check-1", "failure", "5"), ("Y-check-1", "success", "")):
+            write_json(Path(".document"), dict(contract=contract))
+            with patch.dict(os.environ, CORECI_ORIGIN="https://fixture.invalid", GITHUB_RUN_ID="11", GITHUB_RUN_ATTEMPT="1",
+                            CORECI_CALLBACK_SECRET="fixture", JOB_STATUS=status, ARTIFACT_ID=artifact,
+                            ARTIFACT_DIGEST="a"*64, UPLOAD_STARTED="1"), patch("urllib.request.build_opener") as opener, \
+                    patch.object(sys, "argv", ["common.py", "finished", "requests"]):
+                response = opener.return_value.open.return_value.__enter__.return_value
+                response.status, response.headers, response.read.return_value = 200, {}, b""
+                runpy.run_path(str(ROOT / "tools/common.py"), run_name="__main__")
+                call = opener.return_value.open.call_args.args[0]
+                self.assertEqual(call.headers["X-coreci-signature-256"],
+                                 signature("fixture", call.headers["X-coreci-timestamp"], call.data))
+                body = parse_qs(call.data.decode())
+                built = status == "success" and bool(artifact)
+                self.assertEqual(body["outcome"], ["built" if built else "failed"])
+                self.assertEqual(body.get("verification"), [contract] if built and contract != "Y" else None)
         return None

@@ -90,6 +90,14 @@ claim ends the run. Builds verify the served digest and native identity of
 each bound package. The build artifact is retained for 90 days, subject to the
 repository retention setting.
 
+An independent Check uses the frozen `Y-check-1` contract. The read-only build
+job runs the declared hook, checks the staged files, native identities, version,
+architecture, inventory and manifest, then uploads a temporary artifact. Only
+successful completion and upload add `verification=Y-check-1` to the signed
+built report. This grants no feed access and promises no future availability.
+Existing `Y` requests keep their original report format. Deploy this worker
+before enabling independent Check admissions.
+
 Before preparing a publication, the publisher checks the feed ledger against the
 predecessor in its frozen plan. It verifies the artifacts, signs the packages and
 rebuilds the affected indices. One atomic push fast-forwards the observed feed

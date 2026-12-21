@@ -13,9 +13,9 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, build_opener
 
-from build import identity, unpack_sdk
-from common import (COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
-                    capture, digest, fetch, matches, namespace, positive, read_json, require, retry, run, version, write_json)
+from build import native, unpack_sdk, validate_manifest, validate_native
+from common import (COMMIT, DIGEST, FAMILIES, NAME, TRANSPORT_ERRORS, NoRedirect, Workflow,
+                    capture, digest, fetch, matches, namespace, positive, read_json, require, retry, run, write_json)
 from indices import index
 from metadata import metadata
 
@@ -29,10 +29,6 @@ class ItemError(ValueError):
 
 def index_group(target):
     return namespace(target), target["codename"] if target["family"] == "deb" else ""
-
-
-def native(entry, target):
-    return namespace(target), entry["name"], entry["version"], entry["arch"]
 
 
 def api(path):
@@ -70,18 +66,10 @@ def artifact(item, destination):
         files = {entry.filename: entry for entry in archive.infolist()}
         require(len(files) == len(archive.infolist()) and control <= files.keys(), "invalid artifact contents")
         manifest = json.loads(archive.read("manifest.json"))
-        require(manifest["unit"] == identity(item) and manifest["target"] == item["target"]["id"] and
-                all(manifest[key] == item[key] for key in ("request", "attempt")), "manifest identity mismatch")
-        checksums = manifest["files"]
-        require(bool(checksums) and files.keys() == control | checksums.keys(), "artifact manifest contents mismatch")
-        declared = json.loads(archive.read("inventory.json"))
-        require(declared == item["inventory"] and len(declared) == len(checksums) and
-                {entry["file"]: entry["sha256"] for entry in declared} == checksums,
-                "artifact inventory does not match manifest and build report")
+        checksums = validate_manifest(item, manifest, json.loads(archive.read("inventory.json")), files.keys())
         for filename, checksum in checksums.items():
             mode = stat.S_IFMT(files[filename].external_attr >> 16)
-            require(matches(NATIVE_NAME, filename) and filename.endswith("." + item["target"]["family"]) and
-                    mode in (0, stat.S_IFREG) and matches(DIGEST, checksum), "unsafe artifact member")
+            require(mode in (0, stat.S_IFREG), "unsafe artifact member")
             package = destination / filename
             with archive.open(filename) as source, package.open("wb") as output:
                 shutil.copyfileobj(source, output)
@@ -192,11 +180,7 @@ def place(feed, item, source, checksums, known, apk, home, fingerprint):
             record = metadata(family, source / filename, apk=apk)
         except subprocess.CalledProcessError as error:
             raise ItemError("artifact-invalid", "cannot read native package metadata") from error
-        require(record["version"] == version(item, target), "native artifact version mismatch")
-        require(record["arch"] in {target["arch"], "all", "noarch"}, "native artifact architecture mismatch")
-        token = native(record, target)
-        require(token not in identities, "duplicate split identity")
-        identities.add(token)
+        token = validate_native(item, record, identities)
         previous = known.get(token)
         if previous:
             if previous["sha256"] != checksum:
