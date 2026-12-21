@@ -220,6 +220,19 @@ Size: 1224140
 SHA256: 473df6648cbc8222dc948a237b346aa83493abcfd70a8642d966dbc121f406d4
 
 Architecture: armhf
+Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-http-server-express-tls-in (= 7.0.2-1~sid), snodec-idp-client-dev (= 2.3.0-3~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-db-mariadb (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-http-server (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid), zlib1g (>= 1:1.1.4)
+Description: SNode.C package build orchestrator
+Maintainer: Volker Christian <me@vchrist.at>
+Package: core-ci
+Priority: optional
+Section: devel
+Version: 3.0.0-3~sid
+Installed-Size: 2299
+Filename: pool/main/core-ci/debian-sid-armhf/core-ci_3.0.0-3~sid_armhf.deb
+Size: 1224144
+SHA256: 5f83acd4a9159f915919a941b570b4343e3654f621e77e6cc18a1cf924164bba
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
 Depends: snodec (= 4.0.0-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-http-server-express-legacy-in (= 4.0.0-1~sid), snodec-http-server-express-tls-in (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-mqtt (= 4.0.0-1~sid), snodec-mqtt-client (= 4.0.0-1~sid), snodec-mqtt-client-websocket (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-net-in6 (= 4.0.0-1~sid), snodec-net-in6-stream (= 4.0.0-1~sid), snodec-net-in6-stream-legacy (= 4.0.0-1~sid), snodec-net-in6-stream-tls (= 4.0.0-1~sid), snodec-net-un (= 4.0.0-1~sid), snodec-net-un-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
 Description: A lightweight MQTT Integration System
@@ -323,6 +336,21 @@ Installed-Size: 2905
 Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-bridge_1.5.0-2~sid_armhf.deb
 Size: 622458
 SHA256: 75a860cfc12ea9b2af71f3f53ad7ad6e09f52d228a47ff723db7f543c536ab6f
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-http-server (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-http-server-express-legacy-in (= 7.0.2-1~sid), snodec-http-server-express-tls-in (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-mqtt (= 7.0.2-1~sid), snodec-mqtt-client (= 7.0.2-1~sid), snodec-mqtt-client-websocket (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-net-in6 (= 7.0.2-1~sid), snodec-net-in6-stream (= 7.0.2-1~sid), snodec-net-in6-stream-legacy (= 7.0.2-1~sid), snodec-net-in6-stream-tls (= 7.0.2-1~sid), snodec-net-un (= 7.0.2-1~sid), snodec-net-un-stream-legacy (= 7.0.2-1~sid), snodec-net-un-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-bridge
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 2905
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-bridge_1.5.0-3~sid_armhf.deb
+Size: 622470
+SHA256: b45d3b9eed35b9fb6aa8d90a3ae7f0b41db318c0fe5fb4844cb34a7e7db2a7c6
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
@@ -430,6 +458,21 @@ Size: 869830
 SHA256: 0df85cfc258d899addc07ce97bb49f9625b85f37555295977b1516d881f25100
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-server (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-http-server-express-legacy-in (= 7.0.2-1~sid), snodec-http-server-express-legacy-in6 (= 7.0.2-1~sid), snodec-http-server-express-legacy-un (= 7.0.2-1~sid), snodec-http-server-express-tls-in (= 7.0.2-1~sid), snodec-http-server-express-tls-in6 (= 7.0.2-1~sid), snodec-http-server-express-tls-un (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-mqtt (= 7.0.2-1~sid), snodec-mqtt-server (= 7.0.2-1~sid), snodec-mqtt-server-websocket (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-net-in6 (= 7.0.2-1~sid), snodec-net-in6-stream (= 7.0.2-1~sid), snodec-net-in6-stream-legacy (= 7.0.2-1~sid), snodec-net-in6-stream-tls (= 7.0.2-1~sid), snodec-net-un (= 7.0.2-1~sid), snodec-net-un-stream-legacy (= 7.0.2-1~sid), snodec-net-un-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-broker
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 4136
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-broker_1.5.0-3~sid_armhf.deb
+Size: 869830
+SHA256: 1c41f7533833220b16079ebf31cb42e8961bc21680ee5b985b34cf2f1a1b0f8f
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
 Depends: snodec (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-mqtt (= 4.0.0-1~sid), snodec-mqtt-client (= 4.0.0-1~sid), snodec-mqtt-client-websocket (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-net-in6 (= 4.0.0-1~sid), snodec-net-in6-stream (= 4.0.0-1~sid), snodec-net-in6-stream-legacy (= 4.0.0-1~sid), snodec-net-in6-stream-tls (= 4.0.0-1~sid), snodec-net-un (= 4.0.0-1~sid), snodec-net-un-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
 Description: A lightweight MQTT Integration System
@@ -533,6 +576,21 @@ Installed-Size: 1535
 Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-cli_1.5.0-2~sid_armhf.deb
 Size: 287180
 SHA256: f5b185c88564eae4c98a0b4e165a9ede3d529dac16ed707359d94011e2190f70
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-mqtt (= 7.0.2-1~sid), snodec-mqtt-client (= 7.0.2-1~sid), snodec-mqtt-client-websocket (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-net-in6 (= 7.0.2-1~sid), snodec-net-in6-stream (= 7.0.2-1~sid), snodec-net-in6-stream-legacy (= 7.0.2-1~sid), snodec-net-in6-stream-tls (= 7.0.2-1~sid), snodec-net-un (= 7.0.2-1~sid), snodec-net-un-stream-legacy (= 7.0.2-1~sid), snodec-net-un-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-cli
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 1535
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-cli_1.5.0-3~sid_armhf.deb
+Size: 287174
+SHA256: 6d9ddc64f7a3a18dfd19eff7c68b89372e6c0b40c7e9d6af006c71c3f8f67470
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
@@ -640,6 +698,21 @@ Size: 961778
 SHA256: 7fff9784e0094f6ef6e2bdb91ef76ba84f41d129c0e1530d5699bd0aa852fa8a
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-http-server-express-legacy-in (= 7.0.2-1~sid), snodec-http-server-express-tls-in (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-mqtt (= 7.0.2-1~sid), snodec-mqtt-client (= 7.0.2-1~sid), snodec-mqtt-client-websocket (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-net-in6 (= 7.0.2-1~sid), snodec-net-in6-stream (= 7.0.2-1~sid), snodec-net-in6-stream-legacy (= 7.0.2-1~sid), snodec-net-in6-stream-tls (= 7.0.2-1~sid), snodec-net-un (= 7.0.2-1~sid), snodec-net-un-stream-legacy (= 7.0.2-1~sid), snodec-net-un-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-integrator
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 4309
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-integrator_1.5.0-3~sid_armhf.deb
+Size: 961786
+SHA256: 7868e66f045cf4a06822044091a9e9419af6386c696951bf14bf5b39585ea32a
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
 Depends: snodec (= 4.0.0-1~sid), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: A lightweight MQTT Integration System
@@ -743,6 +816,21 @@ Installed-Size: 78
 Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-mapping-double_1.5.0-2~sid_armhf.deb
 Size: 7896
 SHA256: 8b83e01fec477862359ea69639634b58e4b3ea78aaa8aa34de132e31279120a9
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-double
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 78
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-mapping-double_1.5.0-3~sid_armhf.deb
+Size: 7892
+SHA256: 10596e662d663ce1c6827a1d52b9e7724a134c6b7bf3e56711ae3db221370ade
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
@@ -850,6 +938,21 @@ Size: 14620
 SHA256: 66eb8d365bb449abdf08b9c1c166c47df45626486dd71985eaa53f8bbc707ffa
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-storage
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 78
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-mapping-storage_1.5.0-3~sid_armhf.deb
+Size: 14618
+SHA256: d92682d5bb1cac1034b42727f0c3b80f7c4423dc43c6ca9985c390ef15bbfdb4
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.4.0-1~sid)
 Depends: snodec (= 6.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~sid), snodec-core-socket (= 6.0.0-1~sid), snodec-core-socket-stream (= 6.0.0-1~sid), snodec-core-socket-stream-stdio (= 6.0.0-1~sid), snodec-http (= 6.0.0-1~sid), snodec-http-server (= 6.0.0-1~sid), snodec-http-server-express (= 6.0.0-1~sid), snodec-logger (= 6.0.0-1~sid), snodec-mcp (= 6.0.0-1~sid), snodec-mcp-server (= 6.0.0-1~sid), snodec-mcp-server-http (= 6.0.0-1~sid), snodec-mqtt (= 6.0.0-1~sid), snodec-mqtt-client (= 6.0.0-1~sid), snodec-net (= 6.0.0-1~sid), snodec-net-in (= 6.0.0-1~sid), snodec-net-in-stream (= 6.0.0-1~sid), snodec-net-in-stream-legacy (= 6.0.0-1~sid), snodec-net-in-stream-tls (= 6.0.0-1~sid), snodec-net-stdio (= 6.0.0-1~sid), snodec-net-stdio-phy-stream (= 6.0.0-1~sid), snodec-net-stdio-stream (= 6.0.0-1~sid), snodec-utils (= 6.0.0-1~sid)
 Description: A lightweight MQTT Integration System
@@ -893,6 +996,21 @@ Installed-Size: 526
 Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-mcp_1.5.0-2~sid_armhf.deb
 Size: 219130
 SHA256: 00b96352da7af0f802c87a181f7d46832e0a6f0df5fc1f65272c6f9b65fc36f4
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-core-socket-stream-stdio (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-server (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-mcp (= 7.0.2-1~sid), snodec-mcp-server (= 7.0.2-1~sid), snodec-mcp-server-http (= 7.0.2-1~sid), snodec-mqtt (= 7.0.2-1~sid), snodec-mqtt-client (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-net-stdio (= 7.0.2-1~sid), snodec-net-stdio-phy-stream (= 7.0.2-1~sid), snodec-net-stdio-stream (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mcp
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 526
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-mcp_1.5.0-3~sid_armhf.deb
+Size: 219130
+SHA256: a8ad9730b2d68ae7f4d8ec055a0da96be9252c755aa1d4d17a914d4399330b56
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
@@ -1000,6 +1118,21 @@ Size: 526864
 SHA256: ab903ea0b58995cb1cb86b450ea152ad73ada74a73df39b920d2c0c12d42a582
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: snodec (= 7.0.2-1~sid), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-db-mariadb (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-mqtt (= 7.0.2-1~sid), snodec-mqtt-client (= 7.0.2-1~sid), snodec-mqtt-client-websocket (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-net-in6 (= 7.0.2-1~sid), snodec-net-in6-stream (= 7.0.2-1~sid), snodec-net-in6-stream-legacy (= 7.0.2-1~sid), snodec-net-in6-stream-tls (= 7.0.2-1~sid), snodec-net-un (= 7.0.2-1~sid), snodec-net-un-stream-legacy (= 7.0.2-1~sid), snodec-net-un-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-store
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 2884
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite-store_1.5.0-3~sid_armhf.deb
+Size: 526872
+SHA256: 4ee9da4cb5feec4f097a0585f71027a86d1577fa269508aee522f9ceb106a7f9
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~sid)
 Depends: mqttsuite-store (= 1.2.4-1~sid), mqttsuite-mapping-storage (= 1.2.4-1~sid), mqttsuite-mapping-double (= 1.2.4-1~sid), mqttsuite-integrator (= 1.2.4-1~sid), mqttsuite-cli (= 1.2.4-1~sid), mqttsuite-broker (= 1.2.4-1~sid), mqttsuite-bridge (= 1.2.4-1~sid), snodec (= 4.0.0-1~sid)
 Description: A lightweight MQTT Integration System
@@ -1103,6 +1236,21 @@ Installed-Size: 17
 Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite_1.5.0-2~sid_armhf.deb
 Size: 1080
 SHA256: e129f26a8233cb741b9f9e9e9414e07bdee9b90e59c257d413f001195de7be25
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-3~sid)
+Depends: mqttsuite-store (= 1.5.0-3~sid), mqttsuite-mcp (= 1.5.0-3~sid), mqttsuite-mapping-storage (= 1.5.0-3~sid), mqttsuite-mapping-double (= 1.5.0-3~sid), mqttsuite-integrator (= 1.5.0-3~sid), mqttsuite-cli (= 1.5.0-3~sid), mqttsuite-broker (= 1.5.0-3~sid), mqttsuite-bridge (= 1.5.0-3~sid), snodec (= 7.0.2-1~sid)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~sid)
+Section: devel
+Version: 1.5.0-3~sid
+Installed-Size: 17
+Filename: pool/main/mqttsuite/debian-sid-armhf/mqttsuite_1.5.0-3~sid_armhf.deb
+Size: 1080
+SHA256: d5ef92dba45728a2fdd102c1829510ce4aa949681a4576a267380a1579be588c
 
 Architecture: armhf
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), libssl-dev, nlohmann-json3-dev
@@ -1209,6 +1357,19 @@ Size: 421136
 SHA256: 7484d7c8eb35b0d16067945ffe1d1ad476f943b5e5264c271945a28b7cda9ba7
 
 Architecture: armhf
+Depends: snodec-http-server-express-legacy-in (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-3~sid
+Installed-Size: 1921
+Filename: pool/main/snodec-idp/debian-sid-armhf/snodec-idp-client-dev_2.3.0-3~sid_armhf.deb
+Size: 421136
+SHA256: 324cda2e4c36442b559d36bd9f63b46c6e69047ab6c8fa327b92e46bce8352af
+
+Architecture: armhf
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1311,6 +1472,19 @@ Installed-Size: 507
 Filename: pool/main/snodec-idp/debian-sid-armhf/snodec-idp-example_2.3.0-2~sid_armhf.deb
 Size: 215014
 SHA256: ed6b7ef5ed962c7b55c23bd4c8d72b4d9a3a7bdabc88670fbd5dec1e089e5bf6
+
+Architecture: armhf
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-http-server (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.3.0-3~sid
+Installed-Size: 507
+Filename: pool/main/snodec-idp/debian-sid-armhf/snodec-idp-example_2.3.0-3~sid_armhf.deb
+Size: 215008
+SHA256: 131d7f0b180c31afba7bcfb31148efe8d3fdb7e49e2e92bc6c7f9b47e00bba83
 
 Architecture: armhf
 Depends: snodec-idp-client-dev (= 2.1.0-4~sid), libsqlite3-dev
@@ -1417,6 +1591,19 @@ Size: 608400
 SHA256: 1624790ee37ded5c366c92bdc2c03c969d492126e96b02ccfdf5d67df0557454
 
 Architecture: armhf
+Depends: snodec-idp-client-dev (= 2.3.0-3~sid), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-3~sid
+Installed-Size: 1903
+Filename: pool/main/snodec-idp/debian-sid-armhf/snodec-idp-server-dev_2.3.0-3~sid_armhf.deb
+Size: 608402
+SHA256: ef03b13bb11f9023de5efe4ea3900b3cf80c8c22536351540b89b63de03bb8c0
+
+Architecture: armhf
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~sid), snodec-core-socket (= 4.0.0-1~sid), snodec-core-socket-stream (= 4.0.0-1~sid), snodec-http (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-logger (= 4.0.0-1~sid), snodec-net (= 4.0.0-1~sid), snodec-net-in (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-utils (= 4.0.0-1~sid)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1519,6 +1706,19 @@ Installed-Size: 915
 Filename: pool/main/snodec-idp/debian-sid-armhf/snodec-idp_2.3.0-2~sid_armhf.deb
 Size: 468320
 SHA256: c9e97d8b61c3035616d865e11e3c1e9159a7e367d26ea3ab38d8cb6d824c79b8
+
+Architecture: armhf
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.5), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~sid), snodec-core-socket (= 7.0.2-1~sid), snodec-core-socket-stream (= 7.0.2-1~sid), snodec-http (= 7.0.2-1~sid), snodec-http-client (= 7.0.2-1~sid), snodec-http-server (= 7.0.2-1~sid), snodec-http-server-express (= 7.0.2-1~sid), snodec-logger (= 7.0.2-1~sid), snodec-net (= 7.0.2-1~sid), snodec-net-in (= 7.0.2-1~sid), snodec-net-in-stream-legacy (= 7.0.2-1~sid), snodec-net-in-stream-tls (= 7.0.2-1~sid), snodec-utils (= 7.0.2-1~sid)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.3.0-3~sid
+Installed-Size: 915
+Filename: pool/main/snodec-idp/debian-sid-armhf/snodec-idp_2.3.0-3~sid_armhf.deb
+Size: 468312
+SHA256: d20dac36249e674eb271b9dcef11639102fd113f8301b0f6f1c83926ba2e43b3
 
 Architecture: armhf
 Depends: snodec-db-mariadb (= 4.0.0-1~sid), snodec-websocket-client (= 4.0.0-1~sid), snodec-websocket-server (= 4.0.0-1~sid), snodec-core-socket-stream-tls (= 4.0.0-1~sid), snodec-core-socket-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream-legacy (= 4.0.0-1~sid), snodec-net-rc-stream-legacy (= 4.0.0-1~sid), snodec-net-l2-stream-legacy (= 4.0.0-1~sid), snodec-net-in6-stream-legacy (= 4.0.0-1~sid), snodec-net-in-stream-legacy (= 4.0.0-1~sid), snodec-net-un-stream-tls (= 4.0.0-1~sid), snodec-net-rc-stream-tls (= 4.0.0-1~sid), snodec-net-l2-stream-tls (= 4.0.0-1~sid), snodec-net-in6-stream-tls (= 4.0.0-1~sid), snodec-net-in-stream-tls (= 4.0.0-1~sid), snodec-http-client (= 4.0.0-1~sid), snodec-http-server-express (= 4.0.0-1~sid), snodec-mcp-client-http (= 4.0.0-1~sid), snodec-mcp-server-http (= 4.0.0-1~sid), snodec-net-stdio-stream (= 4.0.0-1~sid), snodec-jsonrpc-client-websocket (= 4.0.0-1~sid), snodec-jsonrpc-server-websocket (= 4.0.0-1~sid), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
