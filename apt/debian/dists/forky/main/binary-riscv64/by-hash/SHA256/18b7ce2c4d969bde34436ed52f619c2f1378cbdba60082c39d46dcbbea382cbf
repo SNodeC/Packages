@@ -77,6 +77,19 @@ Size: 1394612
 SHA256: 73bf3c7486b46041b30b0e8f4b9852c0b946cb12dbf0bc0f4c2f379e9933198e
 
 Architecture: riscv64
+Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-http-server-express-tls-in (= 7.0.2-1~forky), snodec-idp-client-dev (= 2.3.0-3~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-db-mariadb (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky), zlib1g (>= 1:1.1.4)
+Description: SNode.C package build orchestrator
+Maintainer: Volker Christian <me@vchrist.at>
+Package: core-ci
+Priority: optional
+Section: devel
+Version: 3.0.0-3~forky
+Installed-Size: 2691
+Filename: pool/main/core-ci/debian-forky-riscv64/core-ci_3.0.0-3~forky_riscv64.deb
+Size: 1394594
+SHA256: c512b120cb9d697db13fbeac5185e15f4063abc02be18b94e0c7ccbdd338c2d0
+
+Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -165,6 +178,21 @@ Installed-Size: 3596
 Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-bridge_1.5.0-2~forky_riscv64.deb
 Size: 812340
 SHA256: 075446dfb3bc97374defe9edcb9b4ae966435954e0ee7c4341ff3c4e4b052507
+
+Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-http-server-express-legacy-in (= 7.0.2-1~forky), snodec-http-server-express-tls-in (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-mqtt (= 7.0.2-1~forky), snodec-mqtt-client (= 7.0.2-1~forky), snodec-mqtt-client-websocket (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-net-in6 (= 7.0.2-1~forky), snodec-net-in6-stream (= 7.0.2-1~forky), snodec-net-in6-stream-legacy (= 7.0.2-1~forky), snodec-net-in6-stream-tls (= 7.0.2-1~forky), snodec-net-un (= 7.0.2-1~forky), snodec-net-un-stream-legacy (= 7.0.2-1~forky), snodec-net-un-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-bridge
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 3596
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-bridge_1.5.0-3~forky_riscv64.deb
+Size: 812338
+SHA256: 1383d0bd0d8c15558c70cccd34329b8a8597ec7d57908637428813e34a6582cc
 
 Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -257,6 +285,21 @@ Size: 1125312
 SHA256: be4f462c1a4869a5895ed461f1b5ab6a4ebc143f279e245071980861ef5871db
 
 Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-http-server-express-legacy-in (= 7.0.2-1~forky), snodec-http-server-express-legacy-in6 (= 7.0.2-1~forky), snodec-http-server-express-legacy-un (= 7.0.2-1~forky), snodec-http-server-express-tls-in (= 7.0.2-1~forky), snodec-http-server-express-tls-in6 (= 7.0.2-1~forky), snodec-http-server-express-tls-un (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-mqtt (= 7.0.2-1~forky), snodec-mqtt-server (= 7.0.2-1~forky), snodec-mqtt-server-websocket (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-net-in6 (= 7.0.2-1~forky), snodec-net-in6-stream (= 7.0.2-1~forky), snodec-net-in6-stream-legacy (= 7.0.2-1~forky), snodec-net-in6-stream-tls (= 7.0.2-1~forky), snodec-net-un (= 7.0.2-1~forky), snodec-net-un-stream-legacy (= 7.0.2-1~forky), snodec-net-un-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-broker
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 5476
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-broker_1.5.0-3~forky_riscv64.deb
+Size: 1125318
+SHA256: 55a50435c63dbd796dce063ec42aacf22fb50b812278f24e737865e1dc7fd288
+
+Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -345,6 +388,21 @@ Installed-Size: 2229
 Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-cli_1.5.0-2~forky_riscv64.deb
 Size: 484866
 SHA256: e40cb2fcfe5cd557796bfe9bc9f0303742626a35ec76ae5488faf3fa71fde82b
+
+Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-mqtt (= 7.0.2-1~forky), snodec-mqtt-client (= 7.0.2-1~forky), snodec-mqtt-client-websocket (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-net-in6 (= 7.0.2-1~forky), snodec-net-in6-stream (= 7.0.2-1~forky), snodec-net-in6-stream-legacy (= 7.0.2-1~forky), snodec-net-in6-stream-tls (= 7.0.2-1~forky), snodec-net-un (= 7.0.2-1~forky), snodec-net-un-stream-legacy (= 7.0.2-1~forky), snodec-net-un-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-cli
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 2229
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-cli_1.5.0-3~forky_riscv64.deb
+Size: 484868
+SHA256: 7b29cee745178c86f3f0f220e1b81e07bd6b97b69a9e8bbc7e3e4a5130eca112
 
 Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -437,6 +495,21 @@ Size: 1176958
 SHA256: 6d1e9144ab71e3b8c9773d3b370d43e3b88081122ac9e6ff18557e13638cd834
 
 Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-http-server-express-legacy-in (= 7.0.2-1~forky), snodec-http-server-express-tls-in (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-mqtt (= 7.0.2-1~forky), snodec-mqtt-client (= 7.0.2-1~forky), snodec-mqtt-client-websocket (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-net-in6 (= 7.0.2-1~forky), snodec-net-in6-stream (= 7.0.2-1~forky), snodec-net-in6-stream-legacy (= 7.0.2-1~forky), snodec-net-in6-stream-tls (= 7.0.2-1~forky), snodec-net-un (= 7.0.2-1~forky), snodec-net-un-stream-legacy (= 7.0.2-1~forky), snodec-net-un-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-integrator
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 5391
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-integrator_1.5.0-3~forky_riscv64.deb
+Size: 1176956
+SHA256: ea21104d3c5fbba9b2e3cb920e10e1acb3b62f22565be7d3de9fa129dee8b710
+
+Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: A lightweight MQTT Integration System
@@ -525,6 +598,21 @@ Installed-Size: 31
 Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-mapping-double_1.5.0-2~forky_riscv64.deb
 Size: 8512
 SHA256: 9b915c5f3e0bbea408bacd32d00ab3589baa5269bffca9cc84b2fbe18041dfc7
+
+Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-double
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 31
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-mapping-double_1.5.0-3~forky_riscv64.deb
+Size: 8510
+SHA256: 86a7a292385f730fc40213f0b138650daf57674942ac0d6b0edb7514e488a8f3
 
 Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -617,6 +705,21 @@ Size: 17600
 SHA256: 6f0a08494a2d9fc06b16f59cbf054b9a22c32e8dd31c2c755b132c00a1acac13
 
 Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-storage
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 55
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-mapping-storage_1.5.0-3~forky_riscv64.deb
+Size: 17602
+SHA256: a482d76d77c4d7999a47a5e9fa1f94636d57e0283546b31d9ba0fae88e104fb8
+
+Architecture: riscv64
 Breaks: mqttsuite (<< 1.5.0-1~forky)
 Depends: snodec (= 7.0.1-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), snodec-core (= 7.0.1-1~forky), snodec-core-socket (= 7.0.1-1~forky), snodec-core-socket-stream (= 7.0.1-1~forky), snodec-core-socket-stream-stdio (= 7.0.1-1~forky), snodec-http (= 7.0.1-1~forky), snodec-http-server (= 7.0.1-1~forky), snodec-http-server-express (= 7.0.1-1~forky), snodec-logger (= 7.0.1-1~forky), snodec-mcp (= 7.0.1-1~forky), snodec-mcp-server (= 7.0.1-1~forky), snodec-mcp-server-http (= 7.0.1-1~forky), snodec-mqtt (= 7.0.1-1~forky), snodec-mqtt-client (= 7.0.1-1~forky), snodec-net (= 7.0.1-1~forky), snodec-net-in (= 7.0.1-1~forky), snodec-net-in-stream (= 7.0.1-1~forky), snodec-net-in-stream-legacy (= 7.0.1-1~forky), snodec-net-in-stream-tls (= 7.0.1-1~forky), snodec-net-stdio (= 7.0.1-1~forky), snodec-net-stdio-phy-stream (= 7.0.1-1~forky), snodec-net-stdio-stream (= 7.0.1-1~forky), snodec-utils (= 7.0.1-1~forky)
 Description: A lightweight MQTT Integration System
@@ -645,6 +748,21 @@ Installed-Size: 682
 Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-mcp_1.5.0-2~forky_riscv64.deb
 Size: 298042
 SHA256: de5418372385d6d3209b6f08b1fbf251dba0c40a5dc86f38d090a6d4589bcfb9
+
+Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-core-socket-stream-stdio (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-mcp (= 7.0.2-1~forky), snodec-mcp-server (= 7.0.2-1~forky), snodec-mcp-server-http (= 7.0.2-1~forky), snodec-mqtt (= 7.0.2-1~forky), snodec-mqtt-client (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-net-stdio (= 7.0.2-1~forky), snodec-net-stdio-phy-stream (= 7.0.2-1~forky), snodec-net-stdio-stream (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mcp
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 682
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-mcp_1.5.0-3~forky_riscv64.deb
+Size: 298046
+SHA256: 5274997e5fd2347f2e5013e9c8e2b5a0bd13baf91aa8d60233de0147410b8d9e
 
 Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -737,6 +855,21 @@ Size: 762510
 SHA256: 264c9bc40ae82d0dae7bcca513f5cc23d2abe1c5a1cfb1a47c028f7473e45925
 
 Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: snodec (= 7.0.2-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-db-mariadb (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-mqtt (= 7.0.2-1~forky), snodec-mqtt-client (= 7.0.2-1~forky), snodec-mqtt-client-websocket (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-net-in6 (= 7.0.2-1~forky), snodec-net-in6-stream (= 7.0.2-1~forky), snodec-net-in6-stream-legacy (= 7.0.2-1~forky), snodec-net-in6-stream-tls (= 7.0.2-1~forky), snodec-net-un (= 7.0.2-1~forky), snodec-net-un-stream-legacy (= 7.0.2-1~forky), snodec-net-un-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-store
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 3936
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite-store_1.5.0-3~forky_riscv64.deb
+Size: 762516
+SHA256: 7c8762902beb1b5b1e8f63b1e5cf2c6c0b18d1484b741a8e1b19b1dc4d30dffe
+
+Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: mqttsuite-store (= 1.2.4-1~forky), mqttsuite-mapping-storage (= 1.2.4-1~forky), mqttsuite-mapping-double (= 1.2.4-1~forky), mqttsuite-integrator (= 1.2.4-1~forky), mqttsuite-cli (= 1.2.4-1~forky), mqttsuite-broker (= 1.2.4-1~forky), mqttsuite-bridge (= 1.2.4-1~forky), snodec (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -825,6 +958,21 @@ Installed-Size: 17
 Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite_1.5.0-2~forky_riscv64.deb
 Size: 1082
 SHA256: 7b1879cdfec099ec7a92d6c1dc50ae0da92e6c2567aa9d367efe4c8f73f2059e
+
+Architecture: riscv64
+Breaks: mqttsuite (<< 1.5.0-3~forky)
+Depends: mqttsuite-store (= 1.5.0-3~forky), mqttsuite-mcp (= 1.5.0-3~forky), mqttsuite-mapping-storage (= 1.5.0-3~forky), mqttsuite-mapping-double (= 1.5.0-3~forky), mqttsuite-integrator (= 1.5.0-3~forky), mqttsuite-cli (= 1.5.0-3~forky), mqttsuite-broker (= 1.5.0-3~forky), mqttsuite-bridge (= 1.5.0-3~forky), snodec (= 7.0.2-1~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-3~forky)
+Section: devel
+Version: 1.5.0-3~forky
+Installed-Size: 17
+Filename: pool/main/mqttsuite/debian-forky-riscv64/mqttsuite_1.5.0-3~forky_riscv64.deb
+Size: 1084
+SHA256: b8294c5c83523715371759c9e299ee42848601b25a5fb9b523dbdcab7de57563
 
 Architecture: riscv64
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), libssl-dev, nlohmann-json3-dev
@@ -918,6 +1066,19 @@ Size: 1285168
 SHA256: ec7f7e227295619f8ba8b91e576d70a465eafde67640721c8f62357d38ee682d
 
 Architecture: riscv64
+Depends: snodec-http-server-express-legacy-in (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-3~forky
+Installed-Size: 6496
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-client-dev_2.3.0-3~forky_riscv64.deb
+Size: 1285170
+SHA256: 14b6004525996181aa9cf829024f536fadd40d464760d4320a28e9e22e40269d
+
+Architecture: riscv64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1007,6 +1168,19 @@ Installed-Size: 720
 Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-example_2.3.0-2~forky_riscv64.deb
 Size: 321056
 SHA256: 972fba75e73f577488c2ed7a347f4464805499b7df15a6585593d073dfc1a3b5
+
+Architecture: riscv64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.3.0-3~forky
+Installed-Size: 720
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-example_2.3.0-3~forky_riscv64.deb
+Size: 321056
+SHA256: e0100366a0b041ed9dbd423fb7298822a0073590626c1f5ce606b730599c5f9b
 
 Architecture: riscv64
 Depends: snodec-idp-client-dev (= 2.1.0-2~forky), libsqlite3-dev
@@ -1100,6 +1274,19 @@ Size: 1464758
 SHA256: abd1477d94a2f90ccffc42d9e51e94dda604da594ffb889722e79bbd6aab7ce4
 
 Architecture: riscv64
+Depends: snodec-idp-client-dev (= 2.3.0-3~forky), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-3~forky
+Installed-Size: 7090
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-server-dev_2.3.0-3~forky_riscv64.deb
+Size: 1464764
+SHA256: 9e14a5904840b9d7de91f0c88808b20c762c079aadd621c09d45bafab488d08e
+
+Architecture: riscv64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1189,6 +1376,19 @@ Installed-Size: 1188
 Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp_2.3.0-2~forky_riscv64.deb
 Size: 588584
 SHA256: a7b7ae170ac12b065c4c5fa75347d3e9ce4760b729630e4082f5dde82974447f
+
+Architecture: riscv64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.3.0-3~forky
+Installed-Size: 1188
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp_2.3.0-3~forky_riscv64.deb
+Size: 588580
+SHA256: 107ec58d97d0c4f086b9e78a92dab0f4aa4532467354d75bdf3965490d3f72dd
 
 Architecture: riscv64
 Depends: snodec-db-mariadb (= 4.0.0-1~forky), snodec-websocket-client (= 4.0.0-1~forky), snodec-websocket-server (= 4.0.0-1~forky), snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-mcp-client-http (= 4.0.0-1~forky), snodec-mcp-server-http (= 4.0.0-1~forky), snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-jsonrpc-client-websocket (= 4.0.0-1~forky), snodec-jsonrpc-server-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
