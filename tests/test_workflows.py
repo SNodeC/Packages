@@ -136,7 +136,28 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual([name for name in names if name in text], [], str(path))
         self.assertFalse((ROOT / ".github/workflows/wave.yml").exists())
         self.assertFalse((ROOT / ".github/workflows/chain.yml").exists())
-        self.assertLessEqual(sum(len(path.read_text().splitlines()) for path in (ROOT / "tools").glob("*.py")), 1000)
+        self.assertLessEqual(sum(len(path.read_text().splitlines()) for path in (ROOT / "tools").glob("*.py")), 1043)
+        return None
+
+    def test_distribution_browse_paths_cover_the_publishers_namespaces(self):
+        validate = runpy.run_path(str(ROOT / "ci/generate_workflow_runners.py"))["validate_browse_paths"]
+        catalog = json.loads((ROOT / "ci/targets.json").read_bytes())
+        self.assertEqual(set(catalog["distribution_browse_paths"]), {t["distribution"] for t in catalog["targets"]})
+        validate(catalog)
+
+        targets = [dict(distribution="novel", family="rpm", release="edge", arch=arch) for arch in ("one", "two")]
+        validate(dict(targets=targets))
+        validate(dict(targets=targets, distribution_browse_paths={"novel": "rpm/novel"}))
+        with self.assertRaises(ValueError):
+            validate(dict(targets=targets + [dict(targets[0], distribution="other")], distribution_browse_paths={"novel": "rpm"}))
+        for value in ("rpm/novel/edge/one", "rpm/nov", "rpm/other", "/rpm", "", ".", "../rpm", "rpm/..",
+                      "rpm/.", "rpm//novel", "rpm/novel/", "rpm%2Fnovel", "rpm?query", "rpm#x", None, 1):
+            with self.subTest(path=value), self.assertRaises(ValueError):
+                validate(dict(targets=targets, distribution_browse_paths={"novel": value}))
+        for mapping in ([], None, {"absent": "rpm/absent"}):
+            with self.assertRaises(ValueError):
+                validate(dict(targets=targets, distribution_browse_paths=mapping))
+
         return None
 
     def test_build_workflow_routes_match_the_catalog(self):

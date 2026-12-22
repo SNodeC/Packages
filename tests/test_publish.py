@@ -201,6 +201,20 @@ class PublisherTests(unittest.TestCase):
         with patch.dict(os.environ, REQUEST_ID="b.1", ATTEMPT="1", RUNNER_ARCH="X64", BUILD_TARGET=request["target"]["id"]), \
                 patch("build.subprocess.run", side_effect=fixture_command), patch("build.fetch", side_effect=fixture_declaration), \
                 patch("build.base_setup"), patch("build.install") as install:
+            before = command("git", "ls-remote", "origin")
+            check = self.root / "verification"
+            check.mkdir()
+            shutil.copytree("ci", check / "ci")
+            with chdir(check):
+                build.build(build.check_request(dict(request, contract="Y-check-1")))
+                evidence = read_json("artifact/inventory.json")
+                self.assertEqual(len(evidence), 1)
+                self.assertEqual(evidence[0]["version"], "1.0.0-1~trixie")
+                self.assertEqual(evidence[0]["sha256"], digest(Path("artifact") / evidence[0]["file"]))
+                self.assertFalse(Path("feed").exists())
+            self.assertEqual(command("git", "ls-remote", "origin"), before)
+            install.assert_called_once_with("deb", ["fixture-amd64-tool"])
+            install.reset_mock()
             build.build(build.check_request(request))
         install.assert_called_once_with("deb", ["fixture-amd64-tool"])
         artifact = next(Path("artifact").glob("*.deb"))

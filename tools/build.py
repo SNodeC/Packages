@@ -11,7 +11,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 from common import (COMMIT, DIGEST, FAMILIES, NAME, NATIVE_NAME, digest, fetch, matches, positive, read_json,
-                    release, require, resolved_packages, run, write_json)
+                    namespace, release, require, resolved_packages, run, version, write_json)
 from metadata import metadata
 
 WORK = Path("work")
@@ -36,7 +36,7 @@ def identity(unit):
 
 def check_request(inputs):
     target = inputs["target"]
-    require(inputs["contract"] == "Y", "invalid build contract")
+    require(inputs["contract"] in ("Y", "Y-check-1"), "invalid build contract")
     require(target["family"] in FAMILIES and matches(r"[^\s@]+@sha256:[0-9a-f]{64}", target["image"]),
             "invalid build environment")
     require(all(matches(NAME, target[key]) for key in ("id", "codename", "distribution", "release", "arch")),
@@ -129,6 +129,35 @@ def openwrt_setup(target):
         require(digest(path) == package["sha256"], "runtime bootstrap SHA256 mismatch")
     (directory / ".config").write_text("CONFIG_ALL_NONSHARED=n\nCONFIG_ALL_KMODS=n\nCONFIG_SIGNED_PACKAGES=n\n")
     return None
+
+
+def native(entry, target):
+    return namespace(target), entry["name"], entry["version"], entry["arch"]
+
+
+def validate_native(item, record, identities):
+    target = item["target"]
+    require(record["version"] == version(item, target), "native artifact version mismatch")
+    require(record["arch"] in {target["arch"], "all", "noarch"}, "native artifact architecture mismatch")
+    token = native(record, target)
+    require(token not in identities, "duplicate split identity")
+    identities.add(token)
+    return token
+
+
+def validate_manifest(item, manifest, declared, files):
+    control = {"manifest.json", "inventory.json"}
+    require(manifest["unit"] == identity(item) and manifest["target"] == item["target"]["id"] and
+            all(manifest[key] == item[key] for key in ("request", "attempt")), "manifest identity mismatch")
+    checksums = manifest["files"]
+    require(bool(checksums) and files == control | checksums.keys(), "artifact manifest contents mismatch")
+    require(declared == item["inventory"] and len(declared) == len(checksums) and
+            {entry["file"]: entry["sha256"] for entry in declared} == checksums,
+            "artifact inventory does not match manifest and build report")
+    for filename, checksum in checksums.items():
+        require(matches(NATIVE_NAME, filename) and filename.endswith("." + item["target"]["family"]) and
+                matches(DIGEST, checksum), "unsafe artifact member")
+    return checksums
 
 
 def package_outputs(package, family):
@@ -283,20 +312,36 @@ def build(inputs):
         hook(inputs, target, declarations[root]["build"]["openwrt" if family in OPENWRT else family], dependencies[root])
         timings = dict(setup=round(staging - start), staging=round(compiling - staging), build=round(time.monotonic() - compiling))
         outputs = package_outputs(root, family)
+        verify = inputs.get("contract") == "Y-check-1"
+        if verify:
+            # A hook may keep its unpacked build tree beside the split packages.
+            require(all(not entry.is_symlink() and (entry in outputs or entry.is_dir())
+                        for entry in outputs[0].parent.iterdir()), "unexpected hook output")
         if family in OPENWRT:
             openwrt_install(target, ["/" + str(output) for output in outputs])
         artifact = Path("artifact")
         artifact.mkdir()
-        inventory = []
+        inventory, identities = [], set()
         for output in outputs:
+            checksum = digest(output)
             record = metadata(family, output, in_container=docker, apk=TOOLS + "apk")
-            record.update(file=output.name, sha256=digest(output))
+            if verify:
+                validate_native(inputs, record, identities)
+            record.update(file=output.name, sha256=checksum)
             inventory.append(record)
             shutil.copyfile(output, artifact / output.name)
         write_json(artifact / "inventory.json", inventory)
         write_json(artifact / "manifest.json", dict(unit=identity(inputs), target=target["id"],
                    request=os.environ["REQUEST_ID"], attempt=int(os.environ["ATTEMPT"]), timings=timings,
                    files={entry["file"]: entry["sha256"] for entry in inventory}))
+        if verify:
+            require(len({r["name"] for r in inventory}) == len(inventory), "duplicate split name")
+            item = dict(inputs, inventory=inventory, request=os.environ["REQUEST_ID"], attempt=int(os.environ["ATTEMPT"]))
+            staged = list(artifact.iterdir())
+            require(all(f.is_file() and not f.is_symlink() for f in staged), "unsafe staged file")
+            files = {f.name for f in staged}
+            checksums = validate_manifest(item, read_json(artifact / "manifest.json"), read_json(artifact / "inventory.json"), files)
+            require(all(digest(artifact / name) == value for name, value in checksums.items()), "package digest mismatch")
     return None
 
 

@@ -205,10 +205,12 @@ if __name__ == "__main__":
         kind = "cancelled" if status == "cancelled" else "workflow failed"
         artifact = os.environ.get("ARTIFACT_ID", "")
         checksum = os.environ.get("ARTIFACT_DIGEST", "")
-        if status == "success" and artifact:
+        if status == "success" and matches(r"[1-9][0-9]*", artifact):
+            contract = read_json(".document")["contract"]
+            proof = {"verification": contract} if contract == "Y-check-1" else {}
             require(matches(DIGEST, checksum), "missing artifact digest")
             timings = dict(read_json("artifact/manifest.json")["timings"], upload=int(time.time()) - int(os.environ["UPLOAD_STARTED"]))
-            workflow.report(outcome="built", artifact_id=artifact,
+            workflow.report(outcome="built", artifact_id=artifact, **proof,
                             artifact_digest=checksum, inventory=Path("artifact/inventory.json").read_text(), timings=json.dumps(timings))
         else:
             workflow.report(outcome="failed", reason=kind)
