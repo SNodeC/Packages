@@ -4,6 +4,25 @@ import argparse
 import json
 from pathlib import Path
 import re
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from common import namespace
+
+
+def validate_browse_paths(catalog):
+    paths = catalog.get("distribution_browse_paths", {})
+    if not isinstance(paths, dict):
+        raise ValueError("invalid distribution browse paths")
+
+    for distribution, path in paths.items():
+        targets = catalog["targets"]
+        if (not any(t["distribution"] == distribution for t in targets) or not isinstance(path, str) or len(path) > 255
+                or any(part in (".", "..") or not re.fullmatch(r"[A-Za-z0-9._-]+", part) for part in path.split("/"))
+                or any(namespace(t).is_relative_to(path) != (t["distribution"] == distribution) for t in targets)):
+            raise ValueError(f"invalid browse path for {distribution}")
+
+    return None
 
 
 def routes(catalog):
@@ -41,6 +60,7 @@ def main():
     options = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     catalog = json.loads((root / "ci/targets.json").read_text())
+    validate_browse_paths(catalog)
     update(root / ".github/workflows/build.yml", routes(catalog), options.check)
     return None
 
