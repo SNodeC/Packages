@@ -116,6 +116,19 @@ Size: 1394594
 SHA256: c512b120cb9d697db13fbeac5185e15f4063abc02be18b94e0c7ccbdd338c2d0
 
 Architecture: riscv64
+Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-http-server-express-tls-in (= 7.0.2-1~forky), snodec-idp-client-dev (= 2.3.0-3~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.2-1~forky), snodec-core-socket (= 7.0.2-1~forky), snodec-core-socket-stream (= 7.0.2-1~forky), snodec-db-mariadb (= 7.0.2-1~forky), snodec-http (= 7.0.2-1~forky), snodec-http-client (= 7.0.2-1~forky), snodec-http-server (= 7.0.2-1~forky), snodec-http-server-express (= 7.0.2-1~forky), snodec-logger (= 7.0.2-1~forky), snodec-net (= 7.0.2-1~forky), snodec-net-in (= 7.0.2-1~forky), snodec-net-in-stream-legacy (= 7.0.2-1~forky), snodec-net-in-stream-tls (= 7.0.2-1~forky), snodec-utils (= 7.0.2-1~forky), zlib1g (>= 1:1.1.4)
+Description: SNode.C package build orchestrator
+Maintainer: Volker Christian <me@vchrist.at>
+Package: core-ci
+Priority: optional
+Section: devel
+Version: 3.1.0-1~forky
+Installed-Size: 2744
+Filename: pool/main/core-ci/debian-forky-riscv64/core-ci_3.1.0-1~forky_riscv64.deb
+Size: 1416330
+SHA256: a9bdc2a1b601f19e7df34cb4bd089aae83db8bf5604f908f660d1b35aa735e6c
+
+Architecture: riscv64
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -1105,6 +1118,19 @@ Size: 1285170
 SHA256: 14b6004525996181aa9cf829024f536fadd40d464760d4320a28e9e22e40269d
 
 Architecture: riscv64
+Depends: snodec-http-server-express-legacy-in (= 7.0.3-1~forky), snodec-http-client (= 7.0.3-1~forky), snodec-net-in-stream-tls (= 7.0.3-1~forky), libssl-dev, nlohmann-json3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-client-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-4~forky
+Installed-Size: 6496
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-client-dev_2.3.0-4~forky_riscv64.deb
+Size: 1285172
+SHA256: ca7b397dcad8a216f604774f0f5ade04dd8a3d3fa16ff14952049f886e93c4e4
+
+Architecture: riscv64
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1207,6 +1233,19 @@ Installed-Size: 720
 Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-example_2.3.0-3~forky_riscv64.deb
 Size: 321056
 SHA256: e0100366a0b041ed9dbd423fb7298822a0073590626c1f5ce606b730599c5f9b
+
+Architecture: riscv64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.3-1~forky), snodec-core-socket (= 7.0.3-1~forky), snodec-core-socket-stream (= 7.0.3-1~forky), snodec-http (= 7.0.3-1~forky), snodec-http-client (= 7.0.3-1~forky), snodec-http-server (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), snodec-logger (= 7.0.3-1~forky), snodec-net (= 7.0.3-1~forky), snodec-net-in (= 7.0.3-1~forky), snodec-net-in-stream-legacy (= 7.0.3-1~forky), snodec-net-in-stream-tls (= 7.0.3-1~forky), snodec-utils (= 7.0.3-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-example
+Priority: optional
+Section: devel
+Version: 2.3.0-4~forky
+Installed-Size: 720
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-example_2.3.0-4~forky_riscv64.deb
+Size: 321056
+SHA256: 156e6f30dd6eceb04cd39ffe28d0113a4160a1fe1d3f181c9004638e497af589
 
 Architecture: riscv64
 Depends: snodec-idp-client-dev (= 2.1.0-2~forky), libsqlite3-dev
@@ -1313,6 +1352,19 @@ Size: 1464764
 SHA256: 9e14a5904840b9d7de91f0c88808b20c762c079aadd621c09d45bafab488d08e
 
 Architecture: riscv64
+Depends: snodec-idp-client-dev (= 2.3.0-4~forky), libsqlite3-dev
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp-server-dev
+Priority: optional
+Section: devel
+Version: 2.3.0-4~forky
+Installed-Size: 7090
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp-server-dev_2.3.0-4~forky_riscv64.deb
+Size: 1464766
+SHA256: f250dd9437b1e06fbb7b9f4bf8d42ecb03b2df0883b41cfdf3d9e098ea9f846a
+
+Architecture: riscv64
 Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: SNode.C identity provider and MFA client
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1417,6 +1469,19 @@ Size: 588580
 SHA256: 107ec58d97d0c4f086b9e78a92dab0f4aa4532467354d75bdf3965490d3f72dd
 
 Architecture: riscv64
+Depends: python3, openssl, systemd, libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsqlite3-0 (>= 3.5.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.3-1~forky), snodec-core-socket (= 7.0.3-1~forky), snodec-core-socket-stream (= 7.0.3-1~forky), snodec-http (= 7.0.3-1~forky), snodec-http-client (= 7.0.3-1~forky), snodec-http-server (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), snodec-logger (= 7.0.3-1~forky), snodec-net (= 7.0.3-1~forky), snodec-net-in (= 7.0.3-1~forky), snodec-net-in-stream-legacy (= 7.0.3-1~forky), snodec-net-in-stream-tls (= 7.0.3-1~forky), snodec-utils (= 7.0.3-1~forky)
+Description: SNode.C identity provider and MFA client
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-idp
+Priority: optional
+Section: devel
+Version: 2.3.0-4~forky
+Installed-Size: 1188
+Filename: pool/main/snodec-idp/debian-forky-riscv64/snodec-idp_2.3.0-4~forky_riscv64.deb
+Size: 588580
+SHA256: 9b3c7604e396eb2271daeb2481512ba760686b8556501535a61231ef4b880b2a
+
+Architecture: riscv64
 Depends: snodec-db-mariadb (= 4.0.0-1~forky), snodec-websocket-client (= 4.0.0-1~forky), snodec-websocket-server (= 4.0.0-1~forky), snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-mcp-client-http (= 4.0.0-1~forky), snodec-mcp-server-http (= 4.0.0-1~forky), snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-jsonrpc-client-websocket (= 4.0.0-1~forky), snodec-jsonrpc-server-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
  We install Applications
@@ -1515,6 +1580,20 @@ Size: 9278798
 SHA256: a4b86a8a1a2e4967e7f360823d13174155d2bdba629cbea55fe67178b3d89a11
 
 Architecture: riscv64
+Depends: snodec-db-mariadb (= 7.0.3-1~forky), snodec-websocket-client (= 7.0.3-1~forky), snodec-websocket-server (= 7.0.3-1~forky), snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-net-un-stream-legacy (= 7.0.3-1~forky), snodec-net-rc-stream-legacy (= 7.0.3-1~forky), snodec-net-l2-stream-legacy (= 7.0.3-1~forky), snodec-net-in6-stream-legacy (= 7.0.3-1~forky), snodec-net-in-stream-legacy (= 7.0.3-1~forky), snodec-net-un-stream-tls (= 7.0.3-1~forky), snodec-net-rc-stream-tls (= 7.0.3-1~forky), snodec-net-l2-stream-tls (= 7.0.3-1~forky), snodec-net-in6-stream-tls (= 7.0.3-1~forky), snodec-net-in-stream-tls (= 7.0.3-1~forky), snodec-http-client (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), snodec-mcp-client-http (= 7.0.3-1~forky), snodec-mcp-server-http (= 7.0.3-1~forky), snodec-net-stdio-stream (= 7.0.3-1~forky), snodec-jsonrpc-client-websocket (= 7.0.3-1~forky), snodec-jsonrpc-server-websocket (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+ We install Applications
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-apps
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 19118
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-apps_7.0.3-1~forky_riscv64.deb
+Size: 9278798
+SHA256: f98cfb8276db735d16d5896b25af6e1383dda6cf8d9908e2742416b3241bbadc
+
+Architecture: riscv64
 Depends: adduser
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1606,6 +1685,19 @@ Size: 804
 SHA256: d13af6414f07667ae617a33587419d3b81f4179ced86c7ec01f7c6e1ecf153ed
 
 Architecture: riscv64
+Depends: adduser
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-common
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 12
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-common_7.0.3-1~forky_riscv64.deb
+Size: 800
+SHA256: 48b02faf7d4f424db7e50d14e9adf9155cc224557ac52712e72f236f9bc20cd1
+
+Architecture: riscv64
 Depends: snodec-common (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -1695,6 +1787,19 @@ Installed-Size: 416
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-control_7.0.2-1~forky_riscv64.deb
 Size: 253464
 SHA256: 5014033a2aa40609be8e5cd11601b65005721f33177457061684673404f3e984
+
+Architecture: riscv64
+Depends: snodec-common (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-control
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 416
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-control_7.0.3-1~forky_riscv64.deb
+Size: 253468
+SHA256: 629880fb2a771be2952ca5503dcff78905c419ac85fa380661c9c832e998133d
 
 Architecture: riscv64
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -1791,6 +1896,19 @@ Architecture: riscv64
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-epoll
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 129
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-mux-epoll_7.0.3-1~forky_riscv64.deb
+Size: 18136
+SHA256: 808e2439230b0b943573706e7720f7e504425bdaacb05ceb79013c023dfcd55f
+
+Architecture: riscv64
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
 Package: snodec-core-mux-poll
 Priority: optional
 Section: devel
@@ -1877,6 +1995,19 @@ Installed-Size: 93
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-mux-poll_7.0.2-1~forky_riscv64.deb
 Size: 11256
 SHA256: ee6a417e1a9ce7fba21767e966bb198e987db0fd5ebf64db5e74b1807ba8dfbd
+
+Architecture: riscv64
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-poll
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 93
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-mux-poll_7.0.3-1~forky_riscv64.deb
+Size: 11254
+SHA256: 4cbe55b50a5432f3f4ed5bd3b1cdc44f65221aa9dee399d4b058040ae5851d17
 
 Architecture: riscv64
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -1970,6 +2101,19 @@ Size: 9032
 SHA256: 3c8e616c548fb91c1e09a54d7dbed878f48b7bd50994c60d8f804c8a8c85f4bf
 
 Architecture: riscv64
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-mux-select
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 81
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-mux-select_7.0.3-1~forky_riscv64.deb
+Size: 9032
+SHA256: 61d93c30f31dc9790ce2a6540761243afac8de4e52a33671c0e0bba5519ef6fa
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2059,6 +2203,19 @@ Installed-Size: 132
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket-stream-legacy_7.0.2-1~forky_riscv64.deb
 Size: 10766
 SHA256: e5fc9d79754423c6bcb411f34c4a386a413f31871cc62a7b81c5aa178a31ccf6
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), libc6 (>= 2.32), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 132
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket-stream-legacy_7.0.3-1~forky_riscv64.deb
+Size: 10776
+SHA256: f047f8fc9205e18d64ef0a8ab4f92840e46c262155a7bbca27f3f18cfb30328b
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libstdc++6 (>= 13.1)
@@ -2152,6 +2309,19 @@ Size: 115642
 SHA256: 0ea2f2e8e68e5bb338f43cfc341ad9869e4bcad000bf57af672ce2033f01e0ad
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-stdio
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 786
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket-stream-stdio_7.0.3-1~forky_riscv64.deb
+Size: 115652
+SHA256: 907955ee0df986b2608c14a0d3089846f50dc2700f025fff94037a9fc77179eb
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2241,6 +2411,19 @@ Installed-Size: 468
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket-stream-tls_7.0.2-1~forky_riscv64.deb
 Size: 59628
 SHA256: 5938e7564091da6d775853543c5504c5d170c8121e13dcf65cdb49f29e54db0a
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 468
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket-stream-tls_7.0.3-1~forky_riscv64.deb
+Size: 59628
+SHA256: ef9c3935976cf2e28d1d337b42327d90b199efd9ef39380b8256b9824f57b7bb
 
 Architecture: riscv64
 Depends: snodec-core-socket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2334,6 +2517,19 @@ Size: 154236
 SHA256: 90e07a2f24bfa720ac5dbfa855f31cf8477ee99a048144d0e55ef69a3f4c11e6
 
 Architecture: riscv64
+Depends: snodec-core-socket (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1070
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket-stream_7.0.3-1~forky_riscv64.deb
+Size: 154238
+SHA256: 678cf83d58a67e08c4aa855146ba47bb8ed0479882942484cd9a6e187584f1f6
+
+Architecture: riscv64
 Depends: snodec-core (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2423,6 +2619,19 @@ Installed-Size: 113
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket_7.0.2-1~forky_riscv64.deb
 Size: 13966
 SHA256: 45fa46d2a54d795d090d41fa56ff8b54108d495193a0d6d680e200ea85598ba6
+
+Architecture: riscv64
+Depends: snodec-core (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core-socket
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 113
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core-socket_7.0.3-1~forky_riscv64.deb
+Size: 13972
+SHA256: 53f9a635a7ab9d2fc8e0811df91835b104a992774ffbfce68735abeaf2102aaa
 
 Architecture: riscv64
 Depends: snodec-utils (= 4.0.0-1~forky), snodec-core-mux-epoll (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2516,6 +2725,19 @@ Size: 184982
 SHA256: 331cb07a6c3efb13f06a9a4ee8c162042e82c7bf9a0e7868d3c4fadbd2b2a47c
 
 Architecture: riscv64
+Depends: snodec-utils (= 7.0.3-1~forky), snodec-core-mux-epoll (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-core
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1235
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-core_7.0.3-1~forky_riscv64.deb
+Size: 184986
+SHA256: 9b585cb75ebef6111dc963177bcde9c999fb87a6db0b9efe15f4adc9446c6d39
+
+Architecture: riscv64
 Depends: snodec-core (= 4.0.0-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2605,6 +2827,19 @@ Installed-Size: 443
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-db-mariadb_7.0.2-1~forky_riscv64.deb
 Size: 48640
 SHA256: 59a7f5c1556b78ddb2de480336c3d5d6f78dcf4cacffb6ff5866d046ff4daca0
+
+Architecture: riscv64
+Depends: snodec-core (= 7.0.3-1~forky), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.19), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-db-mariadb
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 443
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-db-mariadb_7.0.3-1~forky_riscv64.deb
+Size: 48644
+SHA256: 5f6c55af29796eab2b54542d7ee158d46f4f9dc920bfb8fd7a8e86dc6606817b
 
 Architecture: riscv64
 Depends: snodec-http (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2698,6 +2933,19 @@ Size: 233120
 SHA256: 27b58bfc70204d347f10b65de9e9d77c9f5a42566bd176790ca56da2fa83c0c9
 
 Architecture: riscv64
+Depends: snodec-http (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-client
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1537
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-client_7.0.3-1~forky_riscv64.deb
+Size: 233118
+SHA256: fdd0871f45c8d3ce404d71465353690347ebecf3c034e5c73e1aac261dced943
+
+Architecture: riscv64
 Depends: snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2787,6 +3035,19 @@ Installed-Size: 867
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-legacy-in6_7.0.2-1~forky_riscv64.deb
 Size: 119048
 SHA256: 77c21c37aa67597cd683c481f63e30340ba9c7a78b1b3cddc03be6a905a7fb70
+
+Architecture: riscv64
+Depends: snodec-net-in6-stream-legacy (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in6
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-legacy-in6_7.0.3-1~forky_riscv64.deb
+Size: 119050
+SHA256: 45631646b039a5f243864d31095e616da8fe4ae3d2d00e76067793f282380797
 
 Architecture: riscv64
 Depends: snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -2880,6 +3141,19 @@ Size: 119016
 SHA256: 56925b6bd27e97a67e61c962babd2b448c1449e2783ca04b7c371395021007a5
 
 Architecture: riscv64
+Depends: snodec-net-in-stream-legacy (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-in
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-legacy-in_7.0.3-1~forky_riscv64.deb
+Size: 119022
+SHA256: e6847681d829a5a171ad9e89213b0f0169b43c6202c9e629d53d1aaad48a694d
+
+Architecture: riscv64
 Depends: snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -2969,6 +3243,19 @@ Installed-Size: 867
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-legacy-rc_7.0.2-1~forky_riscv64.deb
 Size: 119274
 SHA256: eb6409462d31a41cd16b001f3e133c0b26b0484b98f5e91be245a8ecf55cad3d
+
+Architecture: riscv64
+Depends: snodec-net-rc-stream-legacy (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-rc
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-legacy-rc_7.0.3-1~forky_riscv64.deb
+Size: 119278
+SHA256: 4e96229434ff577a7ed0750a7b4c94af5217890e82bfdb89994b740eb4c53209
 
 Architecture: riscv64
 Depends: snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3062,6 +3349,19 @@ Size: 119122
 SHA256: 1878c04b2877eb05a2faf826318aefad7b1044a94930480df28da1bc8d1cf18e
 
 Architecture: riscv64
+Depends: snodec-net-un-stream-legacy (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-legacy-un
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-legacy-un_7.0.3-1~forky_riscv64.deb
+Size: 119126
+SHA256: a3ab076a99a6632769e950072bb575d31451b1f563ee7a7caff6ff7bf07d4410
+
+Architecture: riscv64
 Depends: snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3151,6 +3451,19 @@ Installed-Size: 867
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-tls-in6_7.0.2-1~forky_riscv64.deb
 Size: 119074
 SHA256: 5a9137eda2b964f658251880d698bea3684a79a1b83b96697aff5a9dae7ad067
+
+Architecture: riscv64
+Depends: snodec-net-in6-stream-tls (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in6
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-tls-in6_7.0.3-1~forky_riscv64.deb
+Size: 119080
+SHA256: 50dded37f9d16adef55fed7f12248eb1673c7c9fe501f83f433f473427995429
 
 Architecture: riscv64
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3244,6 +3557,19 @@ Size: 119042
 SHA256: d2d871c6e771fb432d05c08e4ad816047020cc93db8bfabb6d85b31be936dda3
 
 Architecture: riscv64
+Depends: snodec-net-in-stream-tls (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-in
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-tls-in_7.0.3-1~forky_riscv64.deb
+Size: 119048
+SHA256: 9ca50b4a88e5748453cd30a3630688a52ac7680282c8eab9716ee3190f39e659
+
+Architecture: riscv64
 Depends: snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3333,6 +3659,19 @@ Installed-Size: 867
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-tls-rc_7.0.2-1~forky_riscv64.deb
 Size: 118984
 SHA256: 26f959fba359fa7e16c2d712d047e0dd0a8d6e0446fcd59ade0ca1a8ce264c6f
+
+Architecture: riscv64
+Depends: snodec-net-rc-stream-tls (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-rc
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-tls-rc_7.0.3-1~forky_riscv64.deb
+Size: 118982
+SHA256: 386e86c1ed10ec52feec2503669564d76e14301d265204d30d0c1415a48d2279
 
 Architecture: riscv64
 Depends: snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3426,6 +3765,19 @@ Size: 119216
 SHA256: 003780dcce3c4285141acc0636fddca1e23ae223957bd6b5efe5bf27095bcc80
 
 Architecture: riscv64
+Depends: snodec-net-un-stream-tls (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express-tls-un
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 867
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express-tls-un_7.0.3-1~forky_riscv64.deb
+Size: 119216
+SHA256: a8ff78ca268395e487ceedf29e5808a31522363be9310d1d657e52254488b086
+
+Architecture: riscv64
 Depends: snodec-http-server (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3515,6 +3867,19 @@ Installed-Size: 2141
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express_7.0.2-1~forky_riscv64.deb
 Size: 313496
 SHA256: 4a45eef50d3951302b517ac4b804a803d973305d97a20c323f91b1e1d5d260ae
+
+Architecture: riscv64
+Depends: snodec-http-server (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server-express
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 2141
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server-express_7.0.3-1~forky_riscv64.deb
+Size: 313498
+SHA256: 9d2e034a15571eb5f395f7f827c993eb144e2214c18012bf51d53cbf8c6f5bcf
 
 Architecture: riscv64
 Depends: snodec-http (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3608,6 +3973,19 @@ Size: 192984
 SHA256: 5b3ea49e8539ce0291ccf885c3e34e6ad005eaacdc09c52f9eaaa31d6a4f1bea
 
 Architecture: riscv64
+Depends: snodec-http (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http-server
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1273
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http-server_7.0.3-1~forky_riscv64.deb
+Size: 192982
+SHA256: b7bbeb6458dcff51e416910dfa69ac650b29afad632aa0882521d56d259f5037
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3697,6 +4075,19 @@ Installed-Size: 1306
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-http_7.0.2-1~forky_riscv64.deb
 Size: 204840
 SHA256: 6e1d2a188859d2662b9b3f8d749328e3fdcc74ae661274c2f4aa7e112133eee1
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libmagic1t64 (>= 5.12), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-http
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1306
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-http_7.0.3-1~forky_riscv64.deb
+Size: 204846
+SHA256: 788436158f5a5acae21c18e2d90f0e220c500e3511998b2d87fc456f6d380f4b
 
 Architecture: riscv64
 Depends: snodec-websocket-client (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
@@ -3790,6 +4181,19 @@ Size: 8748
 SHA256: e40b9f2bc3fff8187a70951f3c6de6cf3418a2c4a93616485318b2bcc8b4b61b
 
 Architecture: riscv64
+Depends: snodec-websocket-client (= 7.0.3-1~forky), snodec-jsonrpc (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 96
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-jsonrpc-client-websocket_7.0.3-1~forky_riscv64.deb
+Size: 8746
+SHA256: 6514a799c35a3f639daabf5050f037061e1fe743ef44095eabbd8c120195f2af
+
+Architecture: riscv64
 Depends: snodec-websocket-server (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -3879,6 +4283,19 @@ Installed-Size: 96
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-jsonrpc-server-websocket_7.0.2-1~forky_riscv64.deb
 Size: 8726
 SHA256: 8ee499f9bc3e957daa8c2650ba490cbdb05f747084e2553aabca76d016ec44ba
+
+Architecture: riscv64
+Depends: snodec-websocket-server (= 7.0.3-1~forky), snodec-jsonrpc (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 96
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-jsonrpc-server-websocket_7.0.3-1~forky_riscv64.deb
+Size: 8732
+SHA256: 30d74c92c8ce3092bb72f37a0a1038dfc248b14c91fef1be05ccde6e34521b2d
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -3972,6 +4389,19 @@ Size: 107352
 SHA256: 1ef582a6654b928f054c3c1e683f17bc866c0b11b17324867d8ed3f46ec37dca
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-jsonrpc
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 713
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-jsonrpc_7.0.3-1~forky_riscv64.deb
+Size: 107352
+SHA256: c4538d8e8e06680dac7b2e8a6030f86a20b90be4b7d0bb18be688effe654b74c
+
+Architecture: riscv64
 Depends: snodec-common (= 4.0.0-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 4.5), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4061,6 +4491,19 @@ Installed-Size: 1636
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-logger_7.0.2-1~forky_riscv64.deb
 Size: 234336
 SHA256: 049cca9189e1e8dd311a5584602147090ce067ebbabc552f94031174bd80bb66
+
+Architecture: riscv64
+Depends: snodec-common (= 7.0.3-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 4.5), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-logger
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1636
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-logger_7.0.3-1~forky_riscv64.deb
+Size: 234346
+SHA256: ce694ca35a7a06a885083715330cd66a651fbe65c38be25fee8fbbc5dc735cd7
 
 Architecture: riscv64
 Depends: snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-mcp-client (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -4154,6 +4597,19 @@ Size: 236740
 SHA256: 0541668045873ee8b21b3365ef24dd19eb90ca9fef69382e8c570fb6d56018be
 
 Architecture: riscv64
+Depends: snodec-net-in-stream-tls (= 7.0.3-1~forky), snodec-net-in-stream-legacy (= 7.0.3-1~forky), snodec-http-client (= 7.0.3-1~forky), snodec-mcp-client (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client-http
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 2014
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp-client-http_7.0.3-1~forky_riscv64.deb
+Size: 236744
+SHA256: 272baf311f99818cb7edf0599026b5a3a53d4573f7a6117679769c3c7c230158
+
+Architecture: riscv64
 Depends: snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), snodec-mcp (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4243,6 +4699,19 @@ Installed-Size: 1011
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp-client_7.0.2-1~forky_riscv64.deb
 Size: 157810
 SHA256: 4e837fe96dc45ce82e16a85abefa4b5e858c7173c74b1a4be16fa2305e6abdbe
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), snodec-jsonrpc (= 7.0.3-1~forky), snodec-mcp (= 7.0.3-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-client
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1011
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp-client_7.0.3-1~forky_riscv64.deb
+Size: 157816
+SHA256: fbbd3419fd07f867ac4ee29398132a42d7c5abe917a93bc384fc39bc8ed08b28
 
 Architecture: riscv64
 Depends: snodec-http-server-express (= 4.0.0-1~forky), snodec-mcp-server (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
@@ -4336,6 +4805,19 @@ Size: 204070
 SHA256: 8b6697126d3d0ef9ca9b34bc9182e3f9ea1a7d2de3ca8565b6cae543a7136209
 
 Architecture: riscv64
+Depends: snodec-http-server-express (= 7.0.3-1~forky), snodec-mcp-server (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server-http
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1272
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp-server-http_7.0.3-1~forky_riscv64.deb
+Size: 204068
+SHA256: b6a0f8b483cc568e2175e745a9fa1899bbf81700adecf4ff8acd2be4cdbd6c37
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), snodec-mcp (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4425,6 +4907,19 @@ Installed-Size: 2341
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp-server_7.0.2-1~forky_riscv64.deb
 Size: 377180
 SHA256: e53f46df66a7dc80ec66aec7bf407c33e8f95a892a5d6ffaf1fb999d38f8b9cd
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), snodec-jsonrpc (= 7.0.3-1~forky), snodec-mcp (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp-server
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 2341
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp-server_7.0.3-1~forky_riscv64.deb
+Size: 377186
+SHA256: 2e449df65676283d0f1425d3f34f8337e473aea311c81c3428b6ce3b92ace7b0
 
 Architecture: riscv64
 Depends: snodec-utils (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14)
@@ -4518,6 +5013,19 @@ Size: 402992
 SHA256: 1cf02e0c330cdf9337aaea2598541431446ad85395ecb6f408089b6d58cf422a
 
 Architecture: riscv64
+Depends: snodec-utils (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mcp
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 2410
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mcp_7.0.3-1~forky_riscv64.deb
+Size: 402992
+SHA256: 61a5bc5ea28662d23621efc40bed1579d31a99e06b301585c62ec4cb15856426
+
+Architecture: riscv64
 Depends: snodec-websocket-client (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4607,6 +5115,19 @@ Installed-Size: 128
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt-client-websocket_7.0.2-1~forky_riscv64.deb
 Size: 13220
 SHA256: 501a6a5df16e3310da50b903ad001749a0b00661a0ef21fdded3751ea173b7f3
+
+Architecture: riscv64
+Depends: snodec-websocket-client (= 7.0.3-1~forky), snodec-mqtt-client (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client-websocket
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 128
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt-client-websocket_7.0.3-1~forky_riscv64.deb
+Size: 13218
+SHA256: 1f837c344bf9e73d55801755f0d31966abb42939afc86afacf89e7fd327f52de
 
 Architecture: riscv64
 Depends: snodec-mqtt (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -4700,6 +5221,19 @@ Size: 76014
 SHA256: 0108a0f2e3d26b290b487ab62f6e8db0b2bcc6d4c704a6cd9c25c2bc764cb016
 
 Architecture: riscv64
+Depends: snodec-mqtt (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-client
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 575
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt-client_7.0.3-1~forky_riscv64.deb
+Size: 76018
+SHA256: 0ac26f883310d712d1ac8a7bf63a00193308ce90f5332f976aeaed754352c5ce
+
+Architecture: riscv64
 Depends: snodec-websocket-server (= 4.0.0-1~forky), snodec-mqtt-server (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4789,6 +5323,19 @@ Installed-Size: 128
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt-server-websocket_7.0.2-1~forky_riscv64.deb
 Size: 13184
 SHA256: 96c9dac455dd23623abecad0acfb5e9851f217909ec778d423884c352b13a886
+
+Architecture: riscv64
+Depends: snodec-websocket-server (= 7.0.3-1~forky), snodec-mqtt-server (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server-websocket
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 128
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt-server-websocket_7.0.3-1~forky_riscv64.deb
+Size: 13190
+SHA256: 20470c4ee32343164ece6deaed53cfe2815bc8e48d3815fcf6c74d5768112f52
 
 Architecture: riscv64
 Depends: snodec-mqtt (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -4882,6 +5429,19 @@ Size: 148532
 SHA256: 8e814a7ce7c815bede32673b4dd1f052df1d6077200e9e4eff15a0aa2407be1d
 
 Architecture: riscv64
+Depends: snodec-mqtt (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt-server
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1007
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt-server_7.0.3-1~forky_riscv64.deb
+Size: 148534
+SHA256: ee1881ec1f039092de1084841aed3ed1f80a983ab94e9e977e65a65a134d40d3
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -4971,6 +5531,19 @@ Installed-Size: 764
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt_7.0.2-1~forky_riscv64.deb
 Size: 106058
 SHA256: 1ad6926398d0263a8dfd91752eeafa003af60a1704c8b61ff1186a20f8ffc1e9
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-mqtt
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 764
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-mqtt_7.0.3-1~forky_riscv64.deb
+Size: 106068
+SHA256: 37c04e4db70019f55e6edb2bf6e71271284071432f6002208eedbe6a59664050
 
 Architecture: riscv64
 Depends: snodec-net-in-phy (= 4.0.0-1~forky), libstdc++6 (>= 5)
@@ -5064,6 +5637,19 @@ Size: 9162
 SHA256: 4dcbb0eab5f5ad9e4cb063233714ec5a7257b12d55a6b4a7e386be770705844e
 
 Architecture: riscv64
+Depends: snodec-net-in-phy (= 7.0.3-1~forky), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 116
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-phy-stream_7.0.3-1~forky_riscv64.deb
+Size: 9166
+SHA256: e142471a437539db84b89cedddf04b449c4742dbb91a65c5bc71689e14334ff8
+
+Architecture: riscv64
 Depends: snodec-net-in (= 4.0.0-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5153,6 +5739,19 @@ Installed-Size: 95
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-phy_7.0.2-1~forky_riscv64.deb
 Size: 9866
 SHA256: e60cadce57a965f4ab723ee12519877fd0b9fe5c9e2e397ca31921da19978999
+
+Architecture: riscv64
+Depends: snodec-net-in (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-phy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 95
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-phy_7.0.3-1~forky_riscv64.deb
+Size: 9864
+SHA256: 46f42b49555c538e8d7425c0f33b6e7111166b6f399fd49747d7547e7fdac505
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -5246,6 +5845,19 @@ Size: 182960
 SHA256: 5c71cc2531457af590815f94c29a75b1844f767cba660374ce9a9a24abd3231f
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-net-in-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1524
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-stream-legacy_7.0.3-1~forky_riscv64.deb
+Size: 182958
+SHA256: 79588290cca1dcfd731b7a504089055dd4174b416e0e0d3af61f89e20c54909c
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5335,6 +5947,19 @@ Installed-Size: 1909
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-stream-tls_7.0.2-1~forky_riscv64.deb
 Size: 224608
 SHA256: be731fc4f77649b884a59a8490653f14e86034e971a43c7423309b964fc7cfa5
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-net-in-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1909
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-stream-tls_7.0.3-1~forky_riscv64.deb
+Size: 224604
+SHA256: 80cdcd2fa8eece5bcbafd7870ada484391cb625150902ecf62e2739a3a286fc6
 
 Architecture: riscv64
 Depends: snodec-net-in-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -5428,6 +6053,19 @@ Size: 113238
 SHA256: 88992779b5d5d8c5d790ff35363a52ccd03e7693f9013f085ac7bbce0ddc44a7
 
 Architecture: riscv64
+Depends: snodec-net-in-phy-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 760
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in-stream_7.0.3-1~forky_riscv64.deb
+Size: 113232
+SHA256: 41a3118bed87db011459ac1040ea1ae8ceed504be5cdeb0c2a08667f9f09b7a4
+
+Architecture: riscv64
 Depends: snodec-net-in6-phy (= 4.0.0-1~forky), libstdc++6 (>= 5)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5517,6 +6155,19 @@ Installed-Size: 116
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-phy-stream_7.0.2-1~forky_riscv64.deb
 Size: 9126
 SHA256: 8c36387a57e95f2fcd71b29f3845bff13417ba75bb99475db61df8155651f2d5
+
+Architecture: riscv64
+Depends: snodec-net-in6-phy (= 7.0.3-1~forky), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 116
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-phy-stream_7.0.3-1~forky_riscv64.deb
+Size: 9128
+SHA256: b81da9d459e1a98ba8256bfc842d7adc80205659571f270ab87edd2b141f2bc4
 
 Architecture: riscv64
 Depends: snodec-net-in6 (= 4.0.0-1~forky), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
@@ -5610,6 +6261,19 @@ Size: 9890
 SHA256: 4eb7fa39a51ee922ad2a6fa1601df3e35936c385b0b0606f4fa09dd5b710d5c7
 
 Architecture: riscv64
+Depends: snodec-net-in6 (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-phy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 95
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-phy_7.0.3-1~forky_riscv64.deb
+Size: 9892
+SHA256: 431d5bc04c2ba8ec3018356c49b36c09de32d87e4eb227022398d56b41420dd6
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5699,6 +6363,19 @@ Installed-Size: 1524
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-stream-legacy_7.0.2-1~forky_riscv64.deb
 Size: 182876
 SHA256: ff5148a28fb9386c4c20e699bda3ed7f7900cfc8edb6c6e89157a8b5f6a39946
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-net-in6-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1524
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-stream-legacy_7.0.3-1~forky_riscv64.deb
+Size: 182876
+SHA256: 888d891d2761604e2b18738a90ea5e60b07a373bd8145466b9bcf3aef843bc3e
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
@@ -5792,6 +6469,19 @@ Size: 224640
 SHA256: 6dea1f3ef5e9b3e83079aae7af11b44401db98e5dcf52411d2cad0869e1f2ecd
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-net-in6-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1909
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-stream-tls_7.0.3-1~forky_riscv64.deb
+Size: 224640
+SHA256: 5f443811e133dbee51e00289c9ca7c1a0827aef8ef6d8c120533449a2af11f9f
+
+Architecture: riscv64
 Depends: snodec-net-in6-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -5881,6 +6571,19 @@ Installed-Size: 761
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-stream_7.0.2-1~forky_riscv64.deb
 Size: 114634
 SHA256: 2e00908026cde5ed721edd231b2a2cd81fdd8d2664eee4919ae3b6f3e71f4341
+
+Architecture: riscv64
+Depends: snodec-net-in6-phy-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 761
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6-stream_7.0.3-1~forky_riscv64.deb
+Size: 114646
+SHA256: 60a63af651242c2b2cf663503b76972043c7cc62229a9a5c5e6c27bfe680b5f3
 
 Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -5974,6 +6677,19 @@ Size: 132604
 SHA256: cd535c35bfd18fdc08565a8ffca34ea6ee9a738440f79509bd434fe79b66f7f4
 
 Architecture: riscv64
+Depends: snodec-net (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in6
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 871
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in6_7.0.3-1~forky_riscv64.deb
+Size: 132600
+SHA256: 6de04ea09e4049c0766ad6c1655daff9a583356ec83a3f6039937f1f773f66ce
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6063,6 +6779,19 @@ Installed-Size: 1031
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in_7.0.2-1~forky_riscv64.deb
 Size: 158520
 SHA256: a68dc76854511ea11f333808f2b2703b1caa6bb35e9b670650f795896690eb36
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.3-1~forky), libc6 (>= 2.38), libcares2 (>= 1.16.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-in
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1031
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-in_7.0.3-1~forky_riscv64.deb
+Size: 158522
+SHA256: 7cdb71298728a57d18ab28455404e7693e551459ae9d8fa187cbb0057456eae6
 
 Architecture: riscv64
 Depends: snodec-net-l2-phy (= 4.0.0-1~forky), libstdc++6 (>= 5)
@@ -6156,6 +6885,19 @@ Size: 9360
 SHA256: c4341609fe39bf02991dbda30522d5162f02a2813a4c7229065f43148400b815
 
 Architecture: riscv64
+Depends: snodec-net-l2-phy (= 7.0.3-1~forky), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 117
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-phy-stream_7.0.3-1~forky_riscv64.deb
+Size: 9362
+SHA256: 29c8aa78956bccdb55449c6fe9f402995c5068d717fd4806eac42d41c7c9ee41
+
+Architecture: riscv64
 Depends: snodec-net-l2 (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6245,6 +6987,19 @@ Installed-Size: 95
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-phy_7.0.2-1~forky_riscv64.deb
 Size: 9448
 SHA256: d6b55cbd9f362c4d0e15ab0b1dd94e2d4bf8732c03478e479d7f6ae8369fe6a3
+
+Architecture: riscv64
+Depends: snodec-net-l2 (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-phy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 95
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-phy_7.0.3-1~forky_riscv64.deb
+Size: 9450
+SHA256: 331903ddf2779e31e7ad1c2d2ac1f7efb023835135d4d0ca1b534d1d90cbfde4
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -6338,6 +7093,19 @@ Size: 183588
 SHA256: 712120fe88f23a1e7414418d383f375166aec6008906b34213cce029147faa42
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-net-l2-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1524
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-stream-legacy_7.0.3-1~forky_riscv64.deb
+Size: 183598
+SHA256: 8282fca4cb5f4436e392f31b5ebc2850a63aa41e0cc407ea22491360dce83caa
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6427,6 +7195,19 @@ Installed-Size: 1897
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-stream-tls_7.0.2-1~forky_riscv64.deb
 Size: 224262
 SHA256: 0107d43fa6953bbd67fa54658bb7203019ecad657248ac7acfc3dddab1158f9e
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-net-l2-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1897
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-stream-tls_7.0.3-1~forky_riscv64.deb
+Size: 224264
+SHA256: 08cd4863726b71422fc51ff0339957efb5d8406b7f9e7f549b8fc0015549b348
 
 Architecture: riscv64
 Depends: snodec-net-l2-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -6520,6 +7301,19 @@ Size: 100836
 SHA256: 14ea3408484c16fa9391b014edfba88f8736c9f83051c58baa4aaaee9bddc627
 
 Architecture: riscv64
+Depends: snodec-net-l2-phy-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 687
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2-stream_7.0.3-1~forky_riscv64.deb
+Size: 100846
+SHA256: b9dbdb1201d0aae254de99aeff9a3f0f881a95fe8a386bba4f245eee7d1f0a20
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6609,6 +7403,19 @@ Installed-Size: 1145
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2_7.0.2-1~forky_riscv64.deb
 Size: 170384
 SHA256: cdfd4f96d72ed8835c15ec47e8a914b194c584d0de41a01501d70ea3a02f69e8
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.3-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-l2
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1145
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-l2_7.0.3-1~forky_riscv64.deb
+Size: 170386
+SHA256: 9c02803aa7ad07d68ebd225598d677bcb1ac56eeba58eb471457557c825a3ec1
 
 Architecture: riscv64
 Depends: snodec-net-rc-phy (= 4.0.0-1~forky), libstdc++6 (>= 5)
@@ -6702,6 +7509,19 @@ Size: 9160
 SHA256: 8ada6c864461f2e150ff15f4a40e1710afab4f14dec1c8af6467a0ea52532684
 
 Architecture: riscv64
+Depends: snodec-net-rc-phy (= 7.0.3-1~forky), libstdc++6 (>= 5)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 116
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-phy-stream_7.0.3-1~forky_riscv64.deb
+Size: 9156
+SHA256: 9da075131263493ba49702a1b3501fd754f6680bf9367fbe248c12c09183c251
+
+Architecture: riscv64
 Depends: snodec-net-rc (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6791,6 +7611,19 @@ Installed-Size: 95
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-phy_7.0.2-1~forky_riscv64.deb
 Size: 9434
 SHA256: 5d98997fbebf9d774c5e062d29f73179fc169992e816142156987a2fa45c8f32
+
+Architecture: riscv64
+Depends: snodec-net-rc (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-phy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 95
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-phy_7.0.3-1~forky_riscv64.deb
+Size: 9430
+SHA256: f82e42e4257e92c3f3b36cc2c1c2dd202dd1481f0bf13cdf7d488f9c200314a8
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -6884,6 +7717,19 @@ Size: 183434
 SHA256: 7733fb74594f3fee4bf77bf4155d5e1264f440cc1f6022d04008eca536ccf5ff
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-net-rc-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1524
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-stream-legacy_7.0.3-1~forky_riscv64.deb
+Size: 183428
+SHA256: 0f7d2d7d3553cce5717d51dd09e30b44d44fa4894e1d5e65a547be1a52c57898
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -6973,6 +7819,19 @@ Installed-Size: 1897
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-stream-tls_7.0.2-1~forky_riscv64.deb
 Size: 224132
 SHA256: 677649d60029085c62a7dbef2c91e623c4fbc5e3dba9121cfbf881ddb1eb7a57
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-net-rc-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1897
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-stream-tls_7.0.3-1~forky_riscv64.deb
+Size: 224128
+SHA256: 580bd96251be6fc675f3417567b429297a638884ea87e650f084328d946c1e03
 
 Architecture: riscv64
 Depends: snodec-net-rc-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7066,6 +7925,19 @@ Size: 100832
 SHA256: 1d4b484b72b1fd6f064f08c27494db44c6337211f4ccd92568a64af951767e9f
 
 Architecture: riscv64
+Depends: snodec-net-rc-phy-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 687
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc-stream_7.0.3-1~forky_riscv64.deb
+Size: 100830
+SHA256: e6ce5e9ae332e8eed8317972bc48b596c75b1bd9c9dcb9704723f111f1362c16
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7155,6 +8027,19 @@ Installed-Size: 1145
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc_7.0.2-1~forky_riscv64.deb
 Size: 170676
 SHA256: 03cdd1d8a4138aa4035ea03f7f2ecb695911b79d73d7a9ea453ec42bd42ab155
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.3-1~forky), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-rc
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1145
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-rc_7.0.3-1~forky_riscv64.deb
+Size: 170670
+SHA256: 02ff50f1de45d58212f54090b74e59088a5819d2fc9be9c3389b919601f7033c
 
 Architecture: riscv64
 Depends: snodec-net-stdio (= 4.0.0-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
@@ -7248,6 +8133,19 @@ Size: 12208
 SHA256: 817be8d1ef6bc5fe2a629117749b612408ad98f7d5f37e5d67afc258ea0511b3
 
 Architecture: riscv64
+Depends: snodec-net-stdio (= 7.0.3-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 111
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-stdio-phy-stream_7.0.3-1~forky_riscv64.deb
+Size: 12212
+SHA256: 6b3d9effd46b933662aba260bbe8ca543293cb6a95f1defaf4d48f39f90a2e3f
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~forky), snodec-net-stdio-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7337,6 +8235,19 @@ Installed-Size: 1117
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-stdio-stream_7.0.2-1~forky_riscv64.deb
 Size: 136120
 SHA256: f42de67668fcfb9c40f7fc0c8f9bb7c76ab3f357662630c7cc7da5f0e88370fa
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-stdio (= 7.0.3-1~forky), snodec-net-stdio-phy-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1117
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-stdio-stream_7.0.3-1~forky_riscv64.deb
+Size: 136118
+SHA256: c7523c6500361a253b6397d748856a951e22f5c5385b5b9594611b70820c8ac3
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-stdio (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7430,6 +8341,19 @@ Size: 136998
 SHA256: d4298e2f9072fbcaa432c0f6c6b8cbd3676b2757b7d119e0faf6f14fc46e0e8b
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-stdio (= 7.0.3-1~forky), snodec-net (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-stdio
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 861
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-stdio_7.0.3-1~forky_riscv64.deb
+Size: 137002
+SHA256: 767c9d69768bf0edbfb5a8b9440624708ab75bfecf2c31a4d9784ac3f2e909bf
+
+Architecture: riscv64
 Depends: snodec-net-un-phy (= 4.0.0-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7519,6 +8443,19 @@ Installed-Size: 153
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-dgram_7.0.2-1~forky_riscv64.deb
 Size: 20212
 SHA256: 08137a28c514db0766a24d65fc591c8497972203b3a619ef219056b868f83d4e
+
+Architecture: riscv64
+Depends: snodec-net-un-phy (= 7.0.3-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-dgram
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 153
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-dgram_7.0.3-1~forky_riscv64.deb
+Size: 20208
+SHA256: f5109c19fa8ee7cdb30c3bacea2acbd28efe0b813f3b392f00b772b56750bda8
 
 Architecture: riscv64
 Depends: snodec-net-un-phy (= 4.0.0-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
@@ -7612,6 +8549,19 @@ Size: 24746
 SHA256: 2a26ef9c90bab55c8c189c5c2a7faca03a5ecda8d0eb28732d6100f88a6fcaeb
 
 Architecture: riscv64
+Depends: snodec-net-un-phy (= 7.0.3-1~forky), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 225
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-phy-stream_7.0.3-1~forky_riscv64.deb
+Size: 24738
+SHA256: 9d8878a8c0ee4350b1503bc5d574771c8acafc47fcde2baadd57cb6dc4d655b1
+
+Architecture: riscv64
 Depends: snodec-net-un (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7701,6 +8651,19 @@ Installed-Size: 115
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-phy_7.0.2-1~forky_riscv64.deb
 Size: 12948
 SHA256: e0ad18240ca9d6216cc2e9a639cb85fdbf15ef7686617b41a72c728a872a6c8e
+
+Architecture: riscv64
+Depends: snodec-net-un (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-phy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 115
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-phy_7.0.3-1~forky_riscv64.deb
+Size: 12946
+SHA256: e0fba27b15ea0b47ecabac3e6f54f6c961fae4cdec6dc4fd1413025e2e559709
 
 Architecture: riscv64
 Depends: snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7794,6 +8757,19 @@ Size: 183766
 SHA256: d4ffbbaa91e7ea64f36fcf0a5fc328f2fcf24d1de71bb807e14330e39f02cb62
 
 Architecture: riscv64
+Depends: snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-net-un-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-legacy
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1524
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-stream-legacy_7.0.3-1~forky_riscv64.deb
+Size: 183774
+SHA256: a9a59ad9df8f16bfeec7e75d61f3d3294c26d3f60b2d6c4ce967d07850f161b2
+
+Architecture: riscv64
 Depends: snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-net-un-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -7883,6 +8859,19 @@ Installed-Size: 1897
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-stream-tls_7.0.2-1~forky_riscv64.deb
 Size: 224758
 SHA256: fc39c3c4db41b48e678d3d733d6ae94d621cd57cc8e2ecb788a224d8de0acbd2
+
+Architecture: riscv64
+Depends: snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-net-un-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream-tls
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1897
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-stream-tls_7.0.3-1~forky_riscv64.deb
+Size: 224756
+SHA256: 965fc7a098217d6a9696996b7b45329231a8a2013b5f565f4c4496208483db6a
 
 Architecture: riscv64
 Depends: snodec-net-un-phy-stream (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -7976,6 +8965,19 @@ Size: 100648
 SHA256: 2edd818be546cd185e495c1fba3f03d4c791a6a91d6bde87a07a70b34c3d1f9b
 
 Architecture: riscv64
+Depends: snodec-net-un-phy-stream (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un-stream
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 685
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un-stream_7.0.3-1~forky_riscv64.deb
+Size: 100652
+SHA256: 9f31902be86e111625ddb1ff227a79443a000da173b6eab758124771a5235aa8
+
+Architecture: riscv64
 Depends: snodec-net (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8065,6 +9067,19 @@ Installed-Size: 763
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un_7.0.2-1~forky_riscv64.deb
 Size: 115302
 SHA256: 8b57c30c2230ce2c56d399dd9649591c4b0f0c08edeb92b397a29701bed26408
+
+Architecture: riscv64
+Depends: snodec-net (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net-un
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 763
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net-un_7.0.3-1~forky_riscv64.deb
+Size: 115300
+SHA256: d7c69e7836c1c0e95c37a247c714d34e072213c9ee5a325ec83421a0191ffad9
 
 Architecture: riscv64
 Depends: snodec-core-socket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -8158,6 +9173,19 @@ Size: 233400
 SHA256: 2de8722455fc8e0df804888fa9de0de68a0f14563d64b4ef0d0acd48c3b6e779
 
 Architecture: riscv64
+Depends: snodec-core-socket (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-net
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 1675
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-net_7.0.3-1~forky_riscv64.deb
+Size: 233398
+SHA256: d1b7dc7fba9289fccf5d5aae0e00663f49aad2ed254d14a7c27bdc36f0926527
+
+Architecture: riscv64
 Depends: snodec-logger (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8247,6 +9275,19 @@ Installed-Size: 2290
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-utils_7.0.2-1~forky_riscv64.deb
 Size: 406828
 SHA256: 3159d0392c3f69c736746ce902da5fc2051d8efa72508a6683cf3c95c6f65c45
+
+Architecture: riscv64
+Depends: snodec-logger (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-utils
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 2290
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-utils_7.0.3-1~forky_riscv64.deb
+Size: 406834
+SHA256: 9b2c8b049dc04c67e1229c57b831cb7ebfff224ae042456a37fce48222ae09b0
 
 Architecture: riscv64
 Depends: snodec-http-client (= 4.0.0-1~forky), snodec-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
@@ -8340,6 +9381,19 @@ Size: 121868
 SHA256: 98c4ea7940d3ade0210052bd5f3c8ecd0f947b4b1daf5ac156076252cbd15dfe
 
 Architecture: riscv64
+Depends: snodec-http-client (= 7.0.3-1~forky), snodec-websocket (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-client
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 819
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-websocket-client_7.0.3-1~forky_riscv64.deb
+Size: 121868
+SHA256: b217779e37d08b5791500693bdcfabfe36e59cefac0d7bd55e4f739c03c72ecc
+
+Architecture: riscv64
 Depends: snodec-http-server (= 4.0.0-1~forky), snodec-websocket (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8429,6 +9483,19 @@ Installed-Size: 873
 Filename: pool/main/snodec/debian-forky-riscv64/snodec-websocket-server_7.0.2-1~forky_riscv64.deb
 Size: 129862
 SHA256: 4f23b359eb83ff29d3c585523b1da92f74a2c59362248a690935f7885549aa0e
+
+Architecture: riscv64
+Depends: snodec-http-server (= 7.0.3-1~forky), snodec-websocket (= 7.0.3-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket-server
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 873
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-websocket-server_7.0.3-1~forky_riscv64.deb
+Size: 129856
+SHA256: 00839a44b354dbaaa616105416f783ede1fcf088d43d6c43eba90177f838e060
 
 Architecture: riscv64
 Depends: snodec-utils (= 4.0.0-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 5.2)
@@ -8522,6 +9589,19 @@ Size: 24330
 SHA256: f75d8e779581b4ed38ab77f7985857f20c7df2d190252d2a94dfd96a85147c7a
 
 Architecture: riscv64
+Depends: snodec-utils (= 7.0.3-1~forky), libc6 (>= 2.27), libgcc-s1 (>= 4.3), libstdc++6 (>= 5.2)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec-websocket
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 205
+Filename: pool/main/snodec/debian-forky-riscv64/snodec-websocket_7.0.3-1~forky_riscv64.deb
+Size: 24320
+SHA256: 5e97cc82e2c336c857cf2fc1cc70fabf80fa56edbb7e47e5bfd60c0054cf7700
+
+Architecture: riscv64
 Depends: snodec-websocket-server (= 4.0.0-1~forky), snodec-websocket-client (= 4.0.0-1~forky), snodec-websocket (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream (= 4.0.0-1~forky), snodec-net-un-phy-stream (= 4.0.0-1~forky), snodec-net-un-phy (= 4.0.0-1~forky), snodec-net-un-dgram (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-stdio-stream (= 4.0.0-1~forky), snodec-net-stdio-phy-stream (= 4.0.0-1~forky), snodec-net-stdio (= 4.0.0-1~forky), snodec-net-rc-stream-tls (= 4.0.0-1~forky), snodec-net-rc-stream-legacy (= 4.0.0-1~forky), snodec-net-rc-stream (= 4.0.0-1~forky), snodec-net-rc-phy-stream (= 4.0.0-1~forky), snodec-net-rc-phy (= 4.0.0-1~forky), snodec-net-rc (= 4.0.0-1~forky), snodec-net-l2-stream-tls (= 4.0.0-1~forky), snodec-net-l2-stream-legacy (= 4.0.0-1~forky), snodec-net-l2-stream (= 4.0.0-1~forky), snodec-net-l2-phy-stream (= 4.0.0-1~forky), snodec-net-l2-phy (= 4.0.0-1~forky), snodec-net-l2 (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-phy-stream (= 4.0.0-1~forky), snodec-net-in6-phy (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-phy-stream (= 4.0.0-1~forky), snodec-net-in-phy (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-mqtt-server-websocket (= 4.0.0-1~forky), snodec-mqtt-server (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mcp-server-http (= 4.0.0-1~forky), snodec-mcp-server (= 4.0.0-1~forky), snodec-mcp-client-http (= 4.0.0-1~forky), snodec-mcp-client (= 4.0.0-1~forky), snodec-mcp (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-jsonrpc-server-websocket (= 4.0.0-1~forky), snodec-jsonrpc-client-websocket (= 4.0.0-1~forky), snodec-jsonrpc (= 4.0.0-1~forky), snodec-http-server-express-tls-un (= 4.0.0-1~forky), snodec-http-server-express-tls-rc (= 4.0.0-1~forky), snodec-http-server-express-tls-in6 (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-http-server-express-legacy-un (= 4.0.0-1~forky), snodec-http-server-express-legacy-rc (= 4.0.0-1~forky), snodec-http-server-express-legacy-in6 (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-db-mariadb (= 4.0.0-1~forky), snodec-core-socket-stream-tls (= 4.0.0-1~forky), snodec-core-socket-stream-stdio (= 4.0.0-1~forky), snodec-core-socket-stream-legacy (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-mux-select (= 4.0.0-1~forky), snodec-core-mux-poll (= 4.0.0-1~forky), snodec-core-mux-epoll (= 4.0.0-1~forky), snodec-core (= 4.0.0-1~forky), snodec-control (= 4.0.0-1~forky), snodec-common (= 4.0.0-1~forky), snodec-apps (= 4.0.0-1~forky)
 Description: Simple Node in C++, a Slim Network Framework
 Maintainer: Volker Christian <me@vchrist.at>
@@ -8611,4 +9691,17 @@ Installed-Size: 17
 Filename: pool/main/snodec/debian-forky-riscv64/snodec_7.0.2-1~forky_riscv64.deb
 Size: 1336
 SHA256: 3e9b96d79962f54d7cbd7adde571e1478d49e3af824f22c72fa80e8f3f9617fc
+
+Architecture: riscv64
+Depends: snodec-websocket-server (= 7.0.3-1~forky), snodec-websocket-client (= 7.0.3-1~forky), snodec-websocket (= 7.0.3-1~forky), snodec-utils (= 7.0.3-1~forky), snodec-net-un-stream-tls (= 7.0.3-1~forky), snodec-net-un-stream-legacy (= 7.0.3-1~forky), snodec-net-un-stream (= 7.0.3-1~forky), snodec-net-un-phy-stream (= 7.0.3-1~forky), snodec-net-un-phy (= 7.0.3-1~forky), snodec-net-un-dgram (= 7.0.3-1~forky), snodec-net-un (= 7.0.3-1~forky), snodec-net-stdio-stream (= 7.0.3-1~forky), snodec-net-stdio-phy-stream (= 7.0.3-1~forky), snodec-net-stdio (= 7.0.3-1~forky), snodec-net-rc-stream-tls (= 7.0.3-1~forky), snodec-net-rc-stream-legacy (= 7.0.3-1~forky), snodec-net-rc-stream (= 7.0.3-1~forky), snodec-net-rc-phy-stream (= 7.0.3-1~forky), snodec-net-rc-phy (= 7.0.3-1~forky), snodec-net-rc (= 7.0.3-1~forky), snodec-net-l2-stream-tls (= 7.0.3-1~forky), snodec-net-l2-stream-legacy (= 7.0.3-1~forky), snodec-net-l2-stream (= 7.0.3-1~forky), snodec-net-l2-phy-stream (= 7.0.3-1~forky), snodec-net-l2-phy (= 7.0.3-1~forky), snodec-net-l2 (= 7.0.3-1~forky), snodec-net-in6-stream-tls (= 7.0.3-1~forky), snodec-net-in6-stream-legacy (= 7.0.3-1~forky), snodec-net-in6-stream (= 7.0.3-1~forky), snodec-net-in6-phy-stream (= 7.0.3-1~forky), snodec-net-in6-phy (= 7.0.3-1~forky), snodec-net-in6 (= 7.0.3-1~forky), snodec-net-in-stream-tls (= 7.0.3-1~forky), snodec-net-in-stream-legacy (= 7.0.3-1~forky), snodec-net-in-stream (= 7.0.3-1~forky), snodec-net-in-phy-stream (= 7.0.3-1~forky), snodec-net-in-phy (= 7.0.3-1~forky), snodec-net-in (= 7.0.3-1~forky), snodec-net (= 7.0.3-1~forky), snodec-mqtt-server-websocket (= 7.0.3-1~forky), snodec-mqtt-server (= 7.0.3-1~forky), snodec-mqtt-client-websocket (= 7.0.3-1~forky), snodec-mqtt-client (= 7.0.3-1~forky), snodec-mqtt (= 7.0.3-1~forky), snodec-mcp-server-http (= 7.0.3-1~forky), snodec-mcp-server (= 7.0.3-1~forky), snodec-mcp-client-http (= 7.0.3-1~forky), snodec-mcp-client (= 7.0.3-1~forky), snodec-mcp (= 7.0.3-1~forky), snodec-logger (= 7.0.3-1~forky), snodec-jsonrpc-server-websocket (= 7.0.3-1~forky), snodec-jsonrpc-client-websocket (= 7.0.3-1~forky), snodec-jsonrpc (= 7.0.3-1~forky), snodec-http-server-express-tls-un (= 7.0.3-1~forky), snodec-http-server-express-tls-rc (= 7.0.3-1~forky), snodec-http-server-express-tls-in6 (= 7.0.3-1~forky), snodec-http-server-express-tls-in (= 7.0.3-1~forky), snodec-http-server-express-legacy-un (= 7.0.3-1~forky), snodec-http-server-express-legacy-rc (= 7.0.3-1~forky), snodec-http-server-express-legacy-in6 (= 7.0.3-1~forky), snodec-http-server-express-legacy-in (= 7.0.3-1~forky), snodec-http-server-express (= 7.0.3-1~forky), snodec-http-server (= 7.0.3-1~forky), snodec-http-client (= 7.0.3-1~forky), snodec-http (= 7.0.3-1~forky), snodec-db-mariadb (= 7.0.3-1~forky), snodec-core-socket-stream-tls (= 7.0.3-1~forky), snodec-core-socket-stream-stdio (= 7.0.3-1~forky), snodec-core-socket-stream-legacy (= 7.0.3-1~forky), snodec-core-socket-stream (= 7.0.3-1~forky), snodec-core-socket (= 7.0.3-1~forky), snodec-core-mux-select (= 7.0.3-1~forky), snodec-core-mux-poll (= 7.0.3-1~forky), snodec-core-mux-epoll (= 7.0.3-1~forky), snodec-core (= 7.0.3-1~forky), snodec-control (= 7.0.3-1~forky), snodec-common (= 7.0.3-1~forky), snodec-apps (= 7.0.3-1~forky)
+Description: Simple Node in C++, a Slim Network Framework
+Maintainer: Volker Christian <me@vchrist.at>
+Package: snodec
+Priority: optional
+Section: devel
+Version: 7.0.3-1~forky
+Installed-Size: 17
+Filename: pool/main/snodec/debian-forky-riscv64/snodec_7.0.3-1~forky_riscv64.deb
+Size: 1340
+SHA256: c9070921bde16a27f6c2ba1c6c927d8b446050f7439361134c59b30c24319007
 
