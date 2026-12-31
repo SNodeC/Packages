@@ -269,6 +269,21 @@ Size: 825346
 SHA256: 6ed90ee734b1dd7d8640f85c242800715045f4d45c452344737611c3cd243f6d
 
 Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: snodec-websocket-client (= 7.0.4-3~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 11), snodec-core (= 7.0.4-3~bookworm), snodec-core-socket (= 7.0.4-3~bookworm), snodec-core-socket-stream (= 7.0.4-3~bookworm), snodec-http (= 7.0.4-3~bookworm), snodec-http-client (= 7.0.4-3~bookworm), snodec-http-server (= 7.0.4-3~bookworm), snodec-http-server-express (= 7.0.4-3~bookworm), snodec-http-server-express-legacy-in (= 7.0.4-3~bookworm), snodec-http-server-express-tls-in (= 7.0.4-3~bookworm), snodec-logger (= 7.0.4-3~bookworm), snodec-mqtt (= 7.0.4-3~bookworm), snodec-mqtt-client (= 7.0.4-3~bookworm), snodec-mqtt-client-websocket (= 7.0.4-3~bookworm), snodec-net (= 7.0.4-3~bookworm), snodec-net-in (= 7.0.4-3~bookworm), snodec-net-in-stream (= 7.0.4-3~bookworm), snodec-net-in-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in-stream-tls (= 7.0.4-3~bookworm), snodec-net-in6 (= 7.0.4-3~bookworm), snodec-net-in6-stream (= 7.0.4-3~bookworm), snodec-net-in6-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in6-stream-tls (= 7.0.4-3~bookworm), snodec-net-un (= 7.0.4-3~bookworm), snodec-net-un-stream-legacy (= 7.0.4-3~bookworm), snodec-net-un-stream-tls (= 7.0.4-3~bookworm), snodec-utils (= 7.0.4-3~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-bridge
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 4704
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-bridge_2.1.0-2~bookworm_arm64.deb
+Size: 828238
+SHA256: a88f780433f18cf1e30f3b966330736e05c3780b3a7a98cab8b5a3a1f2fa0500
+
+Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
 Depends: snodec (= 4.0.0-1~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 11), snodec-core (= 4.0.0-1~bookworm), snodec-core-socket (= 4.0.0-1~bookworm), snodec-core-socket-stream (= 4.0.0-1~bookworm), snodec-http (= 4.0.0-1~bookworm), snodec-http-server (= 4.0.0-1~bookworm), snodec-http-server-express (= 4.0.0-1~bookworm), snodec-http-server-express-legacy-in (= 4.0.0-1~bookworm), snodec-http-server-express-legacy-in6 (= 4.0.0-1~bookworm), snodec-http-server-express-legacy-un (= 4.0.0-1~bookworm), snodec-http-server-express-tls-in (= 4.0.0-1~bookworm), snodec-http-server-express-tls-in6 (= 4.0.0-1~bookworm), snodec-http-server-express-tls-un (= 4.0.0-1~bookworm), snodec-logger (= 4.0.0-1~bookworm), snodec-mqtt (= 4.0.0-1~bookworm), snodec-mqtt-server (= 4.0.0-1~bookworm), snodec-mqtt-server-websocket (= 4.0.0-1~bookworm), snodec-net (= 4.0.0-1~bookworm), snodec-net-in (= 4.0.0-1~bookworm), snodec-net-in-stream (= 4.0.0-1~bookworm), snodec-net-in-stream-legacy (= 4.0.0-1~bookworm), snodec-net-in-stream-tls (= 4.0.0-1~bookworm), snodec-net-in6 (= 4.0.0-1~bookworm), snodec-net-in6-stream (= 4.0.0-1~bookworm), snodec-net-in6-stream-legacy (= 4.0.0-1~bookworm), snodec-net-in6-stream-tls (= 4.0.0-1~bookworm), snodec-net-un (= 4.0.0-1~bookworm), snodec-net-un-stream-legacy (= 4.0.0-1~bookworm), snodec-net-un-stream-tls (= 4.0.0-1~bookworm), snodec-utils (= 4.0.0-1~bookworm)
 Description: A lightweight MQTT Integration System
@@ -432,6 +447,21 @@ Installed-Size: 6967
 Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-broker_1.5.0-5~bookworm_arm64.deb
 Size: 1146516
 SHA256: 71dee3b989e3c1085b555ae601b580a631a4bb12016be280f835d00aa62491e6
+
+Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: snodec-websocket-server (= 7.0.4-3~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 11), snodec-core (= 7.0.4-3~bookworm), snodec-core-socket (= 7.0.4-3~bookworm), snodec-core-socket-stream (= 7.0.4-3~bookworm), snodec-http (= 7.0.4-3~bookworm), snodec-http-server (= 7.0.4-3~bookworm), snodec-http-server-express (= 7.0.4-3~bookworm), snodec-http-server-express-legacy-in (= 7.0.4-3~bookworm), snodec-http-server-express-legacy-in6 (= 7.0.4-3~bookworm), snodec-http-server-express-legacy-un (= 7.0.4-3~bookworm), snodec-http-server-express-tls-in (= 7.0.4-3~bookworm), snodec-http-server-express-tls-in6 (= 7.0.4-3~bookworm), snodec-http-server-express-tls-un (= 7.0.4-3~bookworm), snodec-logger (= 7.0.4-3~bookworm), snodec-mqtt (= 7.0.4-3~bookworm), snodec-mqtt-server (= 7.0.4-3~bookworm), snodec-mqtt-server-websocket (= 7.0.4-3~bookworm), snodec-net (= 7.0.4-3~bookworm), snodec-net-in (= 7.0.4-3~bookworm), snodec-net-in-stream (= 7.0.4-3~bookworm), snodec-net-in-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in-stream-tls (= 7.0.4-3~bookworm), snodec-net-in6 (= 7.0.4-3~bookworm), snodec-net-in6-stream (= 7.0.4-3~bookworm), snodec-net-in6-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in6-stream-tls (= 7.0.4-3~bookworm), snodec-net-un (= 7.0.4-3~bookworm), snodec-net-un-stream-legacy (= 7.0.4-3~bookworm), snodec-net-un-stream-tls (= 7.0.4-3~bookworm), snodec-utils (= 7.0.4-3~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-broker
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 6775
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-broker_2.1.0-2~bookworm_arm64.deb
+Size: 1135912
+SHA256: 4913827d0dfbc707f996aead964a4b5e2f23aa03973b4bd87e500dc4f4ff1c1d
 
 Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
@@ -599,6 +629,21 @@ Size: 510770
 SHA256: e2a5bdc28339f08b8569e3dacaea2188d2c94560c977fe9e348e192e2bcfd3c7
 
 Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: snodec-websocket-client (= 7.0.4-3~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), snodec-core (= 7.0.4-3~bookworm), snodec-core-socket (= 7.0.4-3~bookworm), snodec-core-socket-stream (= 7.0.4-3~bookworm), snodec-http (= 7.0.4-3~bookworm), snodec-http-client (= 7.0.4-3~bookworm), snodec-logger (= 7.0.4-3~bookworm), snodec-mqtt (= 7.0.4-3~bookworm), snodec-mqtt-client (= 7.0.4-3~bookworm), snodec-mqtt-client-websocket (= 7.0.4-3~bookworm), snodec-net (= 7.0.4-3~bookworm), snodec-net-in (= 7.0.4-3~bookworm), snodec-net-in-stream (= 7.0.4-3~bookworm), snodec-net-in-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in-stream-tls (= 7.0.4-3~bookworm), snodec-net-in6 (= 7.0.4-3~bookworm), snodec-net-in6-stream (= 7.0.4-3~bookworm), snodec-net-in6-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in6-stream-tls (= 7.0.4-3~bookworm), snodec-net-un (= 7.0.4-3~bookworm), snodec-net-un-stream-legacy (= 7.0.4-3~bookworm), snodec-net-un-stream-tls (= 7.0.4-3~bookworm), snodec-utils (= 7.0.4-3~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-cli
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 3077
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-cli_2.1.0-2~bookworm_arm64.deb
+Size: 509136
+SHA256: dc9759951104d11d01e6d562a0f8a0062ff3b17d5ba0cedc8acaf70e565fa582
+
+Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
 Depends: snodec (= 4.0.0-1~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 11), snodec-core (= 4.0.0-1~bookworm), snodec-core-socket (= 4.0.0-1~bookworm), snodec-core-socket-stream (= 4.0.0-1~bookworm), snodec-http (= 4.0.0-1~bookworm), snodec-http-client (= 4.0.0-1~bookworm), snodec-http-server-express (= 4.0.0-1~bookworm), snodec-http-server-express-legacy-in (= 4.0.0-1~bookworm), snodec-http-server-express-tls-in (= 4.0.0-1~bookworm), snodec-logger (= 4.0.0-1~bookworm), snodec-mqtt (= 4.0.0-1~bookworm), snodec-mqtt-client (= 4.0.0-1~bookworm), snodec-mqtt-client-websocket (= 4.0.0-1~bookworm), snodec-net (= 4.0.0-1~bookworm), snodec-net-in (= 4.0.0-1~bookworm), snodec-net-in-stream (= 4.0.0-1~bookworm), snodec-net-in-stream-legacy (= 4.0.0-1~bookworm), snodec-net-in-stream-tls (= 4.0.0-1~bookworm), snodec-net-in6 (= 4.0.0-1~bookworm), snodec-net-in6-stream (= 4.0.0-1~bookworm), snodec-net-in6-stream-legacy (= 4.0.0-1~bookworm), snodec-net-in6-stream-tls (= 4.0.0-1~bookworm), snodec-net-un (= 4.0.0-1~bookworm), snodec-net-un-stream-legacy (= 4.0.0-1~bookworm), snodec-net-un-stream-tls (= 4.0.0-1~bookworm), snodec-utils (= 4.0.0-1~bookworm)
 Description: A lightweight MQTT Integration System
@@ -762,6 +807,21 @@ Installed-Size: 6625
 Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-integrator_1.5.0-5~bookworm_arm64.deb
 Size: 1193858
 SHA256: 0d4a9ba6d3265c77393136076b732e0c2301c1b1b3842d003660d89bd580a274
+
+Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: snodec-websocket-client (= 7.0.4-3~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 11), snodec-core (= 7.0.4-3~bookworm), snodec-core-socket (= 7.0.4-3~bookworm), snodec-core-socket-stream (= 7.0.4-3~bookworm), snodec-http (= 7.0.4-3~bookworm), snodec-http-client (= 7.0.4-3~bookworm), snodec-http-server-express (= 7.0.4-3~bookworm), snodec-http-server-express-legacy-in (= 7.0.4-3~bookworm), snodec-http-server-express-tls-in (= 7.0.4-3~bookworm), snodec-logger (= 7.0.4-3~bookworm), snodec-mqtt (= 7.0.4-3~bookworm), snodec-mqtt-client (= 7.0.4-3~bookworm), snodec-mqtt-client-websocket (= 7.0.4-3~bookworm), snodec-net (= 7.0.4-3~bookworm), snodec-net-in (= 7.0.4-3~bookworm), snodec-net-in-stream (= 7.0.4-3~bookworm), snodec-net-in-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in-stream-tls (= 7.0.4-3~bookworm), snodec-net-in6 (= 7.0.4-3~bookworm), snodec-net-in6-stream (= 7.0.4-3~bookworm), snodec-net-in6-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in6-stream-tls (= 7.0.4-3~bookworm), snodec-net-un (= 7.0.4-3~bookworm), snodec-net-un-stream-legacy (= 7.0.4-3~bookworm), snodec-net-un-stream-tls (= 7.0.4-3~bookworm), snodec-utils (= 7.0.4-3~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-integrator
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 6810
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-integrator_2.1.0-2~bookworm_arm64.deb
+Size: 1194776
+SHA256: 86994cdacfe55e4419c5dd156c15c90e26c0873b02aa5e5878e4302f53eb36e5
 
 Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
@@ -929,6 +989,21 @@ Size: 10096
 SHA256: 9e972c144e88989b3046f3839c074161a7b253fde2973cd2cc958d49ffa6769a
 
 Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-double
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 79
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-mapping-double_2.1.0-2~bookworm_arm64.deb
+Size: 10086
+SHA256: abcd4a7da180f58d970bbf2be3f737054217e26bac931da5b6888be5d373f52f
+
+Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
 Depends: snodec (= 4.0.0-1~bookworm), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Description: A lightweight MQTT Integration System
@@ -1094,6 +1169,21 @@ Size: 20040
 SHA256: f41e0d227c6fe31b7e95ad4e3804d47ed8205ab581b5332743c97d136bd41bff
 
 Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-storage
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 79
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-mapping-storage_2.1.0-2~bookworm_arm64.deb
+Size: 20030
+SHA256: 02228b70c1e21fc012b0a5dcf08613b36927a578cc145682c2fc5e54120bcec5
+
+Architecture: arm64
 Breaks: mqttsuite (<< 1.5.0-1~bookworm)
 Depends: snodec (= 7.0.1-1~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), snodec-core (= 7.0.1-1~bookworm), snodec-core-socket (= 7.0.1-1~bookworm), snodec-core-socket-stream (= 7.0.1-1~bookworm), snodec-core-socket-stream-stdio (= 7.0.1-1~bookworm), snodec-http (= 7.0.1-1~bookworm), snodec-http-server (= 7.0.1-1~bookworm), snodec-http-server-express (= 7.0.1-1~bookworm), snodec-logger (= 7.0.1-1~bookworm), snodec-mcp (= 7.0.1-1~bookworm), snodec-mcp-server (= 7.0.1-1~bookworm), snodec-mcp-server-http (= 7.0.1-1~bookworm), snodec-mqtt (= 7.0.1-1~bookworm), snodec-mqtt-client (= 7.0.1-1~bookworm), snodec-net (= 7.0.1-1~bookworm), snodec-net-in (= 7.0.1-1~bookworm), snodec-net-in-stream (= 7.0.1-1~bookworm), snodec-net-in-stream-legacy (= 7.0.1-1~bookworm), snodec-net-in-stream-tls (= 7.0.1-1~bookworm), snodec-net-stdio (= 7.0.1-1~bookworm), snodec-net-stdio-phy-stream (= 7.0.1-1~bookworm), snodec-net-stdio-stream (= 7.0.1-1~bookworm), snodec-utils (= 7.0.1-1~bookworm)
 Description: A lightweight MQTT Integration System
@@ -1167,6 +1257,21 @@ Installed-Size: 846
 Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-mcp_1.5.0-5~bookworm_arm64.deb
 Size: 305630
 SHA256: e0e1439cc12cb897334489263bcac7b5c604e0ce0b9505778b713bce38c67f37
+
+Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), snodec-core (= 7.0.4-3~bookworm), snodec-core-socket (= 7.0.4-3~bookworm), snodec-core-socket-stream (= 7.0.4-3~bookworm), snodec-core-socket-stream-stdio (= 7.0.4-3~bookworm), snodec-http (= 7.0.4-3~bookworm), snodec-http-client (= 7.0.4-3~bookworm), snodec-http-server (= 7.0.4-3~bookworm), snodec-http-server-express (= 7.0.4-3~bookworm), snodec-logger (= 7.0.4-3~bookworm), snodec-mcp (= 7.0.4-3~bookworm), snodec-mcp-server (= 7.0.4-3~bookworm), snodec-mcp-server-http (= 7.0.4-3~bookworm), snodec-mqtt (= 7.0.4-3~bookworm), snodec-mqtt-client (= 7.0.4-3~bookworm), snodec-net (= 7.0.4-3~bookworm), snodec-net-in (= 7.0.4-3~bookworm), snodec-net-in-stream (= 7.0.4-3~bookworm), snodec-net-in-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in-stream-tls (= 7.0.4-3~bookworm), snodec-net-in6 (= 7.0.4-3~bookworm), snodec-net-in6-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in6-stream-tls (= 7.0.4-3~bookworm), snodec-net-stdio (= 7.0.4-3~bookworm), snodec-net-stdio-phy-stream (= 7.0.4-3~bookworm), snodec-net-stdio-stream (= 7.0.4-3~bookworm), snodec-net-un (= 7.0.4-3~bookworm), snodec-net-un-stream-legacy (= 7.0.4-3~bookworm), snodec-utils (= 7.0.4-3~bookworm), snodec-websocket-client (= 7.0.4-3~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mcp
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 1871
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-mcp_2.1.0-2~bookworm_arm64.deb
+Size: 616378
+SHA256: 152ebc6c24d23b01eaf79959e5eabce001ca3f9c4fb749018e48da5c58ea20a9
 
 Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
@@ -1334,6 +1439,21 @@ Size: 783556
 SHA256: 15a68ed16bd3fff310e80be85fd82a735cbbfac88b03e04a50f691ec128148d3
 
 Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: snodec-websocket-client (= 7.0.4-3~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.0), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 11), snodec-core (= 7.0.4-3~bookworm), snodec-core-socket (= 7.0.4-3~bookworm), snodec-core-socket-stream (= 7.0.4-3~bookworm), snodec-db-mariadb (= 7.0.4-3~bookworm), snodec-http (= 7.0.4-3~bookworm), snodec-http-client (= 7.0.4-3~bookworm), snodec-logger (= 7.0.4-3~bookworm), snodec-mqtt (= 7.0.4-3~bookworm), snodec-mqtt-client (= 7.0.4-3~bookworm), snodec-mqtt-client-websocket (= 7.0.4-3~bookworm), snodec-net (= 7.0.4-3~bookworm), snodec-net-in (= 7.0.4-3~bookworm), snodec-net-in-stream (= 7.0.4-3~bookworm), snodec-net-in-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in-stream-tls (= 7.0.4-3~bookworm), snodec-net-in6 (= 7.0.4-3~bookworm), snodec-net-in6-stream (= 7.0.4-3~bookworm), snodec-net-in6-stream-legacy (= 7.0.4-3~bookworm), snodec-net-in6-stream-tls (= 7.0.4-3~bookworm), snodec-net-un (= 7.0.4-3~bookworm), snodec-net-un-stream-legacy (= 7.0.4-3~bookworm), snodec-net-un-stream-tls (= 7.0.4-3~bookworm), snodec-utils (= 7.0.4-3~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-store
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 5200
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite-store_2.1.0-2~bookworm_arm64.deb
+Size: 783384
+SHA256: 038a986e8b1e3511efac4f439d17a62b65a235b30a1d89392e54cd04618e4e32
+
+Architecture: arm64
 Breaks: mqttsuite (<< 1.2.4-1~bookworm)
 Depends: mqttsuite-store (= 1.2.4-1~bookworm), mqttsuite-mapping-storage (= 1.2.4-1~bookworm), mqttsuite-mapping-double (= 1.2.4-1~bookworm), mqttsuite-integrator (= 1.2.4-1~bookworm), mqttsuite-cli (= 1.2.4-1~bookworm), mqttsuite-broker (= 1.2.4-1~bookworm), mqttsuite-bridge (= 1.2.4-1~bookworm), snodec (= 4.0.0-1~bookworm)
 Description: A lightweight MQTT Integration System
@@ -1497,6 +1617,21 @@ Installed-Size: 17
 Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite_1.5.0-5~bookworm_arm64.deb
 Size: 1086
 SHA256: 101ea933998ea1b7c9598c31f9ca526786a21b8bdfba790839f97c674ebb3a7b
+
+Architecture: arm64
+Breaks: mqttsuite (<< 2.1.0-2~bookworm)
+Depends: mqttsuite-store (= 2.1.0-2~bookworm), mqttsuite-mcp (= 2.1.0-2~bookworm), mqttsuite-mapping-storage (= 2.1.0-2~bookworm), mqttsuite-mapping-double (= 2.1.0-2~bookworm), mqttsuite-integrator (= 2.1.0-2~bookworm), mqttsuite-cli (= 2.1.0-2~bookworm), mqttsuite-broker (= 2.1.0-2~bookworm), mqttsuite-bridge (= 2.1.0-2~bookworm)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~bookworm)
+Section: devel
+Version: 2.1.0-2~bookworm
+Installed-Size: 17
+Filename: pool/main/mqttsuite/raspberrypios-bookworm-arm64/mqttsuite_2.1.0-2~bookworm_arm64.deb
+Size: 1072
+SHA256: ed1a375cf518b793cd1f54ed465caf6f6cfaa598b08010ed446b4a82382d5b5b
 
 Architecture: arm64
 Depends: snodec-http-server-express-legacy-in (= 6.0.0-1~bookworm), snodec-http-client (= 6.0.0-1~bookworm), snodec-net-in-stream-tls (= 6.0.0-1~bookworm), libssl-dev, nlohmann-json3-dev

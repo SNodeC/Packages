@@ -285,6 +285,20 @@ Size: 2327220
 SHA256: 7b4b11b5c3148456fc4960af64893ebe7c0edc82aaf4f02143988cda451a9d71
 
 Architecture: armhf
+Depends: aisuite (= 4.0.0-2~forky), sonnet6-plugins, snodec-jsonrpc (= 7.0.4-3~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libgit2-1.9 (>= 1.9.0), libkf6sonnetcore6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.1.2), libqt6widgets6 (>= 6.10.2), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-core-socket-stream-stdio (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-client (= 7.0.4-3~forky), snodec-http-server (= 7.0.4-3~forky), snodec-http-server-express (= 7.0.4-3~forky), snodec-http-server-express-legacy-in (= 7.0.4-3~forky), snodec-http-server-express-tls-in (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mcp (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-rc (= 7.0.4-3~forky), snodec-net-rc-stream-legacy (= 7.0.4-3~forky), snodec-net-rc-stream-tls (= 7.0.4-3~forky), snodec-net-stdio (= 7.0.4-3~forky), snodec-net-stdio-phy-stream (= 7.0.4-3~forky), snodec-net-stdio-stream (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky), snodec-websocket-client (= 7.0.4-3~forky)
+Description: Native Codex desktop and profile manager
+Maintainer: Volker Christian <me@vchrist.at>
+Package: codexui
+Priority: optional
+Section: devel
+Suggests: systemd, util-linux, openssh-client, python3 (>= 3.11)
+Version: 0.8.1-2~forky
+Installed-Size: 5478
+Filename: pool/main/codexui/debian-forky-armhf/codexui_0.8.1-2~forky_armhf.deb
+Size: 2587746
+SHA256: 5f0321bc3a6a61133d0dfddc07ccfb9a24231e73e2172c4af3d1f11e10e4ff03
+
+Architecture: armhf
 Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 7.0.1-1~forky), snodec-http-client (= 7.0.1-1~forky), snodec-net-in-stream-tls (= 7.0.1-1~forky), snodec-http-server-express-tls-in (= 7.0.1-1~forky), snodec-idp-client-dev (= 2.3.0-2~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.1-1~forky), snodec-core-socket (= 7.0.1-1~forky), snodec-core-socket-stream (= 7.0.1-1~forky), snodec-db-mariadb (= 7.0.1-1~forky), snodec-http (= 7.0.1-1~forky), snodec-http-client (= 7.0.1-1~forky), snodec-http-server (= 7.0.1-1~forky), snodec-http-server-express (= 7.0.1-1~forky), snodec-logger (= 7.0.1-1~forky), snodec-net (= 7.0.1-1~forky), snodec-net-in (= 7.0.1-1~forky), snodec-net-in-stream-legacy (= 7.0.1-1~forky), snodec-net-in-stream-tls (= 7.0.1-1~forky), snodec-utils (= 7.0.1-1~forky), zlib1g (>= 1:1.1.4)
 Description: SNode.C package build orchestrator
 Maintainer: Volker Christian <me@vchrist.at>
@@ -487,6 +501,21 @@ Size: 622466
 SHA256: a883b5d8419b56ae3666ae451bea3158306f06c5294336315afbad78245735c4
 
 Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: snodec-websocket-client (= 7.0.4-3~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-client (= 7.0.4-3~forky), snodec-http-server (= 7.0.4-3~forky), snodec-http-server-express (= 7.0.4-3~forky), snodec-http-server-express-legacy-in (= 7.0.4-3~forky), snodec-http-server-express-tls-in (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mqtt (= 7.0.4-3~forky), snodec-mqtt-client (= 7.0.4-3~forky), snodec-mqtt-client-websocket (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-net-un-stream-tls (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-bridge
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 2903
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-bridge_2.1.0-2~forky_armhf.deb
+Size: 623970
+SHA256: 893d17827025aac774d8b2849f9022badc958c8e214d7b2d7e1ef446019b6d5a
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-server (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express-legacy-in6 (= 4.0.0-1~forky), snodec-http-server-express-legacy-un (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-http-server-express-tls-in6 (= 4.0.0-1~forky), snodec-http-server-express-tls-un (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mqtt-server (= 4.0.0-1~forky), snodec-mqtt-server-websocket (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -635,6 +664,21 @@ Installed-Size: 4136
 Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-broker_1.5.0-5~forky_armhf.deb
 Size: 869830
 SHA256: 9b6c6956a5cf6f18d567c3981f0e14c770949af175c9325b848085effe31097a
+
+Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: snodec-websocket-server (= 7.0.4-3~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-server (= 7.0.4-3~forky), snodec-http-server-express (= 7.0.4-3~forky), snodec-http-server-express-legacy-in (= 7.0.4-3~forky), snodec-http-server-express-legacy-in6 (= 7.0.4-3~forky), snodec-http-server-express-legacy-un (= 7.0.4-3~forky), snodec-http-server-express-tls-in (= 7.0.4-3~forky), snodec-http-server-express-tls-in6 (= 7.0.4-3~forky), snodec-http-server-express-tls-un (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mqtt (= 7.0.4-3~forky), snodec-mqtt-server (= 7.0.4-3~forky), snodec-mqtt-server-websocket (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-net-un-stream-tls (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-broker
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 4327
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-broker_2.1.0-2~forky_armhf.deb
+Size: 864314
+SHA256: 6ea48178e5a7337a109e9bbc49e3cd9679acc1486eb33bc39ec0f1b4abaff4ec
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -787,6 +831,21 @@ Size: 287190
 SHA256: 39aac4bce19155de29118e8b6177c740e3331d8b6debb48144febd6459f96c79
 
 Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: snodec-websocket-client (= 7.0.4-3~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-client (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mqtt (= 7.0.4-3~forky), snodec-mqtt-client (= 7.0.4-3~forky), snodec-mqtt-client-websocket (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-net-un-stream-tls (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-cli
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 1535
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-cli_2.1.0-2~forky_armhf.deb
+Size: 286866
+SHA256: d1a8076b2c98e18635f33fd132b83a33cbebb3b8e6b8b53e22c0ca6afe3c326b
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~forky), snodec-core-socket (= 4.0.0-1~forky), snodec-core-socket-stream (= 4.0.0-1~forky), snodec-http (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-http-server-express (= 4.0.0-1~forky), snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-server-express-tls-in (= 4.0.0-1~forky), snodec-logger (= 4.0.0-1~forky), snodec-mqtt (= 4.0.0-1~forky), snodec-mqtt-client (= 4.0.0-1~forky), snodec-mqtt-client-websocket (= 4.0.0-1~forky), snodec-net (= 4.0.0-1~forky), snodec-net-in (= 4.0.0-1~forky), snodec-net-in-stream (= 4.0.0-1~forky), snodec-net-in-stream-legacy (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), snodec-net-in6 (= 4.0.0-1~forky), snodec-net-in6-stream (= 4.0.0-1~forky), snodec-net-in6-stream-legacy (= 4.0.0-1~forky), snodec-net-in6-stream-tls (= 4.0.0-1~forky), snodec-net-un (= 4.0.0-1~forky), snodec-net-un-stream-legacy (= 4.0.0-1~forky), snodec-net-un-stream-tls (= 4.0.0-1~forky), snodec-utils (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -935,6 +994,21 @@ Installed-Size: 4309
 Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-integrator_1.5.0-5~forky_armhf.deb
 Size: 961780
 SHA256: e31389356da2bbd5493857531197358a3f5862fb63b14361923d990dfc198db5
+
+Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: snodec-websocket-client (= 7.0.4-3~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-client (= 7.0.4-3~forky), snodec-http-server-express (= 7.0.4-3~forky), snodec-http-server-express-legacy-in (= 7.0.4-3~forky), snodec-http-server-express-tls-in (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mqtt (= 7.0.4-3~forky), snodec-mqtt-client (= 7.0.4-3~forky), snodec-mqtt-client-websocket (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-net-un-stream-tls (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-integrator
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 4494
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-integrator_2.1.0-2~forky_armhf.deb
+Size: 960842
+SHA256: e70d8b6407c56ee731179439e1a48fed669ffa02fa8766cb460325a5b7b77385
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -1087,6 +1161,21 @@ Size: 7896
 SHA256: 8c8ed5b92239c1ee8b3f589993c4c23f1f9257aac3d3bd1ae736e3d92a55a440
 
 Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-double
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 78
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-mapping-double_2.1.0-2~forky_armhf.deb
+Size: 7882
+SHA256: 90233ad6094b253bf836f0e97c4b2d27a10a2434c8b9dd6363f84b7f23c8948c
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: snodec (= 4.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: A lightweight MQTT Integration System
@@ -1237,6 +1326,21 @@ Size: 14620
 SHA256: 3a26e102cadba23789acd5e35cada0f367768884c26034429b1b988e4855ff5e
 
 Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-storage
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 78
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-mapping-storage_2.1.0-2~forky_armhf.deb
+Size: 14610
+SHA256: 5e30369faf33c68a14c43b92c278a29dbc356a66a3b57224834b9a79d53285ed
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.4.0-1~forky)
 Depends: snodec (= 6.0.0-1~forky), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~forky), snodec-core-socket (= 6.0.0-1~forky), snodec-core-socket-stream (= 6.0.0-1~forky), snodec-core-socket-stream-stdio (= 6.0.0-1~forky), snodec-http (= 6.0.0-1~forky), snodec-http-server (= 6.0.0-1~forky), snodec-http-server-express (= 6.0.0-1~forky), snodec-logger (= 6.0.0-1~forky), snodec-mcp (= 6.0.0-1~forky), snodec-mcp-server (= 6.0.0-1~forky), snodec-mcp-server-http (= 6.0.0-1~forky), snodec-mqtt (= 6.0.0-1~forky), snodec-mqtt-client (= 6.0.0-1~forky), snodec-net (= 6.0.0-1~forky), snodec-net-in (= 6.0.0-1~forky), snodec-net-in-stream (= 6.0.0-1~forky), snodec-net-in-stream-legacy (= 6.0.0-1~forky), snodec-net-in-stream-tls (= 6.0.0-1~forky), snodec-net-stdio (= 6.0.0-1~forky), snodec-net-stdio-phy-stream (= 6.0.0-1~forky), snodec-net-stdio-stream (= 6.0.0-1~forky), snodec-utils (= 6.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -1325,6 +1429,21 @@ Installed-Size: 526
 Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-mcp_1.5.0-5~forky_armhf.deb
 Size: 219132
 SHA256: 872d6b639c9c296e99d2ef59115ae5acc16c46d3c689114af8d62c086f8b9114
+
+Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-core-socket-stream-stdio (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-client (= 7.0.4-3~forky), snodec-http-server (= 7.0.4-3~forky), snodec-http-server-express (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mcp (= 7.0.4-3~forky), snodec-mcp-server (= 7.0.4-3~forky), snodec-mcp-server-http (= 7.0.4-3~forky), snodec-mqtt (= 7.0.4-3~forky), snodec-mqtt-client (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-stdio (= 7.0.4-3~forky), snodec-net-stdio-phy-stream (= 7.0.4-3~forky), snodec-net-stdio-stream (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky), snodec-websocket-client (= 7.0.4-3~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mcp
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 1169
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-mcp_2.1.0-2~forky_armhf.deb
+Size: 480960
+SHA256: 05b4c39b4d4c2fcd3c48fc98f491351a13a5cbcb78d249bbf17adcdc0ade6052
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
@@ -1477,6 +1596,21 @@ Size: 526868
 SHA256: c7d155896e5d2f8ceeb205ba7c5a4aa194335485ed8013a5883fd9923f4a8075
 
 Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: snodec-websocket-client (= 7.0.4-3~forky), libc6 (>= 2.43), libgcc-s1 (>= 3.5), libmariadb3 (>= 3.0.0), libpcre2-8-0 (>= 10.47), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~forky), snodec-core-socket (= 7.0.4-3~forky), snodec-core-socket-stream (= 7.0.4-3~forky), snodec-db-mariadb (= 7.0.4-3~forky), snodec-http (= 7.0.4-3~forky), snodec-http-client (= 7.0.4-3~forky), snodec-logger (= 7.0.4-3~forky), snodec-mqtt (= 7.0.4-3~forky), snodec-mqtt-client (= 7.0.4-3~forky), snodec-mqtt-client-websocket (= 7.0.4-3~forky), snodec-net (= 7.0.4-3~forky), snodec-net-in (= 7.0.4-3~forky), snodec-net-in-stream (= 7.0.4-3~forky), snodec-net-in-stream-legacy (= 7.0.4-3~forky), snodec-net-in-stream-tls (= 7.0.4-3~forky), snodec-net-in6 (= 7.0.4-3~forky), snodec-net-in6-stream (= 7.0.4-3~forky), snodec-net-in6-stream-legacy (= 7.0.4-3~forky), snodec-net-in6-stream-tls (= 7.0.4-3~forky), snodec-net-un (= 7.0.4-3~forky), snodec-net-un-stream-legacy (= 7.0.4-3~forky), snodec-net-un-stream-tls (= 7.0.4-3~forky), snodec-utils (= 7.0.4-3~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-store
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 2884
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite-store_2.1.0-2~forky_armhf.deb
+Size: 527792
+SHA256: ee56101d69b155180b6bd3a89b810fd2e04697a8c3c06f3f6965f5b6ef0338b7
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~forky)
 Depends: mqttsuite-store (= 1.2.4-1~forky), mqttsuite-mapping-storage (= 1.2.4-1~forky), mqttsuite-mapping-double (= 1.2.4-1~forky), mqttsuite-integrator (= 1.2.4-1~forky), mqttsuite-cli (= 1.2.4-1~forky), mqttsuite-broker (= 1.2.4-1~forky), mqttsuite-bridge (= 1.2.4-1~forky), snodec (= 4.0.0-1~forky)
 Description: A lightweight MQTT Integration System
@@ -1625,6 +1759,21 @@ Installed-Size: 17
 Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite_1.5.0-5~forky_armhf.deb
 Size: 1082
 SHA256: 35d605154cf3aac3dec25ac118cacdb1123f9b0e295996140502bc52b971b81e
+
+Architecture: armhf
+Breaks: mqttsuite (<< 2.1.0-2~forky)
+Depends: mqttsuite-store (= 2.1.0-2~forky), mqttsuite-mcp (= 2.1.0-2~forky), mqttsuite-mapping-storage (= 2.1.0-2~forky), mqttsuite-mapping-double (= 2.1.0-2~forky), mqttsuite-integrator (= 2.1.0-2~forky), mqttsuite-cli (= 2.1.0-2~forky), mqttsuite-broker (= 2.1.0-2~forky), mqttsuite-bridge (= 2.1.0-2~forky)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite
+Priority: optional
+Replaces: mqttsuite (<< 2.1.0-2~forky)
+Section: devel
+Version: 2.1.0-2~forky
+Installed-Size: 17
+Filename: pool/main/mqttsuite/debian-forky-armhf/mqttsuite_2.1.0-2~forky_armhf.deb
+Size: 1072
+SHA256: 0ace13f8d12610ec900f6a2ff75de0d437fb9d599e408195ff01866742acdcbd
 
 Architecture: armhf
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~forky), snodec-http-client (= 4.0.0-1~forky), snodec-net-in-stream-tls (= 4.0.0-1~forky), libssl-dev, nlohmann-json3-dev
