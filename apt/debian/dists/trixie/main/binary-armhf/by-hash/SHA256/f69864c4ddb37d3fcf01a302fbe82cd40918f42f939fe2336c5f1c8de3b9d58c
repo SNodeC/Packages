@@ -278,24 +278,24 @@ Maintainer: Volker Christian <me@vchrist.at>
 Package: core-ci
 Priority: optional
 Section: devel
-Version: 3.0.0-4~trixie
-Installed-Size: 2299
-Filename: pool/main/core-ci/debian-trixie-armhf/core-ci_3.0.0-4~trixie_armhf.deb
-Size: 1257606
-SHA256: 11deab46155f68dc54422c83c63b3be1b7dfb8bcc6fede83b3086de568d77207
-
-Architecture: armhf
-Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 7.0.3-1~trixie), snodec-http-client (= 7.0.3-1~trixie), snodec-net-in-stream-tls (= 7.0.3-1~trixie), snodec-http-server-express-tls-in (= 7.0.3-1~trixie), snodec-idp-client-dev (= 2.3.0-4~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.3-1~trixie), snodec-core-socket (= 7.0.3-1~trixie), snodec-core-socket-stream (= 7.0.3-1~trixie), snodec-db-mariadb (= 7.0.3-1~trixie), snodec-http (= 7.0.3-1~trixie), snodec-http-client (= 7.0.3-1~trixie), snodec-http-server (= 7.0.3-1~trixie), snodec-http-server-express (= 7.0.3-1~trixie), snodec-logger (= 7.0.3-1~trixie), snodec-net (= 7.0.3-1~trixie), snodec-net-in (= 7.0.3-1~trixie), snodec-net-in-stream-legacy (= 7.0.3-1~trixie), snodec-net-in-stream-tls (= 7.0.3-1~trixie), snodec-utils (= 7.0.3-1~trixie), zlib1g (>= 1:1.1.4)
-Description: SNode.C package build orchestrator
-Maintainer: Volker Christian <me@vchrist.at>
-Package: core-ci
-Priority: optional
-Section: devel
 Version: 3.1.0-1~trixie
 Installed-Size: 2376
 Filename: pool/main/core-ci/debian-trixie-armhf/core-ci_3.1.0-1~trixie_armhf.deb
 Size: 1276568
 SHA256: 2b8872c004fb446cec839a4003e3c579ca2015624c1fd4bb0985807cf22f2aae
+
+Architecture: armhf
+Depends: libmariadb3, systemd, init-system-helpers, snodec-db-mariadb (= 7.0.4-3~trixie), snodec-http-client (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-http-server-express-tls-in (= 7.0.4-3~trixie), snodec-idp-client-dev (= 2.3.0-5~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-db-mariadb (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-client (= 7.0.4-3~trixie), snodec-http-server (= 7.0.4-3~trixie), snodec-http-server-express (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie), zlib1g (>= 1:1.1.4)
+Description: SNode.C package build orchestrator
+Maintainer: Volker Christian <me@vchrist.at>
+Package: core-ci
+Priority: optional
+Section: devel
+Version: 3.1.0-2~trixie
+Installed-Size: 2376
+Filename: pool/main/core-ci/debian-trixie-armhf/core-ci_3.1.0-2~trixie_armhf.deb
+Size: 1276520
+SHA256: c9116be3ebab560055f2f6bf18ffca0c60fd6c8803988d5778131bdfe2c160e3
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
@@ -433,6 +433,21 @@ Size: 626404
 SHA256: d70638fc5549c00ce20baa15290d2906ea6e1b9991148739e21b421e9b4cad53
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-client (= 7.0.4-3~trixie), snodec-http-server (= 7.0.4-3~trixie), snodec-http-server-express (= 7.0.4-3~trixie), snodec-http-server-express-legacy-in (= 7.0.4-3~trixie), snodec-http-server-express-tls-in (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-mqtt (= 7.0.4-3~trixie), snodec-mqtt-client (= 7.0.4-3~trixie), snodec-mqtt-client-websocket (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-net-in6 (= 7.0.4-3~trixie), snodec-net-in6-stream (= 7.0.4-3~trixie), snodec-net-in6-stream-legacy (= 7.0.4-3~trixie), snodec-net-in6-stream-tls (= 7.0.4-3~trixie), snodec-net-un (= 7.0.4-3~trixie), snodec-net-un-stream-legacy (= 7.0.4-3~trixie), snodec-net-un-stream-tls (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-bridge
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 2905
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-bridge_1.5.0-5~trixie_armhf.deb
+Size: 626390
+SHA256: 3c367b85f695bca43c323c7bbed0beef7f53761b5c19804467a5aa0beee2abc0
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
 Depends: snodec (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~trixie), snodec-core-socket (= 4.0.0-1~trixie), snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-http (= 4.0.0-1~trixie), snodec-http-server (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in6 (= 4.0.0-1~trixie), snodec-http-server-express-legacy-un (= 4.0.0-1~trixie), snodec-http-server-express-tls-in (= 4.0.0-1~trixie), snodec-http-server-express-tls-in6 (= 4.0.0-1~trixie), snodec-http-server-express-tls-un (= 4.0.0-1~trixie), snodec-logger (= 4.0.0-1~trixie), snodec-mqtt (= 4.0.0-1~trixie), snodec-mqtt-server (= 4.0.0-1~trixie), snodec-mqtt-server-websocket (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), snodec-net-in (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-net-in6 (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-net-un (= 4.0.0-1~trixie), snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-utils (= 4.0.0-1~trixie)
 Description: A lightweight MQTT Integration System
@@ -566,6 +581,21 @@ Installed-Size: 4137
 Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-broker_1.5.0-4~trixie_armhf.deb
 Size: 876820
 SHA256: 98db40e09e3ae7d11d09b011d0b5af271c3a2b80990cef698f23d7f554ce263e
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-server (= 7.0.4-3~trixie), snodec-http-server-express (= 7.0.4-3~trixie), snodec-http-server-express-legacy-in (= 7.0.4-3~trixie), snodec-http-server-express-legacy-in6 (= 7.0.4-3~trixie), snodec-http-server-express-legacy-un (= 7.0.4-3~trixie), snodec-http-server-express-tls-in (= 7.0.4-3~trixie), snodec-http-server-express-tls-in6 (= 7.0.4-3~trixie), snodec-http-server-express-tls-un (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-mqtt (= 7.0.4-3~trixie), snodec-mqtt-server (= 7.0.4-3~trixie), snodec-mqtt-server-websocket (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-net-in6 (= 7.0.4-3~trixie), snodec-net-in6-stream (= 7.0.4-3~trixie), snodec-net-in6-stream-legacy (= 7.0.4-3~trixie), snodec-net-in6-stream-tls (= 7.0.4-3~trixie), snodec-net-un (= 7.0.4-3~trixie), snodec-net-un-stream-legacy (= 7.0.4-3~trixie), snodec-net-un-stream-tls (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-broker
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 4137
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-broker_1.5.0-5~trixie_armhf.deb
+Size: 876802
+SHA256: 4d4c8b4fa3b6f46485a270ed45570235b10a6a7d9f1d346559481ec3e28954af
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
@@ -703,6 +733,21 @@ Size: 294726
 SHA256: 7cb7039bc1cb74bb21c01c34d3142aa1ca5318fa966dc252520cbbe373cccb47
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-client (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-mqtt (= 7.0.4-3~trixie), snodec-mqtt-client (= 7.0.4-3~trixie), snodec-mqtt-client-websocket (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-net-in6 (= 7.0.4-3~trixie), snodec-net-in6-stream (= 7.0.4-3~trixie), snodec-net-in6-stream-legacy (= 7.0.4-3~trixie), snodec-net-in6-stream-tls (= 7.0.4-3~trixie), snodec-net-un (= 7.0.4-3~trixie), snodec-net-un-stream-legacy (= 7.0.4-3~trixie), snodec-net-un-stream-tls (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-cli
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 1535
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-cli_1.5.0-5~trixie_armhf.deb
+Size: 294714
+SHA256: f1f21c181db3132cd0b2f987acc390765d9ad21eb3d19c82aaff8e171525f3dd
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
 Depends: snodec (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14), snodec-core (= 4.0.0-1~trixie), snodec-core-socket (= 4.0.0-1~trixie), snodec-core-socket-stream (= 4.0.0-1~trixie), snodec-http (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-http-server-express (= 4.0.0-1~trixie), snodec-http-server-express-legacy-in (= 4.0.0-1~trixie), snodec-http-server-express-tls-in (= 4.0.0-1~trixie), snodec-logger (= 4.0.0-1~trixie), snodec-mqtt (= 4.0.0-1~trixie), snodec-mqtt-client (= 4.0.0-1~trixie), snodec-mqtt-client-websocket (= 4.0.0-1~trixie), snodec-net (= 4.0.0-1~trixie), snodec-net-in (= 4.0.0-1~trixie), snodec-net-in-stream (= 4.0.0-1~trixie), snodec-net-in-stream-legacy (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), snodec-net-in6 (= 4.0.0-1~trixie), snodec-net-in6-stream (= 4.0.0-1~trixie), snodec-net-in6-stream-legacy (= 4.0.0-1~trixie), snodec-net-in6-stream-tls (= 4.0.0-1~trixie), snodec-net-un (= 4.0.0-1~trixie), snodec-net-un-stream-legacy (= 4.0.0-1~trixie), snodec-net-un-stream-tls (= 4.0.0-1~trixie), snodec-utils (= 4.0.0-1~trixie)
 Description: A lightweight MQTT Integration System
@@ -836,6 +881,21 @@ Installed-Size: 4374
 Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-integrator_1.5.0-4~trixie_armhf.deb
 Size: 964194
 SHA256: 99ec56e17b3fb6fd78ae10a19df267cd47a036355998cde46a1215dc205f365b
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-client (= 7.0.4-3~trixie), snodec-http-server-express (= 7.0.4-3~trixie), snodec-http-server-express-legacy-in (= 7.0.4-3~trixie), snodec-http-server-express-tls-in (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-mqtt (= 7.0.4-3~trixie), snodec-mqtt-client (= 7.0.4-3~trixie), snodec-mqtt-client-websocket (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-net-in6 (= 7.0.4-3~trixie), snodec-net-in6-stream (= 7.0.4-3~trixie), snodec-net-in6-stream-legacy (= 7.0.4-3~trixie), snodec-net-in6-stream-tls (= 7.0.4-3~trixie), snodec-net-un (= 7.0.4-3~trixie), snodec-net-un-stream-legacy (= 7.0.4-3~trixie), snodec-net-un-stream-tls (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-integrator
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 4374
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-integrator_1.5.0-5~trixie_armhf.deb
+Size: 964176
+SHA256: 5c1b057cafe44aff4510f48df8120fdda7bfe6b98a910110f803a43aec31a3f4
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
@@ -973,6 +1033,21 @@ Size: 9002
 SHA256: 494bc91d092d121d9bc4ef62ec4951240b9b4e67617575f791a886eff6d550e8
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-double
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 78
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-mapping-double_1.5.0-5~trixie_armhf.deb
+Size: 8996
+SHA256: 61678b4faade24dd19a99905479a1af3bd0b228b2c83de2de6bed841568614ea
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
 Depends: snodec (= 4.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
 Description: A lightweight MQTT Integration System
@@ -1108,6 +1183,21 @@ Size: 17758
 SHA256: 19a08a6956549ad910e3fdf800253e47bd30e68b8aa88e763fe8dadc3f4de1b1
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mapping-storage
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 78
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-mapping-storage_1.5.0-5~trixie_armhf.deb
+Size: 17754
+SHA256: 55cff9072f3730ed9c11826c6ad2ed1dca9688ed50d36d8dae8c942f484e69d8
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.4.0-1~trixie)
 Depends: snodec (= 6.0.0-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 6.0.0-1~trixie), snodec-core-socket (= 6.0.0-1~trixie), snodec-core-socket-stream (= 6.0.0-1~trixie), snodec-core-socket-stream-stdio (= 6.0.0-1~trixie), snodec-http (= 6.0.0-1~trixie), snodec-http-server (= 6.0.0-1~trixie), snodec-http-server-express (= 6.0.0-1~trixie), snodec-logger (= 6.0.0-1~trixie), snodec-mcp (= 6.0.0-1~trixie), snodec-mcp-server (= 6.0.0-1~trixie), snodec-mcp-server-http (= 6.0.0-1~trixie), snodec-mqtt (= 6.0.0-1~trixie), snodec-mqtt-client (= 6.0.0-1~trixie), snodec-net (= 6.0.0-1~trixie), snodec-net-in (= 6.0.0-1~trixie), snodec-net-in-stream (= 6.0.0-1~trixie), snodec-net-in-stream-legacy (= 6.0.0-1~trixie), snodec-net-in-stream-tls (= 6.0.0-1~trixie), snodec-net-stdio (= 6.0.0-1~trixie), snodec-net-stdio-phy-stream (= 6.0.0-1~trixie), snodec-net-stdio-stream (= 6.0.0-1~trixie), snodec-utils (= 6.0.0-1~trixie)
 Description: A lightweight MQTT Integration System
@@ -1181,6 +1271,21 @@ Installed-Size: 526
 Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-mcp_1.5.0-4~trixie_armhf.deb
 Size: 217454
 SHA256: e620a10046e40bb68ba178f5d0b1999c32f262abadac422236a256263de2bbf6
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-core-socket-stream-stdio (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-server (= 7.0.4-3~trixie), snodec-http-server-express (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-mcp (= 7.0.4-3~trixie), snodec-mcp-server (= 7.0.4-3~trixie), snodec-mcp-server-http (= 7.0.4-3~trixie), snodec-mqtt (= 7.0.4-3~trixie), snodec-mqtt-client (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-net-stdio (= 7.0.4-3~trixie), snodec-net-stdio-phy-stream (= 7.0.4-3~trixie), snodec-net-stdio-stream (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-mcp
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 526
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-mcp_1.5.0-5~trixie_armhf.deb
+Size: 217448
+SHA256: 2914fc6acb3c64fd92cc87f39e798abe7408c4167fe04f5b9b0a1fd3f17d7ae6
 
 Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
@@ -1318,6 +1423,21 @@ Size: 532260
 SHA256: ebd6bd344b7be0a193ef961b6909f347e71be0f9c148cb1e74f38994813983fa
 
 Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: snodec (= 7.0.4-3~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libpcre2-8-0 (>= 10.32), libstdc++6 (>= 14), snodec-core (= 7.0.4-3~trixie), snodec-core-socket (= 7.0.4-3~trixie), snodec-core-socket-stream (= 7.0.4-3~trixie), snodec-db-mariadb (= 7.0.4-3~trixie), snodec-http (= 7.0.4-3~trixie), snodec-http-client (= 7.0.4-3~trixie), snodec-logger (= 7.0.4-3~trixie), snodec-mqtt (= 7.0.4-3~trixie), snodec-mqtt-client (= 7.0.4-3~trixie), snodec-mqtt-client-websocket (= 7.0.4-3~trixie), snodec-net (= 7.0.4-3~trixie), snodec-net-in (= 7.0.4-3~trixie), snodec-net-in-stream (= 7.0.4-3~trixie), snodec-net-in-stream-legacy (= 7.0.4-3~trixie), snodec-net-in-stream-tls (= 7.0.4-3~trixie), snodec-net-in6 (= 7.0.4-3~trixie), snodec-net-in6-stream (= 7.0.4-3~trixie), snodec-net-in6-stream-legacy (= 7.0.4-3~trixie), snodec-net-in6-stream-tls (= 7.0.4-3~trixie), snodec-net-un (= 7.0.4-3~trixie), snodec-net-un-stream-legacy (= 7.0.4-3~trixie), snodec-net-un-stream-tls (= 7.0.4-3~trixie), snodec-utils (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite-store
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 3077
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite-store_1.5.0-5~trixie_armhf.deb
+Size: 532258
+SHA256: 130c792cab7ed12288c21961878c7b32af3439f19ef752a4c5a3b57fb134cd04
+
+Architecture: armhf
 Breaks: mqttsuite (<< 1.2.4-1~trixie)
 Depends: mqttsuite-store (= 1.2.4-1~trixie), mqttsuite-mapping-storage (= 1.2.4-1~trixie), mqttsuite-mapping-double (= 1.2.4-1~trixie), mqttsuite-integrator (= 1.2.4-1~trixie), mqttsuite-cli (= 1.2.4-1~trixie), mqttsuite-broker (= 1.2.4-1~trixie), mqttsuite-bridge (= 1.2.4-1~trixie), snodec (= 4.0.0-1~trixie)
 Description: A lightweight MQTT Integration System
@@ -1451,6 +1571,21 @@ Installed-Size: 17
 Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite_1.5.0-4~trixie_armhf.deb
 Size: 1082
 SHA256: 19d0182d4236942b74a0b2dddda75615a4db85c35aeca302e2d461445b1da18a
+
+Architecture: armhf
+Breaks: mqttsuite (<< 1.5.0-5~trixie)
+Depends: mqttsuite-store (= 1.5.0-5~trixie), mqttsuite-mcp (= 1.5.0-5~trixie), mqttsuite-mapping-storage (= 1.5.0-5~trixie), mqttsuite-mapping-double (= 1.5.0-5~trixie), mqttsuite-integrator (= 1.5.0-5~trixie), mqttsuite-cli (= 1.5.0-5~trixie), mqttsuite-broker (= 1.5.0-5~trixie), mqttsuite-bridge (= 1.5.0-5~trixie), snodec (= 7.0.4-3~trixie)
+Description: A lightweight MQTT Integration System
+Maintainer: Volker Christian <me@vchrist.at>
+Package: mqttsuite
+Priority: optional
+Replaces: mqttsuite (<< 1.5.0-5~trixie)
+Section: devel
+Version: 1.5.0-5~trixie
+Installed-Size: 17
+Filename: pool/main/mqttsuite/debian-trixie-armhf/mqttsuite_1.5.0-5~trixie_armhf.deb
+Size: 1076
+SHA256: 547cb8924c78324b3b9b6597d4af1cadf91cbcabea6b9d99fdaff007725e7a03
 
 Architecture: armhf
 Depends: snodec-http-server-express-legacy-in (= 4.0.0-1~trixie), snodec-http-client (= 4.0.0-1~trixie), snodec-net-in-stream-tls (= 4.0.0-1~trixie), libssl-dev, nlohmann-json3-dev
